@@ -90,3 +90,7 @@ See the [artifact and redistribution notes](code/sage/docs/DATA_ATTRIBUTION.md) 
 
 
 The course layout follows the [TIET UCS503P template](https://github.com/tiet-ucs503/ucs503p-202627odd-template). Start MkDocs separately with `python -m pip install ".[docs]"` and `python -m mkdocs serve`. The interactive dashboard runs on the SAGE HTTP backend. Academic references remain in the [final report](project-report-final/SAGE_EST_Report.tex) and [dataset attribution](code/sage/docs/DATA_ATTRIBUTION.md).
+
+## Third-party datasets
+
+See [Third-party dataset notices](THIRD_PARTY_NOTICES.md) for the benchmark sources, their publisher-stated terms, and open redistribution checks.
