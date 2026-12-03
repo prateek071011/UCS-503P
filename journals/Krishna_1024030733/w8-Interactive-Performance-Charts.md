@@ -1,16 +1,21 @@
 # Week 8: Connecting the Performance Lab to Saved Results
 
-> **Team confirmation:** This is a proposed individual assignment based on the completed team artifacts. Confirm the student's specific share of the work and the week before submission.
-
 ## Work Completed
 
-The performance page connects its charts to the saved benchmark and validation records. The lambda control steps through the existing TF-IDF penalty trials and updates the accuracy, workload, and allocation display. Moving it reads a saved trial. It does not rerun a model or change the deployed penalty.
+During Week 8, the focus was on integrating the performance lab with previously saved benchmark and validation results. The performance page was connected to the existing records to provide interactive visualizations of model accuracy, computational workload, and routing behaviour.
 
-The charts distinguish verified holdout pass@1 from validation results. The accuracy–workload plot includes fixed models, SAGE, the compute-matched random mixture, and the observed Oracle. The allocation view shows where the 213 tasks went, while the predicted-versus-recorded token plot lets visitors inspect estimator error by model.
+A lambda control was implemented to navigate through the existing TF-IDF penalty trials. Changing its value updates the displayed accuracy, workload, and model allocation using saved trial results. This allows users to compare different configurations without retraining models or modifying the deployed penalty.
+
+The dashboard includes several visualizations to evaluate the routing system. These distinguish verified holdout pass@1 results from validation results. The accuracy-workload chart compares fixed models, SAGE, a compute-matched random mixture, and the observed Oracle. An allocation chart illustrates how the 213 benchmark tasks were distributed across models, while a predicted-versus-recorded token chart helps identify estimation errors for individual models.
 
 ## Learning Outcomes
 
-Charts can make a comparison easier to audit when they use saved values and label the population and units. The holdout Pareto view and the validation slider answer different questions.
+This week provided practical experience in integrating saved experimental results with interactive dashboards and data visualizations. It demonstrated how interactive controls can help users explore different configurations without repeatedly executing expensive model evaluations.
 
-**Project evidence** · [dashboard.js](https://github.com/prateek071011/UCS-503P/blob/main/code/sage/frontend/dashboard.js) · [charts-ui.js](https://github.com/prateek071011/UCS-503P/blob/main/code/sage/frontend/charts-ui.js) · [validation.json](https://github.com/prateek071011/UCS-503P/blob/main/code/sage/outputs/validation.json)
+It also highlighted the importance of distinguishing validation and holdout results to avoid misleading comparisons. Additionally, I learned that effective visualizations should clearly communicate measurement units, evaluation populations, and the source of recorded values.
 
+**Project Evidence**
+
+- [dashboard.js](https://github.com/prateek071011/UCS-503P/blob/main/code/sage/frontend/dashboard.js)
+- [charts-ui.js](https://github.com/prateek071011/UCS-503P/blob/main/code/sage/frontend/charts-ui.js)
+- [validation.json](https://github.com/prateek071011/UCS-503P/blob/main/code/sage/outputs/validation.json)
