@@ -1,6 +1,5 @@
 # Week 6: Preparing and Evaluating Prompt Robustness Probes
 
-> **Team confirmation:** This is a proposed individual assignment based on the completed team artifacts. Confirm the student's specific share of the work and the week before submission.
 
 ## Objectives
 
