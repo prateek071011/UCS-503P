@@ -1,0 +1,254 @@
+{
+  "files": [
+    {
+      "original": "sage/outputs/comparison.csv",
+      "path": "sage/outputs/comparison.csv",
+      "sha256_before": "f67afaa05a8d5a5addf9ede3eee3f8833004235665de7f024b6fb573ce538bb1",
+      "sha256_after": "f67afaa05a8d5a5addf9ede3eee3f8833004235665de7f024b6fb573ce538bb1"
+    },
+    {
+      "original": "sage/outputs/embeddings-90fd54ff90327bc4.npy",
+      "path": "sage/outputs/embeddings-90fd54ff90327bc4.npy",
+      "sha256_before": "8cec2f07756bba36ac99a88574c863de99d29f4f5b4f22c66317461a319a7fe7",
+      "sha256_after": "8cec2f07756bba36ac99a88574c863de99d29f4f5b4f22c66317461a319a7fe7"
+    },
+    {
+      "original": "sage/outputs/research.json",
+      "path": "sage/outputs/research.json",
+      "sha256_before": "cf6fb59f03d6146e892b6ad603ab8540e669fbf9ff86b57234578666fd862544",
+      "sha256_after": "cf6fb59f03d6146e892b6ad603ab8540e669fbf9ff86b57234578666fd862544"
+    },
+    {
+      "original": "sage/outputs/resources.png",
+      "path": "sage/outputs/resources.png",
+      "sha256_before": "c4125b1e2e6cd46a3e0bbd01e9627e36117f8dce66602447eb3d2ebdaf1b1dc2",
+      "sha256_after": "c4125b1e2e6cd46a3e0bbd01e9627e36117f8dce66602447eb3d2ebdaf1b1dc2"
+    },
+    {
+      "original": "sage/outputs/results.json",
+      "path": "sage/outputs/results.json",
+      "sha256_before": "d51337e66d10b3ea0410be750d3eb975c42ac024928725bd0aa47698a4420919",
+      "sha256_after": "d51337e66d10b3ea0410be750d3eb975c42ac024928725bd0aa47698a4420919"
+    },
+    {
+      "original": "sage/outputs/router.joblib",
+      "path": "sage/outputs/router.joblib",
+      "sha256_before": "637f27ad230c5c95ad65bc3f0c70fb9818777165b7a38a90b993acbfc7318ab3",
+      "sha256_after": "637f27ad230c5c95ad65bc3f0c70fb9818777165b7a38a90b993acbfc7318ab3"
+    },
+    {
+      "original": "sage/outputs/split.json",
+      "path": "sage/outputs/split.json",
+      "sha256_before": "a3dedb5dac44b1f3f5d7ef28259d9e643b50cde2c07393a8c579c8565a61c248",
+      "sha256_after": "a3dedb5dac44b1f3f5d7ef28259d9e643b50cde2c07393a8c579c8565a61c248"
+    },
+    {
+      "original": "sage/outputs/tradeoff.png",
+      "path": "sage/outputs/tradeoff.png",
+      "sha256_before": "01073e144ff84fd97e9bb038da27805508fe49b4b78a40a85324a2b60d3b1757",
+      "sha256_after": "01073e144ff84fd97e9bb038da27805508fe49b4b78a40a85324a2b60d3b1757"
+    },
+    {
+      "original": "sage/outputs/validation.json",
+      "path": "sage/outputs/validation.json",
+      "sha256_before": "eaf86b58845790505dcbd6746a8f498292232bd5eb7ad4ddcb35ffbad6766a66",
+      "sha256_after": "eaf86b58845790505dcbd6746a8f498292232bd5eb7ad4ddcb35ffbad6766a66"
+    },
+    {
+      "original": "sage/audit_results.json",
+      "path": "sage/experiments/audit/audit_results.json",
+      "sha256_before": "40bda581a04ce7a37747958e772263be553077434f74d2827fb86b03abb6b4a4",
+      "sha256_after": "40bda581a04ce7a37747958e772263be553077434f74d2827fb86b03abb6b4a4"
+    },
+    {
+      "original": "sage/statement_outputs/candidate.joblib",
+      "path": "sage/experiments/statement/outputs/candidate.joblib",
+      "sha256_before": "9a33c9788613b28f28dd82e9451434e98f8395a420e46eb9cb078a575398417e",
+      "sha256_after": "9a33c9788613b28f28dd82e9451434e98f8395a420e46eb9cb078a575398417e"
+    },
+    {
+      "original": "sage/statement_outputs/embeddings-8db5158872cb55f2.npy",
+      "path": "sage/experiments/statement/outputs/embeddings-8db5158872cb55f2.npy",
+      "sha256_before": "d8277041a3d674613610a76788a2516ebfed15ef2cd880b220e200901024400d",
+      "sha256_after": "d8277041a3d674613610a76788a2516ebfed15ef2cd880b220e200901024400d"
+    },
+    {
+      "original": "sage/statement_outputs/results.json",
+      "path": "sage/experiments/statement/outputs/results.json",
+      "sha256_before": "9e2a9fd8924d7f6e931f1c5dc2b68fd0ddeb5dd1d8b3b976d864df88812f4ba5",
+      "sha256_after": "9e2a9fd8924d7f6e931f1c5dc2b68fd0ddeb5dd1d8b3b976d864df88812f4ba5"
+    },
+    {
+      "original": "sage_semantic_results.json",
+      "path": "sage/experiments/semantic/sage_semantic_results.json",
+      "sha256_before": "7bf2c973eea924412454924196491b1ad82bc3bf646b6abb94aef5d6fcf8c3b1",
+      "sha256_after": "7bf2c973eea924412454924196491b1ad82bc3bf646b6abb94aef5d6fcf8c3b1"
+    },
+    {
+      "original": "sage_semantic_router.joblib",
+      "path": "sage/experiments/semantic/sage_semantic_router.joblib",
+      "sha256_before": "c3b414af6cda565c82b59bf3621c09044716a420fd4bd07cb5a29f10b782ace0",
+      "sha256_after": "c3b414af6cda565c82b59bf3621c09044716a420fd4bd07cb5a29f10b782ace0"
+    },
+    {
+      "original": "coding-benchmark/dataset/coding_benchmark.jsonl",
+      "path": "coding-benchmark/dataset/coding_benchmark.jsonl",
+      "sha256_before": "3fc032ac5bc04082de88c41d6e0dac46bd7efbe36cead50c02f05ae2ae7444af",
+      "sha256_after": "3fc032ac5bc04082de88c41d6e0dac46bd7efbe36cead50c02f05ae2ae7444af"
+    },
+    {
+      "original": "coding-benchmark/dataset/dataset_manifest.json",
+      "path": "coding-benchmark/dataset/dataset_manifest.json",
+      "sha256_before": "967d331c214164583be1b2935a9b17e4f20234dc9c21a39dd0dcee763d60f345",
+      "sha256_after": "967d331c214164583be1b2935a9b17e4f20234dc9c21a39dd0dcee763d60f345"
+    },
+    {
+      "original": "coding-benchmark/result/combined_results.json",
+      "path": "coding-benchmark/result/combined_results.json",
+      "sha256_before": "f9996c29e77588ea2f177241cc3a80f581b54638ce4e5a97f869144f1fe1b6e7",
+      "sha256_after": "f9996c29e77588ea2f177241cc3a80f581b54638ce4e5a97f869144f1fe1b6e7"
+    },
+    {
+      "original": "start_sage.bat",
+      "path": "start_sage.bat",
+      "sha256_before": "28146c7cb0eac1f9a878f431a060e5b0a4754e195f8b00f24ec71dbab1bfc756",
+      "sha256_after": "28146c7cb0eac1f9a878f431a060e5b0a4754e195f8b00f24ec71dbab1bfc756"
+    },
+    {
+      "original": "sage/router.py",
+      "path": "sage/router.py",
+      "sha256_before": "ecde841ba5200e119a4fee50ed79d988ff3a1d444673d5aec0cbb1f8babd1f9e",
+      "sha256_after": "ecde841ba5200e119a4fee50ed79d988ff3a1d444673d5aec0cbb1f8babd1f9e"
+    }
+  ],
+  "predictions_before_move": [
+    {
+      "prompt": "Write a function to test whether a string is a palindrome.",
+      "result": {
+        "selected": "Qwen2.5-Coder 14B",
+        "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+        "highest_predicted_success_model": "Qwen2.5-Coder 14B",
+        "policy_score_margin": 0.010074506307582887,
+        "models": [
+          {
+            "model": "Qwen2.5-Coder 3B",
+            "probability": 0.6039221673585836,
+            "tokens": 566.9699270195888,
+            "compute": 1700.9097810587664
+          },
+          {
+            "model": "Qwen2.5-Coder 7B",
+            "probability": 0.7442266360717764,
+            "tokens": 440.4197339713103,
+            "compute": 3082.938137799172
+          },
+          {
+            "model": "Qwen2.5-Coder 14B",
+            "probability": 0.8080720819290705,
+            "tokens": 509.8434108347416,
+            "compute": 7137.807751686382
+          }
+        ],
+        "compute_savings": 0.0,
+        "token_savings": 0.0,
+        "low_confidence": false
+      }
+    },
+    {
+      "prompt": "Read n integers from stdin and sum the even values.",
+      "result": {
+        "selected": "Qwen2.5-Coder 14B",
+        "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+        "highest_predicted_success_model": "Qwen2.5-Coder 14B",
+        "policy_score_margin": 0.007837227772285738,
+        "models": [
+          {
+            "model": "Qwen2.5-Coder 3B",
+            "probability": 0.5082641935528451,
+            "tokens": 707.5158315416977,
+            "compute": 2122.5474946250933
+          },
+          {
+            "model": "Qwen2.5-Coder 7B",
+            "probability": 0.5385149746900846,
+            "tokens": 538.638468757895,
+            "compute": 3770.469281305265
+          },
+          {
+            "model": "Qwen2.5-Coder 14B",
+            "probability": 0.6218933543042168,
+            "tokens": 676.2165602880211,
+            "compute": 9467.031844032295
+          }
+        ],
+        "compute_savings": 0.0,
+        "token_savings": 0.0,
+        "low_confidence": false
+      }
+    },
+    {
+      "prompt": "Support range additions and range minimum queries for up to 200000 operations.",
+      "result": {
+        "selected": "Qwen2.5-Coder 7B",
+        "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+        "highest_predicted_success_model": "Qwen2.5-Coder 14B",
+        "policy_score_margin": 0.062081965220788404,
+        "models": [
+          {
+            "model": "Qwen2.5-Coder 3B",
+            "probability": 0.2996858160204927,
+            "tokens": 748.9748405720303,
+            "compute": 2246.924521716091
+          },
+          {
+            "model": "Qwen2.5-Coder 7B",
+            "probability": 0.4536307363421121,
+            "tokens": 562.4124496596797,
+            "compute": 3936.8871476177583
+          },
+          {
+            "model": "Qwen2.5-Coder 14B",
+            "probability": 0.47056923952454915,
+            "tokens": 706.8446550284036,
+            "compute": 9895.825170397651
+          }
+        ],
+        "compute_savings": 0.602166865336854,
+        "token_savings": 0.20433373067370808,
+        "low_confidence": true
+      }
+    },
+    {
+      "prompt": "Find the shortest path through a weighted directed graph.",
+      "result": {
+        "selected": "Qwen2.5-Coder 7B",
+        "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+        "highest_predicted_success_model": "Qwen2.5-Coder 7B",
+        "policy_score_margin": 0.09041653499704316,
+        "models": [
+          {
+            "model": "Qwen2.5-Coder 3B",
+            "probability": 0.5199095870790088,
+            "tokens": 748.3437472255317,
+            "compute": 2245.031241676595
+          },
+          {
+            "model": "Qwen2.5-Coder 7B",
+            "probability": 0.6320369118792092,
+            "tokens": 554.6061624626091,
+            "compute": 3882.2431372382634
+          },
+          {
+            "model": "Qwen2.5-Coder 14B",
+            "probability": 0.6024556464243404,
+            "tokens": 689.0188442116382,
+            "compute": 9646.263818962936
+          }
+        ],
+        "compute_savings": 0.5975391913285198,
+        "token_savings": 0.1950783826570397,
+        "low_confidence": false
+      }
+    }
+  ]
+}

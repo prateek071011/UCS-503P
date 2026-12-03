@@ -1,0 +1,27 @@
+# Keep the EST integrity manifest valid across Git checkouts.
+/code/sage/outputs/comparison.csv -text
+/code/sage/outputs/embeddings-90fd54ff90327bc4.npy -text
+/code/sage/outputs/research.json -text
+/code/sage/outputs/resources.png -text
+/code/sage/outputs/results.json -text
+/code/sage/outputs/router.joblib -text
+/code/sage/outputs/split.json -text
+/code/sage/outputs/tradeoff.png -text
+/code/sage/outputs/validation.json -text
+/code/sage/experiments/audit/audit_results.json -text
+/code/sage/experiments/statement/outputs/candidate.joblib -text
+/code/sage/experiments/statement/outputs/embeddings-8db5158872cb55f2.npy -text
+/code/sage/experiments/statement/outputs/results.json -text
+/code/sage/experiments/semantic/sage_semantic_results.json -text
+/code/sage/experiments/semantic/sage_semantic_router.joblib -text
+/code/coding-benchmark/dataset/coding_benchmark.jsonl -text
+/code/coding-benchmark/dataset/dataset_manifest.json -text
+/code/coding-benchmark/result/combined_results.json -text
+/code/start_sage.bat -text
+/code/sage/router.py -text
+/code/sage/frontend/charts-ui.js -text
+/code/sage/frontend/dashboard.css -text
+/code/sage/frontend/dashboard.js -text
+/code/sage/frontend/index.html -text
+/code/sage/frontend/playground.html -text
+/code/sage/frontend/playground.js -text

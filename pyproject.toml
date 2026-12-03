@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sage-ucs503p"
+version = "0.1.0"
+description = "UCS503P SAGE project documentation tooling"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+docs = ["mkdocs==1.6.1", "mkdocs-material==9.7.6"]
+
+[project.urls]
+Repository = "https://github.com/prateek071011/UCS-503P"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["docs_hooks.py"]
+
+[tool.pytest.ini_options]
+pythonpath = ["code"]
+testpaths = ["code/sage/tests"]
+

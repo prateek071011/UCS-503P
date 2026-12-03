@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d15">
+<meta name="description" content="SAGE routes coding tasks among three Qwen2.5-Coder models using predicted success and inference workload. Explore the benchmark, architecture and live router.">
+<title>SAGE – Resource Aware Routing</title>
+<link rel="stylesheet" href="/dashboard.css">
+<script type="module" src="/dashboard.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="wordmark" href="/" aria-label="SAGE home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>SAGE</a>
+    <nav aria-label="Research navigation">
+      <a href="#architecture">Architecture</a><a href="#methodology">Methodology</a><a href="#benchmark">Performance</a><a href="#experiments">Experiments</a>
+    </nav>
+    <a class="button button-quiet nav-action" href="/playground">Playground</a>
+  </div>
+</header>
+<main id="main">
+  <section id="overview" class="hero">
+    <div class="shell">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="signal"></span> SAGE – Resource Aware Routing</p>
+          <h1>Smarter Routing.<br><em>Smaller Computational Footprint.</em></h1>
+          <p class="lede">SAGE uses TF-IDF features and lightweight regression models to select among Qwen2.5-Coder 3B, 7B and 14B based on predicted success and inference workload.</p>
+          <div class="actions">
+            <a class="button primary" href="#benchmark">Explore results</a>
+            <a class="button" href="https://github.com/prateek071011/UCS-503P">GitHub repository</a>
+          </div>
+        </div>
+        <figure class="hero-art" aria-label="A prompt splits into three possible Qwen2.5-Coder routes. The 7B route is highlighted as an illustration.">
+          <div class="art-caption"><span><i></i> ROUTING TOPOLOGY</span><span>ILLUSTRATIVE</span></div>
+          <svg viewBox="0 0 580 392" role="presentation">
+            <defs>
+              <pattern id="art-grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#273c4b" stroke-width=".7"/></pattern>
+              <radialGradient id="art-glow"><stop stop-color="#0d5349" stop-opacity=".69"/><stop offset="1" stop-color="#0a1420" stop-opacity="0"/></radialGradient>
+              <linearGradient id="route-gradient"><stop stop-color="#1c6d69"/><stop offset=".55" stop-color="#6ce9ce"/><stop offset="1" stop-color="#47a9a0"/></linearGradient>
+              <filter id="light"><feGaussianBlur stdDeviation="5"/></filter>
+              <mask id="grid-mask"><rect width="580" height="392" fill="url(#art-glow)"/></mask>
+            </defs>
+            <ellipse cx="301" cy="203" rx="291" ry="182" fill="url(#art-glow)"/>
+            <rect width="580" height="392" fill="url(#art-grid)" mask="url(#grid-mask)"/>
+            <g fill="none" stroke="#6be8cd" stroke-opacity=".24">
+              <ellipse cx="281" cy="196" rx="112" ry="77" transform="rotate(-22 281 196)"/>
+              <ellipse cx="281" cy="196" rx="121" ry="89" transform="rotate(22 281 196)" stroke-dasharray="2 7"/>
+              <circle cx="281" cy="196" r="65"/><circle cx="281" cy="196" r="51"/><circle cx="281" cy="196" r="79" stroke-dasharray="1 8"/>
+            </g>
+            <g fill="none" stroke="#477e88" stroke-width="1.1">
+              <path d="M80 196H224"/><path d="M335 196C385 196 372 95 443 95" stroke-dasharray="3 5"/>
+              <path d="M335 196C385 196 372 297 443 297" stroke-dasharray="3 5"/>
+              <path d="M109 154H180L225 192M109 238H180L225 200" opacity=".52"/>
+              <path d="M367 166L397 137H444M367 226L397 256H444" opacity=".48"/>
+            </g>
+            <path d="M80 196H443" stroke="#46e5c2" stroke-width="6" opacity=".35" filter="url(#light)"/>
+            <path d="M80 196H443" stroke="url(#route-gradient)" stroke-width="1.6"/>
+            <circle class="hero-pulse" cx="0" cy="0" r="3" fill="#dcfff6"><animateMotion dur="4s" repeatCount="indefinite" path="M80 196H443"/></circle>
+            <g fill="#71e6cd"><circle cx="170" cy="196" r="2.5"/><circle cx="383" cy="196" r="2.5"/><circle cx="416" cy="196" r="2"/></g>
+            <rect x="45" y="178" width="37" height="36" rx="8" fill="#102532" stroke="#316574"/><path d="M54 191l6 5-6 5m10 0h8" fill="none" stroke="#7bead5" stroke-width="1.6"/>
+            <path d="M281 152l38 22v44l-38 22-38-22v-44z" fill="#0b2428" stroke="#69e7cd" stroke-width="1.5"/>
+            <path d="M281 160l31 18v36l-31 18-31-18v-36z" fill="#123c3c" stroke="#347e74"/>
+            <g fill="none" stroke="#b4ffee" stroke-width="2" stroke-linecap="round"><path d="M268 190h26m-17 6h17m-26 6h26"/></g>
+            <g fill="#101c2b" stroke="#335265"><rect x="443" y="75" width="79" height="40" rx="8"/><rect x="443" y="277" width="79" height="40" rx="8"/></g>
+            <rect x="443" y="174" width="79" height="44" rx="8" fill="#133830" stroke="#65dec3"/>
+            <g fill="#b1c1ce" font-family="monospace" font-size="16"><text x="466" y="101">3B</text><text x="462" y="303">14B</text></g>
+            <text x="466" y="202" fill="#abffea" font-family="monospace" font-size="17">7B</text>
+            <g fill="#86a9b6" font-family="monospace" font-size="10" letter-spacing="1.2"><text x="39" y="232">PROMPT</text><text x="249" y="267">SAGE ROUTER</text><text x="442" y="61">CANDIDATES</text></g>
+          </svg>
+          <div class="art-footer"><span>01 &nbsp; PROMPT SIGNAL</span><span>03 &nbsp; MODEL SIZES</span></div>
+        </figure>
+      </div>
+      <div class="metric-strip" id="hero-metrics" aria-label="Headline benchmark results">
+        <div><strong data-metric="compute">—</strong><span>Workload reduction</span></div>
+        <div><strong data-metric="retention">—</strong><span>Relative accuracy retained</span></div>
+        <div><strong data-metric="latency">—</strong><span>Median routing latency</span></div>
+        <div><strong data-metric="count">—</strong><span>Grouped holdout problems</span></div>
+      </div>
+      <p id="data-error" class="warning" role="alert" hidden></p>
+    </div>
+  </section>
+
+  <section class="band problem">
+    <div class="shell two-col">
+      <div><p class="eyebrow">The problem</p><h2>One model size.<br>Very different tasks.</h2></div>
+      <div class="prose"><p>Always running the largest model applies the same high parameter count to every generated token, even when a smaller model can solve the task. Coding prompts differ in their requirements, and larger models also vary in how many tokens they generate.</p><p>SAGE estimates the chance of passing and the number of tokens for each available model, then trades off those estimates before inference.</p><p class="note">Workload is a proxy in billions of parameters × total tokens. It has no units of FLOPs, energy, or monetary cost.</p></div>
+    </div>
+  </section>
+
+  <section class="band" id="architecture">
+    <div class="shell">
+      <div class="section-head"><p class="eyebrow">System architecture</p><h2>From prompt to policy.</h2><p>Explore each stage of the deployed TF-IDF router.</p></div>
+      <div class="pipeline" aria-label="Router workflow">
+        <button class="node" type="button" data-stage="0"><span>01 / INPUT</span><strong>User prompt</strong><small>Raw task text</small></button>
+        <button class="node" type="button" data-stage="1"><span>02 / FEATURES</span><strong>TF-IDF</strong><small>Word unigrams and bigrams</small></button>
+        <div class="branch">
+          <button class="node" type="button" data-stage="2"><span>03A / SUCCESS</span><strong>Logistic regression</strong><small>Pass probability</small></button>
+          <button class="node" type="button" data-stage="3"><span>03B / TOKENS</span><strong>Ridge regression</strong><small>Total token estimate</small></button>
+        </div>
+        <button class="node" type="button" data-stage="4"><span>04 / POLICY</span><strong>Resource-aware scoring</strong><small>Success minus workload penalty</small></button>
+        <button class="node" type="button" data-stage="5"><span>05 / RESULT</span><strong>Model selection</strong><small>3B · 7B · 14B</small></button>
+      </div>
+      <div class="stage-detail frame" aria-live="polite">
+        <div><h3 id="stage-title"></h3><p id="stage-copy"></p></div><div id="stage-formula" class="formula"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tinted" id="methodology">
+    <div class="shell">
+      <div class="section-head"><p class="eyebrow">Dataset &amp; methodology</p><h2>Evaluated on coding tasks.</h2><p>Public benchmark sources, archived execution checks and a reproducible grouped split.</p></div>
+      <div class="chart-grid"><figure class="frame chart-card"><figcaption>Dataset composition</figcaption><div id="dataset-chart"></div></figure><figure class="frame chart-card"><figcaption>Grouped split</figcaption><div id="split-chart"></div><p class="note" id="split-note"></p></figure></div>
+      <div class="method-grid">
+        <div><h3>Preprocess and group</h3><p>Group exact normalized prompts and likely near-duplicates using character n-gram similarity and lexical-plus-MiniLM similarity. Keep each connected group in one source-stratified partition.</p></div>
+        <div><h3>Verify and fit</h3><p>Join the archived checker verdict, token count and generation time for each task and model. Fit the TF-IDF vocabulary, three success classifiers and three token regressors on training data.</p></div>
+        <div><h3>Select and replay</h3><p>Choose the lowest observed workload among validation policies within three percentage points of 14B and at least one solved problem above 7B. Score the locked choices by looking up the selected model’s original outcome. The grouped holdout was drawn from a previously inspected corpus.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="benchmark">
+    <div class="shell">
+      <div class="section-head"><p class="eyebrow">Performance laboratory</p><h2>Explore the trade-off.</h2><p>See how the three fixed models, SAGE, the compute-matched random mixture and the observed oracle compare.</p></div>
+      <div class="chart-grid lab-grid">
+        <figure class="frame chart-card wide"><figcaption>Accuracy–workload frontier</figcaption><p class="chart-caption">Observed holdout strategies. The deployable strategies with no observed alternative that is both cheaper and at least as accurate are connected.</p><div id="pareto-chart"></div><div id="pareto-key" class="legend"></div></figure>
+        <figure class="frame chart-card"><figcaption>Verified pass@1</figcaption><div id="accuracy-chart"></div></figure>
+        <figure class="frame chart-card"><figcaption>Computational workload</figcaption><div id="workload-chart"></div></figure>
+        <figure class="frame chart-card"><figcaption>Accuracy retained vs workload consumed</figcaption><p class="chart-caption">Both axes are relative to always selecting 14B.</p><div id="retention-chart"></div></figure>
+        <figure class="frame chart-card"><figcaption>Mean total tokens</figcaption><div id="tokens-chart"></div></figure>
+        <figure class="frame chart-card wide"><figcaption>Validation policy explorer</figcaption><p class="chart-caption">The slider steps through saved TF-IDF penalty trials. The holdout played no role in policy selection.</p>
+          <div class="lambda-controls"><label for="lambda-slider">Workload penalty λ <output id="lambda-value" for="lambda-slider">—</output></label><input type="range" id="lambda-slider" min="0" max="0" value="0"><p id="lambda-summary" class="lambda-stats" aria-live="polite"></p></div><div id="lambda-chart"></div>
+        </figure>
+        <figure class="frame chart-card"><figcaption>Model selection distribution</figcaption><div id="selection-chart"></div></figure>
+        <figure class="frame chart-card"><figcaption>Holdout allocation flow</figcaption><div id="flow-chart"></div><p class="chart-caption">Ribbon width represents the number of routed problems.</p></figure>
+        <figure class="frame chart-card wide"><figcaption>Per-dataset verified performance</figcaption><div id="source-chart"></div></figure>
+        <figure class="frame chart-card wide"><figcaption>Predicted vs recorded tokens</figcaption><p class="chart-caption">Each mark compares estimates and records for one task under the model chosen in this chart. The diagonal denotes exact agreement.</p><div class="chart-tools"><label for="token-model">Model</label><select id="token-model"><option value="0">Qwen2.5-Coder 3B</option><option value="1">Qwen2.5-Coder 7B</option><option value="2">Qwen2.5-Coder 14B</option></select><span id="token-summary"></span></div><div id="prediction-chart"></div></figure>
+      </div>
+      <p class="note">The random mixture is independent of the task and matched to SAGE’s expected workload. The oracle selects from known outcomes and is an observed upper bound on pass@1. Generation times were archived across different machines.</p>
+    </div>
+  </section>
+
+  <section class="band tinted" id="experiments">
+    <div class="shell">
+      <div class="section-head"><p class="eyebrow">Experimental comparison</p><h2>Why TF-IDF shipped.</h2><p id="experiment-summary"></p></div>
+      <div class="frame chart-card"><div id="experiment-table" class="scroll"></div></div>
+      <div class="method-grid"><div><h3>Semantic and hybrid</h3><p>MiniLM embeddings and lexical, semantic and structural features were compared under the same validation accuracy constraint.</p></div><div><h3>Statement normalization</h3><p>The follow-up normalized specified I/O wrappers and formatting while keeping task requirements and bounds.</p></div><div><h3>Explicit complexity cues</h3><p>Numerical upper bounds and operation cues improved some calibration scores. The larger probe set showed no improvement in paraphrase agreement.</p></div></div>
+    </div>
+  </section>
+
+  <section class="band" id="findings">
+    <div class="shell two-col findings">
+      <div><p class="eyebrow">Key findings</p><h2>100 passes.<br>Less workload.</h2><p id="finding-primary" class="lede"></p></div>
+      <div class="finding-list" id="finding-list"></div>
+    </div>
+  </section>
+
+  <section class="band tinted" id="reliability">
+    <div class="shell">
+      <div class="section-head"><p class="eyebrow">Robustness &amp; reliability</p><h2>Where routing changes.</h2><p>Stress tests measure decision stability. Calibration compares predicted probabilities with archived pass rates.</p></div>
+      <div class="chart-grid">
+        <figure class="frame chart-card"><figcaption>Paraphrase and format agreement</figcaption><div id="robust-chart"></div><p class="chart-caption">On 24 separate tasks, with paired wordings and I/O contracts.</p></figure>
+        <figure class="frame chart-card"><figcaption>Probability calibration</figcaption><div class="chart-tools"><label for="calibration-model">Model</label><select id="calibration-model"><option value="0">3B</option><option value="1">7B</option><option value="2">14B</option></select><span id="calibration-summary"></span></div><div id="calibration-chart"></div></figure>
+      </div>
+      <p class="note">The probe set is small and has no verified best model. The internal holdout may not represent new benchmarks. Fresh held-out tasks would help test cross-source generalization and validate calibration.</p>
+    </div>
+  </section>
+
+  <section class="band open-source" id="reproduce">
+    <div class="shell two-col">
+      <div><p class="eyebrow">Open source</p><h2>Run SAGE locally.</h2><p>Python, scikit-learn and Joblib power the router. The site uses native JavaScript and SVG. MiniLM was used in the offline experiments.</p><div class="actions"><a class="button primary" href="/playground">Open playground</a><a class="button" href="https://github.com/prateek071011/UCS-503P">GitHub repository</a></div></div>
+      <div class="frame setup"><h3>Windows setup</h3><pre><code>python -m pip install -r code/sage/requirements.txt
+.\code\start_sage.bat</code></pre><p>Use Python 3.12 and run both commands from the repository root. Open the URL printed by the launcher.</p><div class="downloads"><a href="/api/results" download="sage-results.json">Holdout JSON</a><a href="/comparison.csv" download>Comparison CSV</a><a href="/api/validation" download="sage-validation.json">Validation trials</a><a href="/api/split" download="sage-split.json">Grouped split</a><a href="/api/statement" download="sage-statement-results.json">Statement experiments</a><a href="/api/research" download="sage-replay.json">Benchmark replay</a></div></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="shell"><a class="wordmark" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>SAGE</a><span>SAGE – Resource Aware Routing</span><a href="#overview">Back to top</a></div></footer>
+<div id="chart-tooltip" class="tooltip" role="tooltip" hidden></div>
+</body>
+</html>
+

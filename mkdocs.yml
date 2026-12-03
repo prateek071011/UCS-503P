@@ -1,0 +1,40 @@
+site_name: "SAGE | UCS503P Project Documentation"
+site_url: https://prateek071011.github.io/UCS-503P/
+repo_url: https://github.com/prateek071011/UCS-503P
+repo_name: prateek071011/UCS-503P
+edit_uri: edit/main/docs/
+theme:
+  name: material
+  logo: assets/tiet-logo.svg
+  favicon: assets/favicon.png
+  features:
+    - navigation.footer
+    - navigation.top
+    - content.code.copy
+plugins:
+  - search
+hooks:
+  - docs_hooks.py
+markdown_extensions:
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - Overview: index.md
+  - Architecture and methodology: architecture.md
+  - Benchmark and results: results.md
+  - Installation and usage: usage.md
+  - Testing and reproducibility: verification.md
+  - Academic submission:
+      - Reports and team: academic.md
+      - Journals:
+          - Krishna Gautam: journals/Krishna_1024030733/index.md
+          - Prateek Yadav: journals/Prateek_1024031149/index.md
+          - Harshvardhan: journals/Harshvardhan_1024030744/index.md
+

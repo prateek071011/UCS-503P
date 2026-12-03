@@ -1,0 +1,643 @@
+{
+  "models": [
+    "Qwen2.5-Coder 3B",
+    "Qwen2.5-Coder 7B",
+    "Qwen2.5-Coder 14B"
+  ],
+  "seed": 2026,
+  "counts": {
+    "train": 1073,
+    "validation": 214,
+    "test": 213
+  },
+  "group_count": 1440,
+  "largest_group": 4,
+  "validation_constraint_met": true,
+  "validation_target": 0.4045794392523364,
+  "selected": {
+    "architecture": "TF-IDF",
+    "policy": [
+      "penalty",
+      0.075
+    ],
+    "accuracy": 0.40654205607476634,
+    "tokens": 774.126168224299,
+    "compute": 4146.845794392523,
+    "recorded_seconds": 8.655355140186915,
+    "selection_counts": [
+      93.0,
+      56.0,
+      65.0
+    ]
+  },
+  "test": {
+    "Qwen2.5-Coder 3B": {
+      "accuracy": 0.39906103286384975,
+      "tokens": 775.8920187793427,
+      "compute": 2327.676056338028,
+      "recorded_seconds": 5.07981690140845,
+      "selection_counts": [
+        213.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Qwen2.5-Coder 7B": {
+      "accuracy": 0.4413145539906103,
+      "tokens": 611.2582159624413,
+      "compute": 4278.807511737089,
+      "recorded_seconds": 3.389422535211267,
+      "selection_counts": [
+        0.0,
+        213.0,
+        0.0
+      ]
+    },
+    "Qwen2.5-Coder 14B": {
+      "accuracy": 0.4835680751173709,
+      "tokens": 756.6901408450705,
+      "compute": 10593.661971830987,
+      "recorded_seconds": 30.721981220657277,
+      "selection_counts": [
+        0.0,
+        0.0,
+        213.0
+      ]
+    },
+    "SAGE": {
+      "accuracy": 0.4694835680751174,
+      "tokens": 712.9859154929577,
+      "compute": 3935.582159624413,
+      "recorded_seconds": 7.1038873239436615,
+      "selection_counts": [
+        82.0,
+        77.0,
+        54.0
+      ]
+    },
+    "Compute-matched random (expected)": {
+      "accuracy": 0.41549940941073427,
+      "tokens": 772.1568543306339,
+      "compute": 3935.582159624413,
+      "recorded_seconds": 10.067750939998417,
+      "selection_counts": [
+        171.56707191357776,
+        0.0,
+        41.432928086422166
+      ]
+    },
+    "Oracle (observed upper bound)": {
+      "accuracy": 0.5446009389671361,
+      "tokens": 728.413145539906,
+      "compute": 2651.6150234741785,
+      "recorded_seconds": 4.926244131455399,
+      "selection_counts": [
+        180.0,
+        23.0,
+        10.0
+      ]
+    }
+  },
+  "random_mixture": [
+    0.8054792108618667,
+    0.0,
+    0.19452078913813325
+  ],
+  "compute_savings": 0.628496532163354,
+  "token_savings": 0.057757096323871715,
+  "router_ms_median": 1.731600146740675,
+  "router_ms_p95": 8.687099907547228,
+  "paraphrases": [
+    {
+      "prompts": [
+        "Write a Python function that returns whether a string reads the same forward and backward.",
+        "Given a string, return true if reversing it produces the original string.",
+        "Implement a palindrome check for an input string."
+      ],
+      "routes": [
+        {
+          "selected": "Qwen2.5-Coder 7B",
+          "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+          "models": [
+            {
+              "model": "Qwen2.5-Coder 3B",
+              "probability": 0.6239257830150321,
+              "tokens": 582.6238716687221,
+              "compute": 1747.8716150061664
+            },
+            {
+              "model": "Qwen2.5-Coder 7B",
+              "probability": 0.7361012335796934,
+              "tokens": 433.2084890906637,
+              "compute": 3032.459423634646
+            },
+            {
+              "model": "Qwen2.5-Coder 14B",
+              "probability": 0.6714023850015893,
+              "tokens": 517.8953743681668,
+              "compute": 7250.535241154335
+            }
+          ],
+          "compute_savings": 0.5817606117652829,
+          "token_savings": 0.16352122353056586,
+          "low_confidence": false,
+          "router_ms": 1.0224999859929085
+        },
+        {
+          "selected": "Qwen2.5-Coder 7B",
+          "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+          "models": [
+            {
+              "model": "Qwen2.5-Coder 3B",
+              "probability": 0.7345344914059411,
+              "tokens": 567.3446432459943,
+              "compute": 1702.033929737983
+            },
+            {
+              "model": "Qwen2.5-Coder 7B",
+              "probability": 0.7875048488799489,
+              "tokens": 438.40284960811084,
+              "compute": 3068.819947256776
+            },
+            {
+              "model": "Qwen2.5-Coder 14B",
+              "probability": 0.8320217109639845,
+              "tokens": 525.9447063013973,
+              "compute": 7363.225888219563
+            }
+          ],
+          "compute_savings": 0.5832234412139133,
+          "token_savings": 0.16644688242782668,
+          "low_confidence": false,
+          "router_ms": 0.8388003334403038
+        },
+        {
+          "selected": "Qwen2.5-Coder 7B",
+          "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+          "models": [
+            {
+              "model": "Qwen2.5-Coder 3B",
+              "probability": 0.6501724292273956,
+              "tokens": 652.9717906045018,
+              "compute": 1958.9153718135055
+            },
+            {
+              "model": "Qwen2.5-Coder 7B",
+              "probability": 0.7165087828651272,
+              "tokens": 502.6434442311537,
+              "compute": 3518.5041096180757
+            },
+            {
+              "model": "Qwen2.5-Coder 14B",
+              "probability": 0.740379203361738,
+              "tokens": 608.0186776150726,
+              "compute": 8512.261486611016
+            }
+          ],
+          "compute_savings": 0.5866546022872593,
+          "token_savings": 0.1733092045745187,
+          "low_confidence": false,
+          "router_ms": 0.8232002146542072
+        }
+      ],
+      "unanimous": true
+    },
+    {
+      "prompts": [
+        "Given an unsorted list of integers and a target, return the indices of two entries that add up to the target.",
+        "Find two distinct positions in an unsorted integer array whose values sum to a given number.",
+        "Implement Two Sum for an unsorted array, returning the pair of indices."
+      ],
+      "routes": [
+        {
+          "selected": "Qwen2.5-Coder 3B",
+          "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+          "models": [
+            {
+              "model": "Qwen2.5-Coder 3B",
+              "probability": 0.6911047829228483,
+              "tokens": 672.714002579116,
+              "compute": 2018.1420077373482
+            },
+            {
+              "model": "Qwen2.5-Coder 7B",
+              "probability": 0.7015492593031157,
+              "tokens": 505.924512251654,
+              "compute": 3541.471585761578
+            },
+            {
+              "model": "Qwen2.5-Coder 14B",
+              "probability": 0.7787151020916974,
+              "tokens": 625.0855753811092,
+              "compute": 8751.198055335528
+            }
+          ],
+          "compute_savings": 0.7693867748191455,
+          "token_savings": -0.0761950508439877,
+          "low_confidence": false,
+          "router_ms": 0.783899798989296
+        },
+        {
+          "selected": "Qwen2.5-Coder 7B",
+          "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+          "models": [
+            {
+              "model": "Qwen2.5-Coder 3B",
+              "probability": 0.368287365458671,
+              "tokens": 715.4532396071777,
+              "compute": 2146.359718821533
+            },
+            {
+              "model": "Qwen2.5-Coder 7B",
+              "probability": 0.5519017381639654,
+              "tokens": 539.9798174020287,
+              "compute": 3779.858721814201
+            },
+            {
+              "model": "Qwen2.5-Coder 14B",
+              "probability": 0.4190232728921456,
+              "tokens": 683.9498036785258,
+              "compute": 9575.29725149936
+            }
+          ],
+          "compute_savings": 0.6052489418829972,
+          "token_savings": 0.21049788376599443,
+          "low_confidence": false,
+          "router_ms": 0.9363000281155109
+        },
+        {
+          "selected": "Qwen2.5-Coder 7B",
+          "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+          "models": [
+            {
+              "model": "Qwen2.5-Coder 3B",
+              "probability": 0.4399815734061637,
+              "tokens": 742.4576532395197,
+              "compute": 2227.3729597185593
+            },
+            {
+              "model": "Qwen2.5-Coder 7B",
+              "probability": 0.5195061991410294,
+              "tokens": 564.62497143093,
+              "compute": 3952.37480001651
+            },
+            {
+              "model": "Qwen2.5-Coder 14B",
+              "probability": 0.5263423747519483,
+              "tokens": 710.7231019771879,
+              "compute": 9950.12342768063
+            }
+          ],
+          "compute_savings": 0.6027813294233871,
+          "token_savings": 0.20556265884677427,
+          "low_confidence": false,
+          "router_ms": 0.7845996879041195
+        }
+      ],
+      "unanimous": false
+    },
+    {
+      "prompts": [
+        "Given a weighted directed graph with nonnegative edges, compute shortest distances from the source to every vertex.",
+        "Implement single-source shortest paths on a directed graph with nonnegative weights.",
+        "Return the minimum path cost from a start vertex to all nodes in a directed nonnegative-weight graph."
+      ],
+      "routes": [
+        {
+          "selected": "Qwen2.5-Coder 7B",
+          "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+          "models": [
+            {
+              "model": "Qwen2.5-Coder 3B",
+              "probability": 0.40626606789261366,
+              "tokens": 784.6104397678791,
+              "compute": 2353.8313193036374
+            },
+            {
+              "model": "Qwen2.5-Coder 7B",
+              "probability": 0.5007019700754075,
+              "tokens": 588.628523906564,
+              "compute": 4120.399667345949
+            },
+            {
+              "model": "Qwen2.5-Coder 14B",
+              "probability": 0.5263816977696594,
+              "tokens": 728.9838033460339,
+              "compute": 10205.773246844476
+            }
+          ],
+          "compute_savings": 0.5962677625999642,
+          "token_savings": 0.19253552519992834,
+          "low_confidence": false,
+          "router_ms": 0.8877003565430641
+        },
+        {
+          "selected": "Qwen2.5-Coder 7B",
+          "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+          "models": [
+            {
+              "model": "Qwen2.5-Coder 3B",
+              "probability": 0.44188999062347706,
+              "tokens": 752.7992363462786,
+              "compute": 2258.3977090388357
+            },
+            {
+              "model": "Qwen2.5-Coder 7B",
+              "probability": 0.5399060816646148,
+              "tokens": 569.1320629148124,
+              "compute": 3983.924440403687
+            },
+            {
+              "model": "Qwen2.5-Coder 14B",
+              "probability": 0.6023897313879973,
+              "tokens": 702.4728265446596,
+              "compute": 9834.619571625235
+            }
+          ],
+          "compute_savings": 0.5949081292480216,
+          "token_savings": 0.1898162584960431,
+          "low_confidence": false,
+          "router_ms": 0.8441000245511532
+        },
+        {
+          "selected": "Qwen2.5-Coder 14B",
+          "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+          "models": [
+            {
+              "model": "Qwen2.5-Coder 3B",
+              "probability": 0.46001206756395513,
+              "tokens": 751.0728503035082,
+              "compute": 2253.2185509105248
+            },
+            {
+              "model": "Qwen2.5-Coder 7B",
+              "probability": 0.5739586640232459,
+              "tokens": 561.630644484766,
+              "compute": 3931.414511393362
+            },
+            {
+              "model": "Qwen2.5-Coder 14B",
+              "probability": 0.6607952267564249,
+              "tokens": 704.1328760049176,
+              "compute": 9857.860264068848
+            }
+          ],
+          "compute_savings": 0.0,
+          "token_savings": 0.0,
+          "low_confidence": false,
+          "router_ms": 0.7714997045695782
+        }
+      ],
+      "unanimous": false
+    },
+    {
+      "prompts": [
+        "Compute the minimum number of edits to turn one string into another using insertions, deletions and substitutions.",
+        "Return the Levenshtein distance between two strings, with unit costs for insert, delete and replace.",
+        "Find the smallest count of character insertions, removals and replacements needed to transform one string into another."
+      ],
+      "routes": [
+        {
+          "selected": "Qwen2.5-Coder 7B",
+          "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+          "models": [
+            {
+              "model": "Qwen2.5-Coder 3B",
+              "probability": 0.39770636665320536,
+              "tokens": 761.730726283108,
+              "compute": 2285.1921788493237
+            },
+            {
+              "model": "Qwen2.5-Coder 7B",
+              "probability": 0.5182349046473228,
+              "tokens": 555.0191054498347,
+              "compute": 3885.133738148843
+            },
+            {
+              "model": "Qwen2.5-Coder 14B",
+              "probability": 0.4879817253724137,
+              "tokens": 695.136957563977,
+              "compute": 9731.917405895678
+            }
+          ],
+          "compute_savings": 0.6007843494648654,
+          "token_savings": 0.20156869892973084,
+          "low_confidence": false,
+          "router_ms": 0.7535000331699848
+        },
+        {
+          "selected": "Qwen2.5-Coder 3B",
+          "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+          "models": [
+            {
+              "model": "Qwen2.5-Coder 3B",
+              "probability": 0.614255533734226,
+              "tokens": 667.0188317476793,
+              "compute": 2001.056495243038
+            },
+            {
+              "model": "Qwen2.5-Coder 7B",
+              "probability": 0.5958073562908373,
+              "tokens": 513.3952332370849,
+              "compute": 3593.766632659594
+            },
+            {
+              "model": "Qwen2.5-Coder 14B",
+              "probability": 0.6799626414240831,
+              "tokens": 614.8207910085057,
+              "compute": 8607.49107411908
+            }
+          ],
+          "compute_savings": 0.767521513759126,
+          "token_savings": -0.0848996024574118,
+          "low_confidence": false,
+          "router_ms": 0.7458999752998352
+        },
+        {
+          "selected": "Qwen2.5-Coder 7B",
+          "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+          "models": [
+            {
+              "model": "Qwen2.5-Coder 3B",
+              "probability": 0.3520590373022877,
+              "tokens": 726.1870991372532,
+              "compute": 2178.5612974117594
+            },
+            {
+              "model": "Qwen2.5-Coder 7B",
+              "probability": 0.574762030450102,
+              "tokens": 531.8518902337869,
+              "compute": 3722.963231636508
+            },
+            {
+              "model": "Qwen2.5-Coder 14B",
+              "probability": 0.5834496360758035,
+              "tokens": 652.0498083402339,
+              "compute": 9128.697316763275
+            }
+          ],
+          "compute_savings": 0.5921692764640218,
+          "token_savings": 0.1843385529280438,
+          "low_confidence": false,
+          "router_ms": 0.7833000272512436
+        }
+      ],
+      "unanimous": false
+    },
+    {
+      "prompts": [
+        "Return whether a string of round, square and curly brackets is properly balanced and nested.",
+        "Check that each opening parenthesis, bracket or brace closes in the correct nesting order.",
+        "Validate matching delimiters in a string containing only parentheses, square brackets and braces."
+      ],
+      "routes": [
+        {
+          "selected": "Qwen2.5-Coder 14B",
+          "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+          "models": [
+            {
+              "model": "Qwen2.5-Coder 3B",
+              "probability": 0.6503337828727968,
+              "tokens": 625.5537600469048,
+              "compute": 1876.6612801407146
+            },
+            {
+              "model": "Qwen2.5-Coder 7B",
+              "probability": 0.7044415762647995,
+              "tokens": 480.456312083522,
+              "compute": 3363.194184584654
+            },
+            {
+              "model": "Qwen2.5-Coder 14B",
+              "probability": 0.7723018022289381,
+              "tokens": 575.0853754041322,
+              "compute": 8051.19525565785
+            }
+          ],
+          "compute_savings": 0.0,
+          "token_savings": 0.0,
+          "low_confidence": false,
+          "router_ms": 0.7473998703062534
+        },
+        {
+          "selected": "Qwen2.5-Coder 7B",
+          "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+          "models": [
+            {
+              "model": "Qwen2.5-Coder 3B",
+              "probability": 0.38913331512539295,
+              "tokens": 761.5923972031832,
+              "compute": 2284.7771916095494
+            },
+            {
+              "model": "Qwen2.5-Coder 7B",
+              "probability": 0.46511377181013785,
+              "tokens": 581.2630153974487,
+              "compute": 4068.841107782141
+            },
+            {
+              "model": "Qwen2.5-Coder 14B",
+              "probability": 0.5008871840068908,
+              "tokens": 719.5971379781021,
+              "compute": 10074.359931693429
+            }
+          ],
+          "compute_savings": 0.5961191445044789,
+          "token_savings": 0.1922382890089579,
+          "low_confidence": true,
+          "router_ms": 0.7246998138725758
+        },
+        {
+          "selected": "Qwen2.5-Coder 14B",
+          "rationale": "Highest score after applying the workload penalty (lambda 0.075).",
+          "models": [
+            {
+              "model": "Qwen2.5-Coder 3B",
+              "probability": 0.45892159413266276,
+              "tokens": 698.6869059739605,
+              "compute": 2096.0607179218814
+            },
+            {
+              "model": "Qwen2.5-Coder 7B",
+              "probability": 0.5856322864633378,
+              "tokens": 521.6142832459027,
+              "compute": 3651.299982721319
+            },
+            {
+              "model": "Qwen2.5-Coder 14B",
+              "probability": 0.6710194535161403,
+              "tokens": 630.8346324252941,
+              "compute": 8831.684853954117
+            }
+          ],
+          "compute_savings": 0.0,
+          "token_savings": 0.0,
+          "low_confidence": false,
+          "router_ms": 0.9878003038465977
+        }
+      ],
+      "unanimous": false
+    }
+  ],
+  "historical": {
+    "problems": 225,
+    "strategies": {
+      "qwen2.5-coder:3b": {
+        "accuracy": 0.39111111111111113,
+        "tokens": 763.9066666666666,
+        "compute": 2291.72,
+        "recorded_seconds": 5.069404444444444,
+        "selection_counts": [
+          225.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qwen2.5-coder:7b": {
+        "accuracy": 0.4177777777777778,
+        "tokens": 582.5733333333334,
+        "compute": 4078.0133333333333,
+        "recorded_seconds": 3.0357911111111107,
+        "selection_counts": [
+          0.0,
+          225.0,
+          0.0
+        ]
+      },
+      "qwen2.5-coder:14b": {
+        "accuracy": 0.48,
+        "tokens": 732.0222222222222,
+        "compute": 10248.31111111111,
+        "recorded_seconds": 29.147626666666667,
+        "selection_counts": [
+          0.0,
+          0.0,
+          225.0
+        ]
+      },
+      "SAGE": {
+        "accuracy": 0.4622222222222222,
+        "tokens": 665.1111111111111,
+        "compute": 6114.111111111111,
+        "recorded_seconds": 12.850053333333333,
+        "selection_counts": [
+          32.0,
+          82.0,
+          111.0
+        ]
+      }
+    },
+    "matches_reported_accuracy_and_compute": {
+      "qwen2.5-coder:3b": true,
+      "qwen2.5-coder:7b": true,
+      "qwen2.5-coder:14b": true,
+      "SAGE": true
+    },
+    "tfidf_status": "Reported only; original fitted artifact or experiment output unavailable."
+  },
+  "notes": [
+    "Previously inspected data; this new grouped holdout is an internal estimate.",
+    "Workload is billions of parameters multiplied by recorded total tokens.",
+    "Recorded generation times are from different machines."
+  ]
+}

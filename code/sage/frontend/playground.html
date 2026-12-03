@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d15">
+<title>Experimental Playground | SAGE</title>
+<link rel="stylesheet" href="/dashboard.css">
+<script type="module" src="/playground.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="wordmark" href="/" aria-label="SAGE home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>SAGE</a>
+    <nav aria-label="Playground navigation"><a href="#playground">Live routing</a><a href="#paraphrases">Paraphrases</a><a href="#replay">Benchmark replay</a></nav>
+    <a class="button button-quiet nav-action" href="/">Research site</a>
+  </div>
+</header>
+<main id="main">
+  <div class="play-hero"><div class="shell"><p class="eyebrow">SAGE research tools</p><h1>Experimental playground</h1><p class="lede">Route a new prompt, compare alternative phrasings, or inspect recorded benchmark outcomes.</p></div></div>
+  <div class="shell play-main">
+    <section id="playground" class="frame">
+      <h2>Live routing</h2><p>Predictions come from the deployed SAGE router. This tool performs model selection only.</p>
+      <form id="routing-form" class="play-form">
+        <label for="prompt">Coding prompt</label>
+        <textarea id="prompt" maxlength="30000" rows="5" required placeholder="Write a function that returns the maximum sum of any subarray of length k."></textarea>
+        <button class="button primary" type="submit">Route prompt</button>
+      </form>
+      <div id="routing-output" aria-live="polite"></div>
+    </section>
+    <section id="paraphrases" class="frame">
+      <h2>Paraphrase testing</h2><p>Enter two to twelve equivalent prompts, one per line.</p>
+      <form id="paraphrase-form" class="play-form">
+        <label for="variants">Prompt variants</label><textarea id="variants" rows="5" required></textarea>
+        <div class="actions"><button class="button primary" type="submit">Compare routes</button><button class="button" type="button" id="load-example" disabled>Load saved example</button></div>
+      </form>
+      <div id="paraphrase-output" aria-live="polite"></div>
+    </section>
+    <section id="replay" class="frame">
+      <h2>Benchmark replay</h2><p>Explore the grouped holdout. Predicted values come from the frozen router. Verified verdicts, recorded tokens and times come from the archived coding-model runs.</p>
+      <div class="replay-controls"><label for="replay-task">Archived task</label><select id="replay-task" disabled><option>Loading archived tasks…</option></select></div>
+      <div id="replay-output" aria-live="polite"></div>
+    </section>
+  </div>
+</main>
+<footer class="site-footer"><div class="shell"><a class="wordmark" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>SAGE</a><span>Experimental playground</span><a href="/">Research site</a></div></footer>
+</body>
+</html>
+

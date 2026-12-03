@@ -1,0 +1,628 @@
+% =====================================================================
+%  SAGE -- End-Semester Report (UCS503P)
+%  Follows the TIET report template layout (report class, 12pt, twoside).
+%  Compile: pdflatex twice (or use Overleaf); references are embedded.
+% =====================================================================
+
+
+\documentclass[12pt,letterpaper,twoside,openany]{report}
+
+% ---------------------------------------------------------------------
+%  Packages
+% ---------------------------------------------------------------------
+\usepackage[inner=1.5in,outer=1in,top=1.4in,bottom=1.2in,headheight=15pt,headsep=0.35in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage[table]{xcolor}
+\usepackage{caption}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+% ---------------------------------------------------------------------
+%  Report details -- edit here
+% ---------------------------------------------------------------------
+\newcommand{\coursecode}{UCS503P}
+\newcommand{\coursetitle}{Software Engineering}
+
+% ---------------------------------------------------------------------
+%  Colours and helpers
+% ---------------------------------------------------------------------
+\definecolor{q3b}{HTML}{9AA5B1}
+\definecolor{q7b}{HTML}{2F4B7C}
+\definecolor{q14b}{HTML}{C8553D}
+\definecolor{dsv2}{HTML}{4C9A6A}
+\newcommand{\tbd}{\textcolor{black!50}{\textit{tbd}}}
+\DeclareRobustCommand{\code}[1]{\texttt{\detokenize{#1}}}
+\setlength{\emergencystretch}{3em}
+\makeatletter\setlength{\@fptop}{0pt}\makeatother
+\captionsetup{font=small,labelfont=bf}
+\setlist{itemsep=2pt,topsep=4pt}
+\renewcommand{\arraystretch}{1.18}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\lstset{basicstyle=\ttfamily\footnotesize,frame=single,columns=fullflexible,
+        breaklines=true,xleftmargin=4pt,xrightmargin=4pt,aboveskip=8pt,belowskip=6pt}
+
+% ---------------------------------------------------------------------
+%  Chapter headings (right-aligned, rule underneath) and running heads
+% ---------------------------------------------------------------------
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\filleft}
+  {\large\chaptertitlename\ \thechapter}
+  {4pt}
+  {\huge}
+  [{\vspace{2pt}\titlerule[0.6pt]}]
+\titleformat{name=\chapter,numberless}[display]
+  {\normalfont\bfseries\filleft}
+  {}
+  {0pt}
+  {\huge}
+  [{\vspace{2pt}\titlerule[0.6pt]}]
+\titlespacing*{\chapter}{0pt}{0pt}{30pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\thepage\quad\coursecode\ - \coursetitle}
+\fancyhead[RO]{\small\coursecode\ - \coursetitle\quad\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}}
+
+\usepackage{booktabs,tabularx}
+\definecolor{sagegreen}{HTML}{087F70}
+\graphicspath{{figures/}}
+\begin{document}
+\begin{titlepage}
+\centering
+\vspace*{0.6in}
+{\bfseries \coursecode\ - \coursetitle\par}
+\vspace{0.55in}
+{\LARGE SAGE: Smart Adaptive Gating Engine\par}
+\vspace{4pt}
+{\large for Cost-Efficient Code-Model Selection\par}
+\vspace{8pt}
+{\small End-Semester Report: Benchmarking, Resource-Aware Routing\\ and Web-Based Evaluation\par}
+\vspace{0.75in}
+{\bfseries\large Submitted by:\par}
+\vspace{6pt}
+\begin{tabular}{l l}
+\texttt{1024030733} & Krishna Gautam\\
+\texttt{1024031149} & Prateek Yadav\\
+\texttt{1024030744} & Harshvardhan\\
+\end{tabular}\par
+\vspace{0.8in}
+{\bfseries\large Submitted to:\par}
+\vspace{6pt}
+{\small Ms. Paramveer Sidhu\par}
+\vfill
+{End-Semester Evaluation (EST)\par}
+\vspace{4pt}
+{\bfseries Computer Science and Engineering Department\par}
+\vspace{2pt}
+{\small Thapar Institute of Engineering and Technology, Patiala\par}
+\vspace*{0.4in}
+\end{titlepage}
+
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{Abstract}
+SAGE (Smart Adaptive Gating Engine) is a prompt-only routing system for selecting among coding large language models (LLMs) while reducing their estimated computational workload. The first phase assembled 1,500 Python tasks from four public benchmarks and collected 6,000 attempts across four fully evaluated models. The second phase used the three dense Qwen2.5-Coder sizes (3B, 7B and 14B) to train independent success classifiers and token regressors. A grouped, source-stratified split of 1,073 training, 214 validation and 213 holdout tasks was used to compare TF-IDF, MiniLM and hybrid representations across 54 routing policies. The selected TF-IDF router uses logistic regression, Ridge regression and a workload penalty of 0.075. On the internal grouped holdout, it solved 100 of 213 tasks (46.95\%) compared with 103 (48.36\%) for the 14B model, retaining 97.09\% of the latter's solved-task count while reducing the mean parameter--token workload proxy by 62.85\%. It exceeded a compute-matched random comparator by 5.40 percentage points and had a median warm routing latency of 1.73 ms. Further experiments exposed sensitivity to prompt wording and format; statement normalization removed drift for controlled formatting edits but did not improve overall routing stability. The selected router is served through a local Python HTTP API and an interactive research dashboard. This report distinguishes archived execution evidence from live predictions and describes the limitations of the internal benchmark, resource proxy and publication permissions.
+
+\textbf{Keywords:} LLM routing, code generation, TF-IDF, logistic regression, Ridge regression, resource-aware inference, benchmark replay.
+\tableofcontents
+\listoffigures
+\listoftables
+\chapter{Introduction}
+\section{Background and motivation}
+Coding assistants can use multiple model sizes, but always selecting a larger model wastes resources on tasks a smaller model can solve. Conversely, always selecting the smallest model sacrifices correctness. SAGE learns from actual test verdicts rather than assuming that model size or a human difficulty label determines success. The project addresses selection before generation; the delivered dashboard does not execute new LLM-generated code.
+\section{Problem statement}
+Given a coding prompt $q$, choose one model from a fixed pool so that expected success remains high while expected workload is low. Training uses archived per-problem, per-model outcomes and resource observations. At inference, only prompt text is supplied to the learned router. Neither test verdicts nor reference solutions are inputs to its decision.
+\section{Objectives and scope}
+\begin{enumerate}
+\item Assemble and validate a diverse 1,500-task benchmark and automated evaluation harness.
+\item Characterize the candidate models by verified execution, failure modes and token usage.
+\item Compare lightweight lexical, semantic and hybrid predictors and optimize a resource-aware routing policy on validation data.
+\item Evaluate the frozen policy against fixed models, matched random routing and a hindsight oracle; investigate calibration, complexity and paraphrase robustness.
+\item Implement a reproducible local API and dashboard with live routing predictions and archived benchmark replay.
+\end{enumerate}
+The original proposal included four-model routing, live generation and escalation. The completed implementation routes among three dense Qwen models; DeepSeek remains part of historical profiling. Live generation, retries and automated escalation are future work, not completed functionality.
+\section{Related work}
+FrugalGPT explores cost-aware LLM cascades \cite{chen2023frugalgpt}; RouteLLM learns preference-based routing \cite{ong2024routellm}; Hybrid LLM studies quality-aware query routing \cite{ding2024hybrid}. CoDyn investigates dynamic model selection for coding tasks \cite{codyn}. SAGE is a research-inspired engineering project, not a claim of invention of LLM routing. Its implementation jointly estimates binary execution success and model-specific total token use using lightweight predictors. It evaluates a parameter--token proxy, not the same monetary-cost measure used by other routing studies. No cross-paper numerical superiority is claimed, because tasks, models and cost definitions differ.
+\chapter{Benchmark and Offline Evaluation}
+\section{Dataset construction}
+The mid-semester phase selected tasks from MBPP \cite{austin2021mbpp}, HumanEval+ \cite{chen2021humaneval,liu2023evalplus}, APPS \cite{hendrycks2021apps} and CodeContests \cite{li2022alphacode}. Function tasks use assertions or official checker functions; stdin/stdout tasks compare program output against expected results. The historical report records that all retained reference solutions passed. Source labels are retained rather than assigned artificially; unlabeled function tasks remain unlabeled.
+\begin{table}[!htbp]
+\centering
+\small
+\begin{tabular}{|l|l|r|L{2.7cm}|}
+\hline
+\textbf{Source} & \textbf{Hugging Face ID} & \textbf{Problems} & \textbf{Task type}\\
+\hline
+MBPP & \scriptsize\texttt{google-research-datasets/mbpp} & 387 & function\\
+HumanEval+ & \code{evalplus/humanevalplus} & 163 & function\\
+APPS & \code{codeparrot/apps} & 600 & stdin/stdout\\
+CodeContests & \code{deepmind/code_contests} & 350 & stdin/stdout\\
+\hline
+\textbf{Total} & & \textbf{1,500} & 550 function + 950 stdin/stdout\\
+\hline
+\end{tabular}
+\caption{Benchmark sources.}
+\label{tab:sources}
+\end{table}
+\begin{table}[!htbp]
+\centering
+\small
+\begin{tabular}{|l|r|l|}
+\hline
+\textbf{Difficulty} & \textbf{Count} & \textbf{Where it comes from}\\
+\hline
+\code{null} & 550 & MBPP + HumanEval+ (no labels in the source)\\
+easy & 336 & APPS introductory (239) + CodeContests rating $<$ 1300 (97)\\
+interview & 122 & APPS interview\\
+competition & 302 & APPS competition (239) + unrated CodeContests (63)\\
+medium & 63 & CodeContests rating 1300--1699\\
+hard & 127 & CodeContests rating $\geq$ 1700\\
+\hline
+\end{tabular}
+\caption{Difficulty distribution of the benchmark.}
+\label{tab:difficulty}
+\end{table}
+\section{Exploratory data analysis and quality checks}
+The supplied JSONL was inspected directly during preparation of this report. It contains 1,500 unique problem IDs. The ID, source, task type, prompt, tests and reference fields are non-null in every record; the only null field is human difficulty (550 records). These unlabeled tasks are retained because router supervision is the observed model verdict rather than a manually assigned difficulty. Prompt lengths, counted by whitespace-separated words, range from 5 to 1,070 with a median of 205.5. This illustrates the substantial variation in the text supplied to the router.
+\begin{table}[htbp]\centering\small
+\begin{tabular}{lrrr}\toprule Source & Tasks & Share (\%) & Median prompt words\\\midrule MBPP&387&25.80&36\\HumanEval+&163&10.87&60\\APPS&600&40.00&300\\CodeContests&350&23.33&361\\\bottomrule\end{tabular}\caption{Source distribution and prompt length statistics computed from the uploaded JSONL.}\end{table}
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}\begin{axis}[ybar,width=.9\textwidth,height=5.5cm,ymin=0,ymax=700,ylabel={Problem count},symbolic x coords={MBPP,HumanEval+,APPS,CodeContests},xtick=data,nodes near coords,bar width=23pt,grid=major,grid style={black!10},enlarge x limits=.17,tick label style={font=\footnotesize}]
+\addplot[fill=q7b!75,draw=none] coordinates {(MBPP,387)(HumanEval+,163)(APPS,600)(CodeContests,350)};
+\end{axis}\end{tikzpicture}\caption{Benchmark composition before model training.}\end{figure}
+The combined archive contains 6,310 rows: 6,000 from four complete model profiles and 310 additional partial DeepSeek-R1 attempts (248 at 7B, 59 at 14B and 3 at 8B). The partial runs are not comparable to the fully evaluated models and are excluded from the principal tables and router. The final training code filters exactly the three Qwen model tags, giving 4,500 task--model observations. The three Qwen and full DeepSeek-Coder pass counts in the historical table agree with the supplied combined archive. The report does not assume that the additional partial runs were evaluated on a representative sample.
+\section{Record schema and evaluation pipeline}
+Each benchmark row contains problem ID, source, task type, prompt, tests, reference solution and human difficulty. The archived outcome records contain model identity, graded verdict, token counts and generation time. The final repository contains a Docker-based evaluator and checker implementation. The historical report also documents subprocess timeouts and regrading of saved code. Isolation and timeout controls reduce accidental execution risks; they are not proof of a security boundary against arbitrary adversarial programs.
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[node distance=5mm, b/.style={draw,rounded corners,align=center,text width=10cm,minimum height=9mm,fill=black!3},a/.style={-{Stealth},thick}]
+\node[b](a){Select and verify reference solutions (1,500 tasks)};
+\node[b,below=of a](b){Build model prompt and generate using Ollama};
+\node[b,below=of b](c){Extract Python code and execute with tests and timeout};
+\node[b,below=of c](d){Record checker verdict, failure type, tokens and generation time};
+\node[b,below=of d](e){Join archived outcomes by problem ID and model};
+\draw[a](a)--(b);\draw[a](b)--(c);\draw[a](c)--(d);\draw[a](d)--(e);
+\end{tikzpicture}
+\caption{Offline measurement pipeline used to produce routing supervision.}\end{figure}
+\section{Historical model profiles}
+The original four-model experiment used three Qwen2.5-Coder sizes \cite{hui2024qwen25coder} and DeepSeek-Coder-V2-Lite \cite{deepseek2024coderv2}. Local Ollama serving \cite{ollama} avoided per-call API charges, not electricity or hardware costs. Temperature and seed were fixed, but machine and decoding limits varied. Results below are historical benchmark measurements, not the grouped holdout results of the final router.
+\begin{table}[!htbp]
+\centering
+\small
+\begin{tabular}{|l|r|r|r|}
+\hline
+\textbf{Model} & \textbf{Max output} & \textbf{Context} & \textbf{Output-limit hits}\\
+\hline
+Qwen2.5-Coder 3B & 4,096 & 4,096 & 12\\
+Qwen2.5-Coder 7B & 1,024 & 8,192 & 13\\
+Qwen2.5-Coder 14B & 1,024 & 8,192 & 218\\
+DeepSeek-Coder-V2-Lite 16B & 8,192 & 16,384 & 1\\
+\hline
+\end{tabular}
+\caption{Generation settings per model, in tokens. Of the Qwen 14B's 218 output-limit hits, 168 are repetition loops and 50 are long answers cut off at 1,024 tokens.}
+\label{tab:settings}
+\end{table}
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{|l|r|r|r|r|}
+\hline
+ & \textbf{Qwen 3B} & \textbf{Qwen 7B} & \textbf{Qwen 14B} & \textbf{DS-V2 16B}\\
+\hline
+\textbf{Overall (1,500)} & 507 (33.8\%) & 606 (40.4\%) & \textbf{678 (45.2\%)} & 628 (41.9\%)\\
+\hline
+MBPP (387) & 239 (61.8\%) & 304 (78.6\%) & \textbf{327 (84.5\%)} & 280 (72.4\%)\\
+HumanEval+ (163) & 130 (79.8\%) & 138 (84.7\%) & \textbf{140 (85.9\%)} & 120 (73.6\%)\\
+APPS (600) & 107 (17.8\%) & 126 (21.0\%) & 156 (26.0\%) & \textbf{173 (28.8\%)}\\
+CodeContests (350) & 31 (8.9\%) & 38 (10.9\%) & \textbf{55 (15.7\%)} & \textbf{55 (15.7\%)}\\
+\hline
+Function (550) & 369 (67.1\%) & 442 (80.4\%) & \textbf{467 (84.9\%)} & 400 (72.7\%)\\
+stdin/stdout (950) & 138 (14.5\%) & 164 (17.3\%) & 211 (22.2\%) & \textbf{228 (24.0\%)}\\
+\hline
+\end{tabular}
+\caption{pass@1 by source and task type (problems solved and percentage). Bold marks the best model in each row.}
+\label{tab:results}
+\end{table}
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{|l|r|r|r|r|}
+\hline
+\textbf{Difficulty} & \textbf{Qwen 3B} & \textbf{Qwen 7B} & \textbf{Qwen 14B} & \textbf{DS-V2 16B}\\
+\hline
+easy (336) & 91 (27.1\%) & 113 (33.6\%) & 141 (42.0\%) & \textbf{146 (43.5\%)}\\
+interview (122) & 10 (8.2\%) & 11 (9.0\%) & \textbf{22 (18.0\%)} & 18 (14.8\%)\\
+medium (63) & 6 (9.5\%) & 5 (7.9\%) & 5 (7.9\%) & \textbf{10 (15.9\%)}\\
+hard (127) & 3 (2.4\%) & 2 (1.6\%) & 2 (1.6\%) & \textbf{9 (7.1\%)}\\
+competition (302) & 28 (9.3\%) & 33 (10.9\%) & 41 (13.6\%) & \textbf{45 (14.9\%)}\\
+\hline
+\end{tabular}
+\caption{pass@1 on stdin/stdout problems by difficulty label. MBPP and HumanEval+ have no difficulty labels. Bold marks the best model in each row.}
+\label{tab:bydiff}
+\end{table}
+\begin{table}[!htbp]
+\centering
+\small
+\begin{tabular}{|l|r|r|r|r|}
+\hline
+\textbf{Status} & \textbf{Qwen 3B} & \textbf{Qwen 7B} & \textbf{Qwen 14B} & \textbf{DS-V2 16B}\\
+\hline
+\code{pass} & 507 & 606 & 678 & 628\\
+\code{output_mismatch} & 617 & 648 & 663 & 611\\
+\code{runtime_error} & 209 & 114 & 65 & 172\\
+\code{wrong_answer} & 134 & 100 & 72 & 54\\
+\code{timeout} & 31 & 32 & 22 & 31\\
+\code{syntax_error} & 2 & 0 & 0 & 4\\
+\hline
+\textbf{Total} & 1,500 & 1,500 & 1,500 & 1,500\\
+\hline
+\end{tabular}
+\caption[Result status counts over all 1,500 problems.]{Result status counts over all 1,500 problems. Some models copy the example assertions from the prompt into their own code; when their function is wrong, that copied assertion fails first and is recorded as a \code{runtime_error} instead of a \code{wrong_answer} (82 cases for DeepSeek-Coder-V2 and 22 for the Qwen 3B, all on MBPP). The problem fails either way, so pass rates are unaffected.}
+\label{tab:failures}
+\end{table}
+\begin{table}[!htbp]
+\centering
+\small
+\begin{tabular}{|l|r|r|r|r|}
+\hline
+ & \textbf{Qwen 3B} & \textbf{Qwen 7B} & \textbf{Qwen 14B} & \textbf{DS-V2 16B}\\
+\hline
+Median output tokens & 214 & 115 & 171 & 160\\
+Total output tokens & 498,354 & 215,441 & 442,896 & 287,146\\
+Mean generation time & 5.36~s & 3.23~s & 30.33~s & 4.15~s\\
+Repetition loops & 0 & 0 & 168 & 1\\
+\hline
+\end{tabular}
+\caption{Generation statistics per problem (total tokens over all 1,500). The models ran on different machines, so their times are not directly comparable.}
+\label{tab:gen}
+\end{table}
+\begin{table}[!htbp]
+\centering
+\small
+\begin{tabular}{|l|c|c|c|r|}
+\hline
+ & \multicolumn{3}{c|}{\textbf{Solved by}} & \\
+\cline{2-4}
+\textbf{Which models solved it} & \textbf{3B} & \textbf{7B} & \textbf{14B} & \textbf{Problems}\\
+\hline
+All three & Yes & Yes & Yes & 432\\
+7B and 14B only & -- & Yes & Yes & 112\\
+14B only & -- & -- & Yes & 105\\
+3B and 14B only & Yes & -- & Yes & 29\\
+3B and 7B only & Yes & Yes & -- & 17\\
+7B only & -- & Yes & -- & 45\\
+3B only & Yes & -- & -- & 29\\
+None of the three & -- & -- & -- & 731\\
+\hline
+\multicolumn{4}{|l|}{\textbf{Total}} & 1,500\\
+\hline
+\end{tabular}
+\caption{Problem overlap across the three Qwen2.5-Coder models. Each row counts the problems solved by exactly that combination of models: ``Yes'' means the model passed all tests for the problem, ``--'' means it failed.}
+\label{tab:overlap}
+\end{table}
+\section{Implications for routing}
+The 14B model solved 678 tasks compared with 606 for 7B and 507 for 3B. Of the 678 tasks solved by 14B, 573 were also solved by at least one smaller Qwen model. Smaller models solved another 91 tasks that 14B missed. Thus a single ordinal difficulty classification cannot fully describe model capability. The 14B repetition loops (168 historical cases) also inflate its token and time measurements. These are real archived outcomes, not corrected counterfactual results. DeepSeek has a mixture-of-experts architecture with a different active-parameter count, so it is excluded from the final dense-model workload comparison rather than treated as an equivalent 16B dense model.
+\chapter{Methodology and System Design}
+\section{End-semester architecture}
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[node distance=6mm, b/.style={draw,rounded corners,align=center,text width=10.2cm,minimum height=9mm,fill=black!3},a/.style={-{Stealth},thick}]
+\node[b](a){Archived prompts and per-model verdicts, total tokens, times};
+\node[b,below=of a](b){Group duplicates; train / validation / holdout split};
+\node[b,below=of b](c){Fit TF-IDF, MiniLM and hybrid candidates on training data};
+\node[b,below=of c](d){Select architecture and resource penalty on validation};
+\node[b,below=of d,fill=sagegreen!10](e){Frozen TF-IDF router (Joblib artifact)};
+\node[b,below=of e](f){Live prompt $\rightarrow$ success probabilities and token estimates};
+\node[b,below=of f](g){Resource-aware score $\rightarrow$ select 3B, 7B or 14B};
+\node[b,below=of g](h){HTTP API and dashboard; separate archived benchmark replay};
+\foreach \x/\y in {a/b,b/c,c/d,d/e,e/f,f/g,g/h}{\draw[a](\x)--(\y);}
+\end{tikzpicture}\caption{Implemented offline learning and online routing architecture.}\end{figure}
+\section{Data preparation and leakage control}
+For every task $i$, join the three Qwen outcomes by problem ID and model tag. Duplicate IDs, duplicate model rows and invalid resource measurements are rejected in the training code. The resulting arrays have 1,500 rows and three model columns: binary labels $y_{im}$, recorded total tokens $T_{im}$ and recorded generation seconds $t_{im}$. This yields 4,500 task--model training/evaluation records across all partitions, not 4,500 independent tasks. The features are derived solely from prompt text.
+
+To reduce duplicate leakage, normalize the description by case-folding and whitespace collapsing. Form a graph with exact duplicate links, character 3--5-gram similarity at least 0.83, or lexical similarity at least 0.30 together with MiniLM cosine similarity at least 0.90. Connected components remain together. Source-stratified grouped seven-fold splitting (seed 2026) uses five folds for fitting, one for validation and one for holdout. There are 1,440 groups, maximum group size four; the implementation asserts disjoint groups between partitions.
+\begin{table}[htbp]\centering\begin{tabular}{lrr}\toprule Partition & Tasks & Share (\%)\\\midrule Training &1073&71.53\\Validation&214&14.27\\Grouped holdout&213&14.20\\\bottomrule\end{tabular}\caption{Final grouped split.}\end{table}
+The corpus was inspected previously; this is an internal grouped holdout rather than a pristine external evaluation. Grouping thresholds are heuristic and cannot eliminate all semantic overlap or upstream LLM training contamination.
+\section{Feature extraction}
+\subsection{TF-IDF lexical representation}
+The deployed vectorizer uses word unigrams and bigrams, minimum document frequency 2, at most 24,000 features and sublinear term frequency. For term count $f_{ij}>0$, document frequency $d_j$ and number of training documents $N$,
+\[
+ v_{ij}=(1+\ln f_{ij})\left(1+\ln\frac{1+N}{1+d_j}\right),\qquad x_i=\frac{v_i}{\|v_i\|_2}.
+\]
+Absent terms receive zero weight. The vocabulary and inverse document frequency are fitted on training prompts only. TF-IDF is sparse, fast and captures lexical indicators, but can be affected by paraphrasing and source-specific formatting.
+\subsection{MiniLM and hybrid representation}
+The semantic candidate uses normalized embeddings from \texttt{all-MiniLM-L6-v2} (Sentence Transformers), a frozen local sentence encoder; it is not a fine-tuned classification LLM. Sentence embedding methods are described in \cite{reimers2019}. The description function removes selected example and I/O sections. The hybrid concatenates lexical features, embeddings and standardized structural features weighted by 0.25. Structural inputs include prompt length, description length, word count, newlines, assertions, numeric sequences, brackets, backticks and format keywords. Counts are log-transformed before standardization.
+\section{Independent success prediction}
+For each candidate model $m$, train a binary logistic classifier with $C=2$ and at most 500 iterations using scikit-learn \cite{pedregosa2011}:
+\[
+ p_m(q)=\sigma(w_m^\top x(q)+b_m),\qquad \sigma(z)=\frac{1}{1+e^{-z}}.
+\]
+The training objective combines binary cross-entropy with L2 regularization. Three independent classifiers allow multiple models to pass, or all models to fail, on the same problem. This differs from a mutually exclusive three-class label for a supposedly optimal model. The output is an estimated pass probability, not a verified result.
+\section{Token prediction and workload model}
+Train three Ridge regressors on raw total-token observations, using $\alpha=12$ and LSQR. Their objective is
+\[
+ \min_{a_m,\beta_m}\sum_{i\in\mathcal{D}_{\mathrm{train}}}(T_{im}-a_m-\beta_m^\top x_i)^2+12\|\beta_m\|_2^2.
+\]
+At inference, $\widehat T_m=\max(1,a_m+\beta_m^\top x)$. The dense parameter counts $B_m\in\{3,7,14\}$ are in billions. Define predicted workload $\widehat C_m=B_m\widehat T_m$ and observed workload $C_{im}=B_mT_{im}$. Total tokens include prompt and completion tokens. This is a comparative proxy in billion-parameter--token units, not a measured FLOP, energy, latency or price estimate. Prefill/decode differences, caching, quantization and memory effects are not modeled.
+\subsection{Token prediction error}
+Using the saved per-task replay estimates and actual token observations, the following descriptive error statistics were calculated over the 213 holdout tasks. Mean absolute error (MAE) is the average absolute token residual; root mean squared error (RMSE) weights larger residuals more heavily.
+\begin{table}[htbp]\centering\small
+\begin{tabular}{lrrrr}\toprule Model & Mean predicted & Mean observed & MAE & RMSE\\\midrule 3B&802.85&775.89&282.89&474.40\\7B&607.20&611.26&175.99&238.40\\14B&762.54&756.69&274.49&357.02\\\bottomrule\end{tabular}\caption{Token prediction errors calculated from the frozen replay; units are total tokens.}\end{table}
+Even where the mean estimate is close to the observed mean, the individual prediction error can be substantial. Resource-aware routing therefore cannot guarantee that the selected model will use fewer tokens on every new prompt. These calculations summarize saved estimates without refitting the regressors.
+\section{Resource-aware model selection}
+The deployed policy maximizes
+\[
+ m^*(q)=\operatorname*{arg\,max}_{m}\left[p_m(q)-\lambda\frac{B_m\widehat T_m(q)}{\bar C}\right],\quad \lambda=0.075,
+\]
+where $\bar C=5655.7543$ is the mean observed training workload across all task--model pairs. The scale makes the workload term dimensionless. Larger penalties favor lower predicted workload. A low selected probability (below 0.5) is shown as low predicted success, not as certainty that the selected model is wrong. The score margin is the difference between the two highest penalized scores.
+\section{Validation policy search}
+Three architectures each use 18 policies (54 trials). Penalty values are $0,.01,.025,.05,.075,.10,.15,.22,.32$. Tolerance policies choose the cheapest predicted workload within a probability margin of the maximum ($.015,.03,.05,.075,.10,.15$). Confidence policies choose the cheapest among models meeting a threshold ($.45,.55,.65$), always including the highest-probability model. The validation target is
+\[
+ A_{\min}=\max(A_{14B}-0.03, A_{7B}+1/214)=0.4045794.
+\]
+Among qualifying policies, minimize observed validation workload, breaking ties by higher pass rate. No holdout outcomes enter this selection rule.
+\chapter{Experiments and Results}
+\section{Evaluation metrics and comparators}
+For selected models $m_i$, $A=\frac1n\sum_i y_{i,m_i}$, $\overline T=\frac1n\sum_i T_{i,m_i}$ and $\overline C=\frac1n\sum_i B_{m_i}T_{i,m_i}$. Workload saving against 14B is $1-\overline C_{\mathrm{SAGE}}/\overline C_{14B}$. Relative accuracy retention is $A_{\mathrm{SAGE}}/A_{14B}$. Fixed-model baselines always select one model. The matched random comparator independently selects 3B with probability 0.80548 and 14B with probability 0.19452, calibrated to the observed holdout mean workload of SAGE. It is a descriptive expected-value comparator, not a realized trial or an independently tuned deployable policy. The oracle uses hindsight: select the lowest observed workload among passing models; when none passes, choose the lowest observed workload overall. It bounds achievable archived single-attempt accuracy, not the performance of an implementable predictor.
+\section{Original semantic experiment (historical split)}
+The earlier experiment used normalized exact duplicate groups, seed 42, and a 1,050/225/225 partition. It compared MiniLM logistic scoring and cosine-weighted KNN (15 neighbors); Ridge predicted log-transformed workload, rather than raw tokens. Logistic $C=2$, maximum iterations 1,000; Ridge $\alpha=10$. The penalty grid had 41 values from zero to one and a 14B-minus-two-point validation floor. The saved logistic policy ($\lambda=.025$) scored 46.22\% with 6,114 workload. The historical replay recorded matching accuracy and workload for the three fixed models and semantic router.
+\begin{table}[htbp]\centering\begin{tabular}{lrrrr}\toprule Method & Solved/225 & Pass@1 (\%) & Tokens & Workload\\\midrule 3B&88&39.11&763.91&2291.72\\7B&94&41.78&582.57&4078.01\\14B&108&48.00&732.02&10248.31\\Semantic SAGE&104&46.22&665.11&6114.11\\\bottomrule\end{tabular}\caption{Original split results; not directly comparable with the final grouped split.}\end{table}
+The historical 45.78\% TF-IDF claim lacks its original fitted artifact or complete run record, and the complete legacy KNN sweep is unavailable. No completed Qwen 1.5B fine-tuning run exists in the supplied repository. None is presented as verified evidence.
+\section{Grouped architecture comparison}
+\begin{table}[htbp]\centering\begin{tabular}{lrr}\toprule Representation & Validation pass@1 (\%) & Workload\\\midrule TF-IDF &40.65&4147\\MiniLM&40.65&4685\\Hybrid&40.65&4287\\\bottomrule\end{tabular}\caption{Lowest-workload qualifying policy for each representation.}\end{table}
+TF-IDF was selected because all three qualifying policies solved 87 validation tasks and TF-IDF had the lowest observed workload. This is evidence about the evaluated representations and policies, not a general finding that TF-IDF is superior to fine-tuned transformers. The selected validation model allocations were 93, 56 and 65 for 3B, 7B and 14B respectively.
+\section{Final grouped holdout results}
+\begin{table}[htbp]\centering\small
+\begin{tabular}{lrrrrr}\toprule
+Strategy & Solved & Pass@1 (\%) & Tokens & Workload & Time (s)\\\midrule
+Qwen 3B &85&39.91&775.89&2327.68&5.08\\
+Qwen 7B &94&44.13&611.26&4278.81&3.39\\
+Qwen 14B &103&48.36&756.69&10593.66&30.72\\
+\rowcolor{sagegreen!12} SAGE &100&46.95&712.99&3935.58&7.10\\
+Matched random$^*$ &--&41.55&772.16&3935.58&10.07\\
+Observed oracle &116&54.46&728.41&2651.62&4.93\\\bottomrule
+\end{tabular}
+\caption[Grouped holdout comparison.]{Grouped holdout comparison on 213 problems. Tokens, workload and archived generation seconds are means. $^*$Expected values.}\label{tab:final}
+\end{table}
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}
+\begin{axis}[width=\textwidth,height=7cm,xmin=0,xmax=11500,ymin=35,ymax=58,xlabel={Mean parameter--token workload},ylabel={Pass@1 (\%)},grid=major,grid style={black!10},tick label style={font=\small},clip=false]
+\addplot[only marks,mark=*,mark size=3pt,q7b] coordinates {(2327.68,39.91) (4278.81,44.13) (10593.66,48.36)};
+\addplot[only marks,mark=diamond*,mark size=4pt,sagegreen] coordinates {(3935.58,46.95)};
+\addplot[only marks,mark=square*,mark size=3pt,gray] coordinates {(3935.58,41.55)};
+\addplot[only marks,mark=triangle*,mark size=4pt,q14b] coordinates {(2651.62,54.46)};
+\node[anchor=north east,font=\footnotesize] at (axis cs:2327.68,39.91){3B};
+\node[anchor=west,font=\footnotesize] at (axis cs:4278.81,44.13){7B};
+\node[anchor=south east,font=\footnotesize] at (axis cs:10593.66,48.36){14B};
+\node[anchor=south west,font=\footnotesize\bfseries] at (axis cs:3935.58,46.95){SAGE};
+\node[anchor=north west,font=\footnotesize] at (axis cs:3935.58,41.55){Matched random};
+\node[anchor=south west,font=\footnotesize] at (axis cs:2651.62,54.46){Oracle};
+\end{axis}\end{tikzpicture}
+\caption{Accuracy--workload trade-off. Desirable policies occupy the upper-left region.}\end{figure}
+The principal result is a 62.85\% reduction in workload with a loss of only three solved problems relative to 14B. The exact relative retention is $100/103=97.09\%$ when rounded to two decimal places (the website's 97.08\% is calculated from rounded displayed pass rates). The absolute accuracy difference is 1.41 percentage points. Compared with 7B, SAGE solves six additional tasks with lower mean workload. The matched random comparator demonstrates that prompt-conditioned selection improves expected accuracy over this particular prompt-independent mixture at equal mean workload; it does not establish superiority over every possible router.
+
+Mean total tokens fall by 5.78\% relative to 14B, a smaller reduction than workload because model size drives much of the latter. Archived mean generation time is 7.10 s rather than 30.72 s, but this is not a controlled latency speedup. Warm routing latency, measured separately from generation, is 1.73 ms median and 8.69 ms p95.
+
+\section{Model allocation and source-level analysis}
+SAGE selects 3B for 82 tasks (38.50\%), 7B for 77 (36.15\%) and 14B for 54 (25.35\%). Thus 159 of 213 requests are allocated to smaller models. The oracle solves 116 tasks, leaving 97 unsolved by all three models. The oracle gap over always-14B is 13 tasks (6.10 percentage points); SAGE remains 16 tasks below that observed ceiling.
+\begin{table}[htbp]\centering\small
+\begin{tabular}{lrrrrrr}\toprule Source & N & 3B & 7B & 14B & SAGE & Oracle\\\midrule
+MBPP&53&38&44&48&47&51\\
+HumanEval+&23&19&22&20&22&22\\
+APPS&85&20&22&28&25&32\\
+CodeContests&52&8&6&7&6&11\\\midrule Total&213&85&94&103&100&116\\\bottomrule
+\end{tabular}\caption{Solved-task counts by source, recomputed from saved replay records.}\end{table}
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}\begin{axis}[xbar stacked,width=.79\textwidth,height=6cm,xmin=0,xmax=90,xlabel={Selected tasks},symbolic y coords={CodeContests,APPS,HumanEval+,MBPP},ytick=data,bar width=14pt,legend style={at={(.5,-.34)},anchor=north,legend columns=3},enlarge y limits=.2]
+\addplot[fill=q3b,draw=none] coordinates {(30,CodeContests)(47,APPS)(5,HumanEval+)(0,MBPP)};
+\addplot[fill=q7b,draw=none] coordinates {(15,CodeContests)(20,APPS)(15,HumanEval+)(27,MBPP)};
+\addplot[fill=q14b,draw=none] coordinates {(7,CodeContests)(18,APPS)(3,HumanEval+)(26,MBPP)};
+\legend{3B,7B,14B}\end{axis}\end{tikzpicture}\caption{Model selection distribution by benchmark source, computed from replay.}\end{figure}
+Function tasks have substantially higher pass rates than stdin/stdout tasks. The source-level results show that routing is not uniformly better than every fixed model on every subset: on HumanEval+ it matches 7B and exceeds 14B, but on CodeContests it trails 3B. This motivates further source-independent evaluation.
+\section{Penalty sensitivity}
+\begin{table}[htbp]\centering\small
+\begin{tabular}{rrrrrr}\toprule $\lambda$ & Val. pass (\%) & Val. work. & Test pass (\%) & Test work. & 14B picks\\\midrule
+0&42.99&10010&49.30&9661&173\\
+.025&42.99&6609&47.89&6384&116\\
+.05&42.06&4778&46.01&4702&76\\
+\rowcolor{sagegreen!12}.075&40.65&4147&46.95&3936&54\\\bottomrule\end{tabular}\caption[TF-IDF penalty sensitivity.]{Saved audit of TF-IDF penalty sensitivity. Holdout sweep is descriptive, not used to select the deployed policy.}\end{table}
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}\begin{axis}[width=.94\textwidth,height=6cm,xlabel={Mean validation workload},ylabel={Validation pass@1 (\%)},xmin=3500,xmax=11000,ymin=39,ymax=44,grid=major,grid style={black!10}]
+\addplot[mark=*,thick,sagegreen] coordinates {(10010,42.99)(6609,42.99)(4778,42.06)(4147,40.65)};
+\node[anchor=south,font=\scriptsize] at (axis cs:10010,42.99){$\lambda=0$};
+\node[anchor=south,font=\scriptsize] at (axis cs:6609,42.99){.025};
+\node[anchor=south,font=\scriptsize] at (axis cs:4778,42.06){.05};
+\node[anchor=north east,font=\scriptsize] at (axis cs:4147,40.65){.075};
+\end{axis}\end{tikzpicture}\caption{Validation cost--quality sensitivity of the penalty policy.}\end{figure}
+The .025 policy gains five validation passes at approximately 59\% additional workload compared with .075. Increasing the penalty is not guaranteed to monotonically reduce observed workload or accuracy on a finite sample, because the ranking uses predictions rather than recorded costs. The chosen .075 policy satisfies the validation floor and minimizes observed workload among the tested qualifying policies. On the holdout the penalty moved 119 tasks away from 14B when it had the highest estimated success; within that subset 14B alone beat the chosen model on eight tasks, while the chosen model alone beat 14B on four.
+\chapter{Robustness, Calibration and Ablation Studies}
+\section{Format and difficulty sensitivity}
+The audit tests whether the router learns task difficulty or relies heavily on benchmark wording and format. The training pass rates for 3B/7B/14B were 32.5/40.3/44.9\%, with 349/432/482 positive labels out of 1,073. Function-task rates were 65.7/80.5/84.0\%, compared with 12.9/16.5/21.8\% on stdin/stdout tasks. Hence class imbalance and source composition affect the estimated probabilities.
+\begin{table}[htbp]\centering\small
+\begin{tabular}{lrlrl}\toprule Slice & N & Predicted success (\%)$^*$ & SAGE (\%) & Fixed pass (\%)$^*$\\\midrule
+Function&76&61.0 / 76.9 / 80.4&90.8&75.0 / 86.8 / 89.5\\
+Stdin/stdout&137&14.0 / 17.5 / 22.9&22.6&20.4 / 20.4 / 25.5\\
+Labeled easy&48&21.3 / 26.9 / 33.8&41.7&33.3 / 37.5 / 45.8\\
+Labeled hard&19&8.0 / 10.0 / 13.2&0.0&10.5 / 0 / 0\\\bottomrule\end{tabular}\caption[Grouped holdout audit slices.]{Grouped holdout slices from the audit. $^*$Model order: 3B, 7B, 14B. Difficulty slices overlap the format slices.}\end{table}
+In matched even-summation and range-add/min examples, changing stdin/stdout to a function contract raised the 7B estimate by 23.3 and 18.4 percentage points respectively. Lowering numeric bounds from 200,000 to 50 raised the estimates by only 1.2 and 1.4 points. This demonstrates sensitivity to formatting on these controlled examples, not causal proof across arbitrary coding tasks. Format and source are confounded in the dataset. A format-only control achieved validation AUC 0.75--0.80, while full TF-IDF achieved 0.86--0.90. Within the function holdout slice, 7B and 14B AUC fell to 0.43 and 0.44; there were only ten and eight failures respectively. The 19 hard tasks all came from CodeContests, and neither larger model passed any of them. Hardness does not automatically imply that escalation helps.
+\section{Probability calibration}
+For each model, the Brier score $n^{-1}\sum_i(p_{im}-y_{im})^2$ measures probabilistic squared error (lower is better). Five-bin expected calibration error (ECE) weights absolute differences between average predicted probability and observed success in bins by bin size.
+\begin{table}[htbp]\centering\small
+\begin{tabular}{lrrrr}\toprule Model & Mean predicted (\%) & Observed (\%) & Brier & ECE\\\midrule 3B&30.8&39.9&.158&.094\\7B&38.7&44.1&.121&.090\\14B&43.4&48.4&.122&.087\\\bottomrule\end{tabular}\caption{Descriptive grouped holdout calibration metrics.}\end{table}
+The overall estimates understate observed success, whereas the hard subset overstates success for larger models. No post-hoc calibration adjustment was deployed. In particular, low predicted success should not be confused with a low margin between candidate scores or with certainty about failure.
+\section{Complexity feature audit}
+Additional ablations used statement-only text and explicit bounds/operation features. Under the same 40.46\% validation floor, the saved exploratory audit recorded the following qualifying policies.
+\begin{table}[htbp]\centering\small
+\begin{tabular}{lrr}\toprule Candidate & Validation pass@1 (\%) & Workload\\\midrule Existing TF-IDF&40.65&4147\\Existing MiniLM&40.65&4685\\Existing hybrid&40.65&4287\\Statement-only TF-IDF&42.06&4925\\MiniLM + complexity cues&40.65&4076\\Statement hybrid&40.65&5044\\Statement hybrid + complexity&40.65&4861\\\bottomrule\end{tabular}\caption{Exploratory feature audit, separate from the subsequent statement experiment.}\end{table}
+The MiniLM + complexity candidate modestly reduced validation workload but could assign extremely low probabilities to difficult out-of-distribution probes. This prompted a more controlled statement normalization study rather than replacing the deployed router.
+\section{Statement normalization experiment}
+The later experiment removes selected headings, sample blocks, pure I/O wrappers and cosmetic markup while preserving operation descriptions, bounds and algorithmic requirements. Four candidates reuse the grouped split and model hyperparameters: statement TF-IDF, statement MiniLM, statement hybrid, and statement hybrid plus complexity cues. Policy selection imposes the original validation floor and a workload cap of half the validation 14B workload (5,387.25), then prioritizes validation accuracy, stability across eight development tasks and lower workload. Final evaluation uses 24 separately held probe tasks, eight per difficulty category, each with five variants (two wordings crossed with two contracts plus a cosmetic edit).
+\begin{table}[htbp]\centering\small
+\begin{tabular}{lrrrr}\toprule Candidate & Val. pass (\%) & Workload & Unanimous & Wording (\%)\\\midrule
+Deployed TF-IDF&40.65&4147&18/24&81.3\\
+Statement TF-IDF&42.52&4981&16/24&66.7\\
+Statement MiniLM&40.65&4760&14/24&58.3\\
+Statement hybrid&40.65&4998&13/24&54.2\\
+Hybrid + complexity&41.12&5164&13/24&54.2\\\bottomrule\end{tabular}\caption[Controlled statement experiment.]{Controlled statement experiment. Unanimous means all five variants select the same model; wording agreement is a separate paired measure.}\end{table}
+All statement variants achieved 100\% agreement for the tested I/O and cosmetic edits because these edits canonicalized to identical text. Deployed TF-IDF achieved 97.9\% format agreement and 87.5\% cosmetic agreement, with mean probability drift of 8.79 and 1.04 percentage points respectively. However, statement variants performed worse on wording changes. Adding explicit complexity improved validation Brier scores for 7B and 14B relative to the plain statement hybrid (.130/.109 versus .132/.111), at higher workload and no wording stability gain.
+
+The frozen statement TF-IDF candidate ($\lambda=.05$) achieved 45.07\% holdout pass@1 (96/213), workload 4,956 and 53.21\% saving relative to 14B. The deployed router achieved 46.95\%, workload 3,936 and 62.85\% saving. The candidate met the minimum benchmark targets of 44.5\% pass and 50\% savings but failed the stability gate requiring at least four additional unanimous tasks relative to deployed TF-IDF. The alternative was not deployed. The original five-group, three-variant paraphrase test had only one unanimous group; the later 24-group protocol is a different test, not a directly comparable improvement. Neither probe suite contains execution-derived correct routing labels.
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}\begin{axis}[xbar,width=.75\textwidth,height=6.2cm,xmin=0,xmax=26,xlabel={Unanimous tasks out of 24},symbolic y coords={Hybrid+cues,Statement hybrid,Statement MiniLM,Statement TF-IDF,Deployed TF-IDF},ytick=data,nodes near coords,bar width=12pt,enlarge y limits=.14,tick label style={font=\small}]
+\addplot[fill=sagegreen!70,draw=none] coordinates {(13,Hybrid+cues)(13,Statement hybrid)(14,Statement MiniLM)(16,Statement TF-IDF)(18,Deployed TF-IDF)};
+\end{axis}\end{tikzpicture}\caption{Routing stability across five variants per task; higher is more consistent, not necessarily more correct.}\end{figure}
+\chapter{Software Implementation and Verification}
+\section{Requirements and design evolution}
+The original software engineering proposal envisioned a gateway over Claude model tiers, ordinal difficulty classes, execution and feedback, and automated deployment checks. The project subsequently moved to locally benchmarked open-weight coding models, independent pass-probability estimation and offline evaluation, avoiding paid API dependencies and reducing the need to run large models during demonstration. The final implementation is a local research prototype rather than a production multi-provider gateway.
+\begin{table}[htbp]\centering\small
+\begin{tabularx}{\textwidth}{lX}\toprule Requirement & Implementation and verification\\\midrule Prompt submission & Browser playground and JSON HTTP API\\
+Adaptive selection & Three success classifiers, three token regressors and validation-selected policy\\
+Quality measurement & Archived checker verdicts, pass@1 and fixed-model baselines\\
+Resource reporting & Parameter--token proxy, total tokens and recorded generation time\\
+Responsiveness & Lightweight CPU inference; warm routing latency measured\\
+Transparency & Per-model estimates, rationale, score margin and replay\\
+Maintainability & Separate training, routing, HTTP serving, frontend and experiment artifacts\\
+Reproducibility & Pinned dependencies, saved split, model, results and smoke test\\
+Production deployment & Live code generation, escalation, CI/CD and hosted operation not demonstrated\\\bottomrule\end{tabularx}\caption{Traceability from major software requirements to the delivered prototype.}\end{table}
+\section{Frontend and backend}
+The current repository contains a Python backend (\code{sage/server.py}) and separate routing logic (\code{sage/router.py}); The backend and inference modules are separated from the browser assets. The server uses the standard-library \code{ThreadingHTTPServer}, loads the trained Joblib bundle once, warms the router and binds to loopback. The frontend uses HTML, CSS and JavaScript. It displays verified archived comparisons separately from predicted live success, tokens, workload and score margin. The deployed TF-IDF route does not load MiniLM or call Ollama.
+\begin{table}[htbp]\centering\small
+\begin{tabularx}{\textwidth}{lX}\toprule Interface & Purpose\\\midrule
+\texttt{GET /} & Main research dashboard\\
+\texttt{GET /playground} & Interactive routing and paraphrase page\\
+\texttt{POST /api/route} & Prompt-only predictions and selected model\\
+\texttt{POST /api/paraphrases} & Compare routing for 2--12 prompt variants\\
+\texttt{GET /api/results} & Frozen benchmark report\\
+\texttt{GET /api/validation} & Validation policy trials\\
+\texttt{GET /api/research} & Replay and source-level data\\
+\texttt{GET /api/audit} & Calibration and format audit\\
+\texttt{GET /api/statement} & Statement experiment results\\
+\texttt{GET /comparison.csv} & Downloadable results\\\bottomrule\end{tabularx}\caption{Representative HTTP interfaces in the supplied server implementation.}\end{table}
+The backend validates JSON requests, limits body size to 1 MB and each prompt to 30,000 characters, checks the local Host header for POST requests, and returns JSON errors for invalid inputs. It serves only explicitly mapped files and checks required artifact existence on startup. The supplied launcher resolves the working directory to the repository root. The Windows server requests exclusive port binding to prevent two local processes accepting requests on the same port. These are local-service safeguards, not production authentication or internet deployment security.
+\section{Demonstration and benchmark replay}
+The playground receives a new prompt, transforms it with the frozen vectorizer, computes three independent success probabilities and token estimates, and ranks the three models using the saved policy. For an archived replay task, actual outcomes are looked up after routing; a new prompt has no verified execution label. Figure captions below identify saved screenshots from the uploaded project rather than newly fabricated UI mockups.
+\begin{figure}[htbp]\centering\IfFileExists{figures/sage-desktop.png}{\includegraphics[width=\textwidth]{sage-desktop.png}}{\fbox{Desktop screenshot: see accompanying figures folder.}}\caption{Saved desktop research dashboard.}\end{figure}
+\begin{figure}[htbp]\centering\IfFileExists{figures/sage-performance.png}{\includegraphics[width=\textwidth]{sage-performance.png}}{\fbox{Performance screenshot: see accompanying figures folder.}}\caption{Saved performance laboratory showing experimental results.}\end{figure}
+\begin{figure}[htbp]\centering\IfFileExists{figures/sage-mobile.png}{\includegraphics[height=10cm]{sage-mobile.png}}{\fbox{Mobile screenshot: see accompanying figures folder.}}\caption{Saved mobile layout of the research website.}\end{figure}
+\section{Repository structure and dependencies}
+\begin{lstlisting}
+UCS-503P/
+  README.md, .gitignore, start_sage.bat
+  coding-benchmark/
+    dataset/            benchmark and manifest
+    evaluator/          Ollama and Docker evaluation
+    result/             archived model outcomes
+  sage/
+    frontend/          HTML, CSS and JavaScript
+    server.py          local HTTP backend
+    router.py          prompt-only inference
+    train.py           architecture and policy search
+    charts.py, research_export.py
+    outputs/           frozen router, split, reports
+    experiments/       semantic, audit, statement runs
+    tests/             smoke test
+    docs/              methodology, integrity, screenshots
+    requirements.txt
+  Journals/, Mid_sem/, Project_Proposal/
+\end{lstlisting}
+Runtime dependencies are pinned to NumPy 2.3.2, SciPy 1.16.1, scikit-learn 1.7.2 and Joblib 1.5.2. Python 3.12 is the documented tested environment. Optional semantic experiments use sentence-transformers and PyTorch with the original cached MiniLM checkpoint. The final deployed router requires neither a GPU nor the coding models themselves for prediction.
+\section{Verification and integrity}
+The repository documentation records passed Windows launcher/API tests, a clean Python 3.12 installation with manual-server smoke testing, and Chrome checks of charts, links, downloads, routing, paraphrases and benchmark replay at desktop and mobile widths. Four fixed prompts were compared before and after reorganization, excluding measured wall-clock latency. The 20 SHA-256 entries in the supplied integrity manifest were independently checked against the actual files during report preparation: all 20 matched both recorded hashes. The holdout aggregate and source counts were recomputed from the 213 saved replay records. These checks do not constitute a new training run or new code-generation evaluation.
+\begin{table}[htbp]\centering\small
+\begin{tabularx}{\textwidth}{lX}\toprule Test & Evidence / result\\\midrule
+Artifact integrity & 20/20 actual file hashes match before/after manifest\\
+Replay consistency & 100/213 selected passes; 82/77/54 allocations\\
+Prediction regression & Four fixed prompts unchanged, documented\\
+Application integration & Launcher, API, clean install and browser tests documented as passed\\
+Historical training & Commands documented and import-checked; not rerun\\
+Fresh external evaluation & Not performed\\\bottomrule\end{tabularx}\caption{Verification evidence and its scope.}\end{table}
+\section{Deployment and reproduction}
+From the repository root in PowerShell, install the pinned dependencies and start the local service:
+\begin{lstlisting}
+python -m pip install -r sage/requirements.txt
+.\start_sage.bat --port 8766
+# Equivalent manual launch:
+python sage/server.py --port 8766
+\end{lstlisting}
+Open \url{http://127.0.0.1:8766/}. The documented default port is 8765. The smoke test is \code{python sage/tests/smoke.py --launcher}. A missing-artifact error should be diagnosed by checking the server process, port and expected paths before any retraining. The uploaded source includes startup file validation; successful local startup still depends on the installed environment and the required files.
+
+The frozen replay can be rebuilt using \code{python sage/research_export.py}; this checks aggregate consistency before writing. Historical reruns should occur in disposable copies because scripts may overwrite experiment outputs. The semantic encoder must be locally available to reproduce the original grouping and semantic candidates. Saved results and documented configurations are preserved even when a run performed worse than the deployed method.
+\begin{table}[htbp]\centering\small
+\begin{tabularx}{\textwidth}{lX}\toprule Operation & Command or script\\\midrule Grouped training & \texttt{python sage/train.py}\\
+Chart export & \texttt{python sage/charts.py}\\
+Frozen replay export & \texttt{python sage/research\_export.py}\\
+Audit & \texttt{python -m sage.experiments.audit.audit}\\
+Statement experiment & \texttt{python -m sage.experiments.}\newline\texttt{statement.statement\_experiment}\\
+Legacy semantic & \texttt{sage/experiments/semantic/}\newline\texttt{sage\_semantic\_experiment.py}; execute in a scratch directory using the absolute script path\\\bottomrule\end{tabularx}\caption{Reproduction entry points (historical reruns are optional).}\end{table}
+\chapter{Discussion, Limitations and Conclusion}
+\section{Achievement against objectives}
+\begin{table}[htbp]\centering\small
+\begin{tabularx}{\textwidth}{lX}\toprule Objective & End-semester status\\\midrule Benchmark & 1,500 tasks; reference verification documented in mid-semester report\\
+Evaluation harness & Four historical model profiles; 6,000 archived attempts\\
+Gating engine & Three-model prompt-only router implemented and evaluated\\
+Efficiency & 62.85\% workload proxy reduction versus fixed 14B\\
+Quality & 46.95\% pass@1 versus 48.36\% for 14B\\
+Application & Local Python API, dashboard and replay implemented\\
+Live generation / escalation & Not implemented in final dashboard\\
+Public release & Row-level dataset redistribution permission unresolved\\\bottomrule\end{tabularx}\caption{Original objectives and final scope.}\end{table}
+\section{Threats to validity}
+\begin{enumerate}
+\item \textbf{Internal evaluation:} the grouped holdout reduces duplicate leakage but the benchmark was previously inspected. A prospective external test is needed for claims of unseen-domain generalization.
+\item \textbf{Outcome variability:} historical pass@1 records one generation attempt, not a distribution over repeated stochastic generations. Model settings, output caps, grading choices and possible benchmark contamination affect outcomes.
+\item \textbf{Proxy validity:} parameter count times total tokens ignores hardware, quantization, attention complexity, memory bandwidth and routing overhead. Archived generation times were recorded on different machines.
+\item \textbf{Representation bias:} source and prompt format correlate with success. Limited labeled hard examples and imperfect calibration undermine claims of robust difficulty estimation. Paraphrase agreement is not proof of routing correctness.
+\item \textbf{Scope:} the result covers three dense Qwen models; it does not establish the optimal policy for mixture-of-experts or unrelated model families. No Qwen 1.5B fine-tuned classifier was evaluated to completion in the supplied artifacts.
+\item \textbf{Publication:} upstream dataset notices are documented, but individual redistribution rights for all aggregate records, reference solutions and replay prompts remain unresolved. The source repository also contains academic contact details that require review before public distribution.
+\end{enumerate}
+\section{Future work}
+Future work should evaluate a fresh, prospectively held-out corpus with balanced task types and difficulty, report paired statistical uncertainty, improve probability calibration, and compare lightweight fine-tuned encoders or small LLM classifiers under the same validation rules. A controlled hardware experiment could measure actual latency, energy and throughput. Live generation and test-driven escalation could be added only with explicit resource accounting and robust sandboxing. Expanding to mixture-of-experts requires a more appropriate cost model. Dataset rights and attribution should be resolved before any public release.
+\section{Conclusion}
+SAGE turns the mid-semester measurement foundation into a functioning resource-aware model selector. Independent success prediction and token regression make the quality--workload trade-off explicit, while the grouped policy search selects a lightweight TF-IDF solution over the evaluated semantic and hybrid alternatives. On the 213-task internal holdout, it retains 100 of the 103 fixed-14B solved-task count with 62.85\% lower mean workload proxy. The matched random comparison, oracle, calibration audit and unsuccessful statement experiments provide evidence for both the benefits and limits of the approach. The completed local dashboard communicates those results without claiming that new prompts have been executed. The work meets the central engineering goal of measurable, reproducible prompt-conditioned routing while leaving broader generalization, live execution and publication clearance as future tasks.
+\appendix
+\chapter{Artifact and Experiment Registry}
+\begin{table}[htbp]\centering\small
+\begin{tabularx}{\textwidth}{lX}\toprule Evidence & Repository path (relative to \texttt{sage/})\\\midrule Deployed model & \texttt{outputs/router.joblib}\\
+Grouped results & \texttt{outputs/results.json}, \texttt{outputs/comparison.csv}\\
+Split and policy trials & \texttt{outputs/split.json}, \texttt{outputs/validation.json}\\
+Replay & \texttt{outputs/research.json}\\
+Original semantic & \texttt{experiments/semantic/} (script, result and model)\\
+Audit & \texttt{experiments/audit/audit\_results.json}\\
+Statement study & \texttt{experiments/statement/outputs/results.json}\\
+Probe tasks & \texttt{experiments/statement/statement\_tasks.tsv}\\
+Integrity & \texttt{docs/integrity.json}\\
+Experiment registry & \texttt{experiments/README.md}\\
+Attribution & \texttt{docs/DATA\_ATTRIBUTION.md}\\\bottomrule\end{tabularx}\caption{Primary reproducibility artifacts used in this report.}\end{table}
+The project repository is \url{https://github.com/prateek071011/UCS-503P}. This report describes the supplied local snapshot; the public repository may not yet contain the final organized version. The two provided ZIP snapshots were byte-identical. The historical report supplied the academic title-page details and benchmark narrative, and the final source and result files supplied the end-semester implementation and metrics. 
+\clearpage\phantomsection\addcontentsline{toc}{chapter}{Bibliography}
+\begin{thebibliography}{99}
+\bibitem{chen2023frugalgpt} L. Chen, M. Zaharia, and J. Zou. FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance. arXiv:2305.05176, 2023. \url{https://arxiv.org/abs/2305.05176}.
+\bibitem{ong2024routellm} I. Ong et al. RouteLLM: Learning to Route LLMs with Preference Data. arXiv:2406.18665, 2024. \url{https://arxiv.org/abs/2406.18665}.
+\bibitem{ding2024hybrid} D. Ding et al. Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing. ICLR, 2024.
+\bibitem{codyn} M. Haque, P. Babkin, V. Tawosi, S. Rahimi, N. Raman, and X. Liu. CoDyn: Dynamic LLM Routing for Coding Tasks. OpenReview manuscript. \url{https://openreview.net/pdf?id=0ox03jE6jb}.
+\bibitem{austin2021mbpp} J. Austin et al. Program Synthesis with Large Language Models. arXiv:2108.07732, 2021. \url{https://arxiv.org/abs/2108.07732}.
+\bibitem{chen2021humaneval} M. Chen et al. Evaluating Large Language Models Trained on Code. arXiv:2107.03374, 2021. \url{https://arxiv.org/abs/2107.03374}.
+\bibitem{liu2023evalplus} J. Liu, C. S. Xia, Y. Wang, and L. Zhang. Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation. NeurIPS, 2023.
+\bibitem{hendrycks2021apps} D. Hendrycks et al. Measuring Coding Challenge Competence With APPS. NeurIPS Datasets and Benchmarks Track, 2021.
+\bibitem{li2022alphacode} Y. Li et al. Competition-Level Code Generation with AlphaCode. \emph{Science}, 378(6624):1092--1097, 2022.
+\bibitem{hui2024qwen25coder} B. Hui et al. Qwen2.5-Coder Technical Report. arXiv:2409.12186, 2024. \url{https://arxiv.org/abs/2409.12186}.
+\bibitem{deepseek2024coderv2} DeepSeek-AI. DeepSeek-Coder-V2: Breaking the Barrier of Closed-Source Models in Code Intelligence. arXiv:2406.11931, 2024. \url{https://arxiv.org/abs/2406.11931}.
+\bibitem{ollama} Ollama. Run Large Language Models Locally. \url{https://ollama.com}.
+\bibitem{pedregosa2011} F. Pedregosa et al. Scikit-learn: Machine Learning in Python. \emph{Journal of Machine Learning Research}, 12:2825--2830, 2011.
+\bibitem{reimers2019} N. Reimers and I. Gurevych. Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks. EMNLP-IJCNLP, 2019.
+\end{thebibliography}
+\end{document}

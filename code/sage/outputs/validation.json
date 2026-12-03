@@ -1,0 +1,885 @@
+{
+  "target": 0.4045794392523364,
+  "selected": {
+    "architecture": "TF-IDF",
+    "policy": [
+      "penalty",
+      0.075
+    ],
+    "accuracy": 0.40654205607476634,
+    "tokens": 774.126168224299,
+    "compute": 4146.845794392523,
+    "recorded_seconds": 8.655355140186915,
+    "selection_counts": [
+      93.0,
+      56.0,
+      65.0
+    ]
+  },
+  "trials": [
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "penalty",
+        0
+      ],
+      "accuracy": 0.42990654205607476,
+      "tokens": 756.696261682243,
+      "compute": 10010.191588785046,
+      "recorded_seconds": 27.808014018691583,
+      "selection_counts": [
+        4.0,
+        19.0,
+        191.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "penalty",
+        0.01
+      ],
+      "accuracy": 0.4252336448598131,
+      "tokens": 754.3411214953271,
+      "compute": 9049.224299065421,
+      "recorded_seconds": 24.097476635514017,
+      "selection_counts": [
+        11.0,
+        32.0,
+        171.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "penalty",
+        0.025
+      ],
+      "accuracy": 0.42990654205607476,
+      "tokens": 738.7009345794393,
+      "compute": 6609.27570093458,
+      "recorded_seconds": 14.920088785046726,
+      "selection_counts": [
+        33.0,
+        57.0,
+        124.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "penalty",
+        0.05
+      ],
+      "accuracy": 0.4205607476635514,
+      "tokens": 746.4859813084112,
+      "compute": 4778.355140186916,
+      "recorded_seconds": 9.389542056074765,
+      "selection_counts": [
+        68.0,
+        62.0,
+        84.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "penalty",
+        0.075
+      ],
+      "accuracy": 0.40654205607476634,
+      "tokens": 774.126168224299,
+      "compute": 4146.845794392523,
+      "recorded_seconds": 8.655355140186915,
+      "selection_counts": [
+        93.0,
+        56.0,
+        65.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "penalty",
+        0.1
+      ],
+      "accuracy": 0.38317757009345793,
+      "tokens": 781.3457943925233,
+      "compute": 3697.4158878504672,
+      "recorded_seconds": 7.457383177570094,
+      "selection_counts": [
+        104.0,
+        59.0,
+        51.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "penalty",
+        0.15
+      ],
+      "accuracy": 0.3644859813084112,
+      "tokens": 787.5934579439253,
+      "compute": 3261.4345794392525,
+      "recorded_seconds": 6.576322429906542,
+      "selection_counts": [
+        120.0,
+        63.0,
+        31.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "penalty",
+        0.22
+      ],
+      "accuracy": 0.3598130841121495,
+      "tokens": 791.9345794392524,
+      "compute": 2912.6682242990655,
+      "recorded_seconds": 5.747705607476636,
+      "selection_counts": [
+        134.0,
+        68.0,
+        12.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "penalty",
+        0.32
+      ],
+      "accuracy": 0.35514018691588783,
+      "tokens": 793.3504672897196,
+      "compute": 2728.9392523364486,
+      "recorded_seconds": 5.537509345794393,
+      "selection_counts": [
+        148.0,
+        61.0,
+        5.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "tolerance",
+        0.015
+      ],
+      "accuracy": 0.4252336448598131,
+      "tokens": 744.0841121495328,
+      "compute": 9221.196261682244,
+      "recorded_seconds": 24.825504672897196,
+      "selection_counts": [
+        11.0,
+        33.0,
+        170.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "tolerance",
+        0.03
+      ],
+      "accuracy": 0.4252336448598131,
+      "tokens": 753.7149532710281,
+      "compute": 7677.598130841122,
+      "recorded_seconds": 19.07308878504673,
+      "selection_counts": [
+        28.0,
+        52.0,
+        134.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "tolerance",
+        0.05
+      ],
+      "accuracy": 0.411214953271028,
+      "tokens": 751.7196261682243,
+      "compute": 5504.140186915888,
+      "recorded_seconds": 12.092733644859813,
+      "selection_counts": [
+        59.0,
+        65.0,
+        90.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "tolerance",
+        0.075
+      ],
+      "accuracy": 0.3925233644859813,
+      "tokens": 768.6214953271028,
+      "compute": 4284.677570093458,
+      "recorded_seconds": 8.950518691588785,
+      "selection_counts": [
+        90.0,
+        69.0,
+        55.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "tolerance",
+        0.1
+      ],
+      "accuracy": 0.3691588785046729,
+      "tokens": 782.9299065420561,
+      "compute": 3656.303738317757,
+      "recorded_seconds": 7.82518691588785,
+      "selection_counts": [
+        115.0,
+        66.0,
+        33.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "tolerance",
+        0.15
+      ],
+      "accuracy": 0.35514018691588783,
+      "tokens": 793.6448598130842,
+      "compute": 3065.822429906542,
+      "recorded_seconds": 6.296411214953271,
+      "selection_counts": [
+        135.0,
+        66.0,
+        13.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "confidence",
+        0.45
+      ],
+      "accuracy": 0.3691588785046729,
+      "tokens": 769.1869158878504,
+      "compute": 8969.682242990653,
+      "recorded_seconds": 25.78807009345794,
+      "selection_counts": [
+        81.0,
+        21.0,
+        112.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "confidence",
+        0.55
+      ],
+      "accuracy": 0.37850467289719625,
+      "tokens": 762.4672897196261,
+      "compute": 9179.116822429907,
+      "recorded_seconds": 26.01425700934579,
+      "selection_counts": [
+        56.0,
+        38.0,
+        120.0
+      ]
+    },
+    {
+      "architecture": "TF-IDF",
+      "policy": [
+        "confidence",
+        0.65
+      ],
+      "accuracy": 0.38317757009345793,
+      "tokens": 756.088785046729,
+      "compute": 9370.121495327103,
+      "recorded_seconds": 26.28653271028037,
+      "selection_counts": [
+        34.0,
+        50.0,
+        130.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "penalty",
+        0
+      ],
+      "accuracy": 0.4205607476635514,
+      "tokens": 745.107476635514,
+      "compute": 8920.406542056075,
+      "recorded_seconds": 23.77601401869159,
+      "selection_counts": [
+        15.0,
+        46.0,
+        153.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "penalty",
+        0.01
+      ],
+      "accuracy": 0.4205607476635514,
+      "tokens": 727.1822429906542,
+      "compute": 7395.369158878505,
+      "recorded_seconds": 18.13409813084112,
+      "selection_counts": [
+        31.0,
+        56.0,
+        127.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "penalty",
+        0.025
+      ],
+      "accuracy": 0.411214953271028,
+      "tokens": 752.6308411214953,
+      "compute": 6397.1355140186915,
+      "recorded_seconds": 15.185733644859813,
+      "selection_counts": [
+        49.0,
+        60.0,
+        105.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "penalty",
+        0.05
+      ],
+      "accuracy": 0.40186915887850466,
+      "tokens": 741.4906542056075,
+      "compute": 5450.126168224299,
+      "recorded_seconds": 11.894845794392525,
+      "selection_counts": [
+        62.0,
+        67.0,
+        85.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "penalty",
+        0.075
+      ],
+      "accuracy": 0.40654205607476634,
+      "tokens": 743.4766355140187,
+      "compute": 4684.845794392523,
+      "recorded_seconds": 9.509121495327102,
+      "selection_counts": [
+        77.0,
+        68.0,
+        69.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "penalty",
+        0.1
+      ],
+      "accuracy": 0.40186915887850466,
+      "tokens": 748.0607476635514,
+      "compute": 4432.546728971963,
+      "recorded_seconds": 9.136869158878504,
+      "selection_counts": [
+        85.0,
+        67.0,
+        62.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "penalty",
+        0.15
+      ],
+      "accuracy": 0.3878504672897196,
+      "tokens": 779.8317757009346,
+      "compute": 3720.0093457943926,
+      "recorded_seconds": 7.612214953271029,
+      "selection_counts": [
+        107.0,
+        68.0,
+        39.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "penalty",
+        0.22
+      ],
+      "accuracy": 0.37850467289719625,
+      "tokens": 785.2476635514018,
+      "compute": 3221.3317757009345,
+      "recorded_seconds": 6.271467289719626,
+      "selection_counts": [
+        121.0,
+        73.0,
+        20.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "penalty",
+        0.32
+      ],
+      "accuracy": 0.3691588785046729,
+      "tokens": 786.5327102803739,
+      "compute": 2911.8177570093458,
+      "recorded_seconds": 5.4773831775700925,
+      "selection_counts": [
+        133.0,
+        75.0,
+        6.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "tolerance",
+        0.015
+      ],
+      "accuracy": 0.4205607476635514,
+      "tokens": 737.4439252336449,
+      "compute": 7792.084112149532,
+      "recorded_seconds": 20.027565420560748,
+      "selection_counts": [
+        30.0,
+        56.0,
+        128.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "tolerance",
+        0.03
+      ],
+      "accuracy": 0.411214953271028,
+      "tokens": 731.4345794392524,
+      "compute": 6901.126168224299,
+      "recorded_seconds": 16.610481308411217,
+      "selection_counts": [
+        43.0,
+        62.0,
+        109.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "tolerance",
+        0.05
+      ],
+      "accuracy": 0.40186915887850466,
+      "tokens": 737.411214953271,
+      "compute": 5962.453271028037,
+      "recorded_seconds": 13.870766355140187,
+      "selection_counts": [
+        63.0,
+        67.0,
+        84.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "tolerance",
+        0.075
+      ],
+      "accuracy": 0.397196261682243,
+      "tokens": 758.0841121495328,
+      "compute": 5120.434579439252,
+      "recorded_seconds": 11.564126168224298,
+      "selection_counts": [
+        81.0,
+        70.0,
+        63.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "tolerance",
+        0.1
+      ],
+      "accuracy": 0.3878504672897196,
+      "tokens": 777.3691588785047,
+      "compute": 4753.443925233645,
+      "recorded_seconds": 10.734182242990654,
+      "selection_counts": [
+        95.0,
+        70.0,
+        49.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "tolerance",
+        0.15
+      ],
+      "accuracy": 0.3691588785046729,
+      "tokens": 785.4158878504672,
+      "compute": 3948.9813084112147,
+      "recorded_seconds": 8.839864485981309,
+      "selection_counts": [
+        129.0,
+        53.0,
+        32.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "confidence",
+        0.45
+      ],
+      "accuracy": 0.3644859813084112,
+      "tokens": 751.9906542056075,
+      "compute": 8034.953271028037,
+      "recorded_seconds": 22.102383177570093,
+      "selection_counts": [
+        84.0,
+        37.0,
+        93.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "confidence",
+        0.55
+      ],
+      "accuracy": 0.37383177570093457,
+      "tokens": 751.3644859813085,
+      "compute": 8217.663551401869,
+      "recorded_seconds": 22.4096261682243,
+      "selection_counts": [
+        70.0,
+        42.0,
+        102.0
+      ]
+    },
+    {
+      "architecture": "MiniLM",
+      "policy": [
+        "confidence",
+        0.65
+      ],
+      "accuracy": 0.37850467289719625,
+      "tokens": 748.9158878504672,
+      "compute": 8354.780373831776,
+      "recorded_seconds": 22.566009345794395,
+      "selection_counts": [
+        55.0,
+        52.0,
+        107.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "penalty",
+        0
+      ],
+      "accuracy": 0.40186915887850466,
+      "tokens": 750.8177570093458,
+      "compute": 9353.85046728972,
+      "recorded_seconds": 25.21853271028037,
+      "selection_counts": [
+        13.0,
+        40.0,
+        161.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "penalty",
+        0.01
+      ],
+      "accuracy": 0.411214953271028,
+      "tokens": 731.3271028037383,
+      "compute": 7067.957943925234,
+      "recorded_seconds": 17.302957943925232,
+      "selection_counts": [
+        39.0,
+        47.0,
+        128.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "penalty",
+        0.025
+      ],
+      "accuracy": 0.40654205607476634,
+      "tokens": 758.1915887850467,
+      "compute": 6164.439252336449,
+      "recorded_seconds": 14.93385046728972,
+      "selection_counts": [
+        56.0,
+        51.0,
+        107.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "penalty",
+        0.05
+      ],
+      "accuracy": 0.411214953271028,
+      "tokens": 767.3598130841121,
+      "compute": 5030.602803738318,
+      "recorded_seconds": 11.22892523364486,
+      "selection_counts": [
+        74.0,
+        53.0,
+        87.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "penalty",
+        0.075
+      ],
+      "accuracy": 0.40654205607476634,
+      "tokens": 777.2476635514018,
+      "compute": 4287.345794392523,
+      "recorded_seconds": 9.000542056074766,
+      "selection_counts": [
+        91.0,
+        50.0,
+        73.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "penalty",
+        0.1
+      ],
+      "accuracy": 0.397196261682243,
+      "tokens": 775.0841121495328,
+      "compute": 3833.3504672897197,
+      "recorded_seconds": 7.901271028037383,
+      "selection_counts": [
+        103.0,
+        52.0,
+        59.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "penalty",
+        0.15
+      ],
+      "accuracy": 0.37850467289719625,
+      "tokens": 780.5560747663551,
+      "compute": 3363.6495327102803,
+      "recorded_seconds": 6.879771028037383,
+      "selection_counts": [
+        117.0,
+        57.0,
+        40.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "penalty",
+        0.22
+      ],
+      "accuracy": 0.3691588785046729,
+      "tokens": 788.0280373831775,
+      "compute": 3069.8271028037384,
+      "recorded_seconds": 6.130780373831776,
+      "selection_counts": [
+        128.0,
+        60.0,
+        26.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "penalty",
+        0.32
+      ],
+      "accuracy": 0.3691588785046729,
+      "tokens": 790.9205607476636,
+      "compute": 2952.504672897196,
+      "recorded_seconds": 6.007887850467291,
+      "selection_counts": [
+        137.0,
+        57.0,
+        20.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "tolerance",
+        0.015
+      ],
+      "accuracy": 0.4158878504672897,
+      "tokens": 732.5233644859813,
+      "compute": 7725.383177570094,
+      "recorded_seconds": 19.400579439252336,
+      "selection_counts": [
+        31.0,
+        51.0,
+        132.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "tolerance",
+        0.03
+      ],
+      "accuracy": 0.411214953271028,
+      "tokens": 742.5841121495328,
+      "compute": 6567.7663551401865,
+      "recorded_seconds": 16.205308411214954,
+      "selection_counts": [
+        52.0,
+        53.0,
+        109.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "tolerance",
+        0.05
+      ],
+      "accuracy": 0.40654205607476634,
+      "tokens": 777.7056074766355,
+      "compute": 5782.210280373832,
+      "recorded_seconds": 14.243822429906544,
+      "selection_counts": [
+        68.0,
+        58.0,
+        88.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "tolerance",
+        0.075
+      ],
+      "accuracy": 0.397196261682243,
+      "tokens": 788.5700934579439,
+      "compute": 5247.780373831775,
+      "recorded_seconds": 13.196738317757008,
+      "selection_counts": [
+        89.0,
+        52.0,
+        73.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "tolerance",
+        0.1
+      ],
+      "accuracy": 0.37850467289719625,
+      "tokens": 780.8504672897196,
+      "compute": 4470.112149532711,
+      "recorded_seconds": 10.160710280373833,
+      "selection_counts": [
+        103.0,
+        58.0,
+        53.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "tolerance",
+        0.15
+      ],
+      "accuracy": 0.37383177570093457,
+      "tokens": 786.8971962616822,
+      "compute": 3463.7570093457944,
+      "recorded_seconds": 7.400897196261682,
+      "selection_counts": [
+        130.0,
+        60.0,
+        24.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "confidence",
+        0.45
+      ],
+      "accuracy": 0.3644859813084112,
+      "tokens": 758.2242990654206,
+      "compute": 8463.920560747663,
+      "recorded_seconds": 23.50010280373831,
+      "selection_counts": [
+        82.0,
+        31.0,
+        101.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "confidence",
+        0.55
+      ],
+      "accuracy": 0.3691588785046729,
+      "tokens": 757.2102803738318,
+      "compute": 8622.976635514018,
+      "recorded_seconds": 23.784537383177568,
+      "selection_counts": [
+        67.0,
+        40.0,
+        107.0
+      ]
+    },
+    {
+      "architecture": "Hybrid",
+      "policy": [
+        "confidence",
+        0.65
+      ],
+      "accuracy": 0.37383177570093457,
+      "tokens": 755.2009345794393,
+      "compute": 8778.425233644859,
+      "recorded_seconds": 24.027308411214953,
+      "selection_counts": [
+        52.0,
+        47.0,
+        115.0
+      ]
+    }
+  ]
+}

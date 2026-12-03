@@ -1,0 +1,84 @@
+{
+  "split": [
+    1050,
+    225,
+    225
+  ],
+  "models": [
+    "qwen2.5-coder:3b",
+    "qwen2.5-coder:7b",
+    "qwen2.5-coder:14b"
+  ],
+  "selected_policy": [
+    "logistic",
+    0.025,
+    {
+      "pass_pct": 45.33,
+      "tokens": 736.63,
+      "compute_proxy": 6587.73,
+      "recorded_seconds": 15.45,
+      "selection_counts": [
+        38,
+        71,
+        116
+      ]
+    }
+  ],
+  "test": {
+    "qwen2.5-coder:3b": {
+      "pass_pct": 39.11,
+      "tokens": 763.91,
+      "compute_proxy": 2291.72,
+      "recorded_seconds": 5.07,
+      "selection_counts": [
+        225,
+        0,
+        0
+      ]
+    },
+    "qwen2.5-coder:7b": {
+      "pass_pct": 41.78,
+      "tokens": 582.57,
+      "compute_proxy": 4078.01,
+      "recorded_seconds": 3.04,
+      "selection_counts": [
+        0,
+        225,
+        0
+      ]
+    },
+    "qwen2.5-coder:14b": {
+      "pass_pct": 48.0,
+      "tokens": 732.02,
+      "compute_proxy": 10248.31,
+      "recorded_seconds": 29.15,
+      "selection_counts": [
+        0,
+        0,
+        225
+      ]
+    },
+    "SAGE": {
+      "pass_pct": 46.22,
+      "tokens": 665.11,
+      "compute_proxy": 6114.11,
+      "recorded_seconds": 12.85,
+      "selection_counts": [
+        32,
+        82,
+        111
+      ]
+    },
+    "oracle": {
+      "pass_pct": 54.22,
+      "tokens": 721.51,
+      "compute_proxy": 2712.25,
+      "recorded_seconds": 5.17,
+      "selection_counts": [
+        189,
+        23,
+        13
+      ]
+    }
+  }
+}

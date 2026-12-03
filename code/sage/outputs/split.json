@@ -1,0 +1,6008 @@
+{
+  "train": [
+    {
+      "id": "mbpp_1",
+      "group": "mbpp_1"
+    },
+    {
+      "id": "mbpp_102",
+      "group": "mbpp_102"
+    },
+    {
+      "id": "mbpp_104",
+      "group": "mbpp_104"
+    },
+    {
+      "id": "mbpp_107",
+      "group": "mbpp_107"
+    },
+    {
+      "id": "mbpp_112",
+      "group": "mbpp_112"
+    },
+    {
+      "id": "mbpp_114",
+      "group": "mbpp_114"
+    },
+    {
+      "id": "mbpp_117",
+      "group": "mbpp_117"
+    },
+    {
+      "id": "mbpp_119",
+      "group": "mbpp_119"
+    },
+    {
+      "id": "mbpp_122",
+      "group": "mbpp_122"
+    },
+    {
+      "id": "mbpp_124",
+      "group": "mbpp_124"
+    },
+    {
+      "id": "mbpp_132",
+      "group": "mbpp_785"
+    },
+    {
+      "id": "mbpp_134",
+      "group": "mbpp_134"
+    },
+    {
+      "id": "mbpp_137",
+      "group": "mbpp_137"
+    },
+    {
+      "id": "mbpp_139",
+      "group": "mbpp_139"
+    },
+    {
+      "id": "mbpp_14",
+      "group": "mbpp_14"
+    },
+    {
+      "id": "mbpp_144",
+      "group": "mbpp_144"
+    },
+    {
+      "id": "mbpp_147",
+      "group": "mbpp_974"
+    },
+    {
+      "id": "mbpp_149",
+      "group": "mbpp_149"
+    },
+    {
+      "id": "mbpp_152",
+      "group": "mbpp_54"
+    },
+    {
+      "id": "mbpp_154",
+      "group": "mbpp_49"
+    },
+    {
+      "id": "mbpp_159",
+      "group": "mbpp_159"
+    },
+    {
+      "id": "mbpp_16",
+      "group": "mbpp_16"
+    },
+    {
+      "id": "mbpp_162",
+      "group": "mbpp_162"
+    },
+    {
+      "id": "mbpp_164",
+      "group": "mbpp_164"
+    },
+    {
+      "id": "mbpp_172",
+      "group": "mbpp_172"
+    },
+    {
+      "id": "mbpp_174",
+      "group": "mbpp_174"
+    },
+    {
+      "id": "mbpp_177",
+      "group": "mbpp_177"
+    },
+    {
+      "id": "mbpp_179",
+      "group": "mbpp_179"
+    },
+    {
+      "id": "mbpp_183",
+      "group": "mbpp_183"
+    },
+    {
+      "id": "mbpp_19",
+      "group": "mbpp_19"
+    },
+    {
+      "id": "mbpp_190",
+      "group": "mbpp_190"
+    },
+    {
+      "id": "mbpp_193",
+      "group": "mbpp_193"
+    },
+    {
+      "id": "mbpp_195",
+      "group": "mbpp_195"
+    },
+    {
+      "id": "mbpp_198",
+      "group": "mbpp_198"
+    },
+    {
+      "id": "mbpp_201",
+      "group": "mbpp_201"
+    },
+    {
+      "id": "mbpp_203",
+      "group": "mbpp_558"
+    },
+    {
+      "id": "mbpp_208",
+      "group": "mbpp_208"
+    },
+    {
+      "id": "mbpp_21",
+      "group": "mbpp_21"
+    },
+    {
+      "id": "mbpp_211",
+      "group": "mbpp_211"
+    },
+    {
+      "id": "mbpp_213",
+      "group": "mbpp_213"
+    },
+    {
+      "id": "mbpp_218",
+      "group": "mbpp_218"
+    },
+    {
+      "id": "mbpp_221",
+      "group": "mbpp_807"
+    },
+    {
+      "id": "mbpp_223",
+      "group": "mbpp_223"
+    },
+    {
+      "id": "mbpp_233",
+      "group": "mbpp_266"
+    },
+    {
+      "id": "mbpp_236",
+      "group": "mbpp_236"
+    },
+    {
+      "id": "mbpp_238",
+      "group": "mbpp_238"
+    },
+    {
+      "id": "mbpp_241",
+      "group": "mbpp_241"
+    },
+    {
+      "id": "mbpp_246",
+      "group": "mbpp_246"
+    },
+    {
+      "id": "mbpp_248",
+      "group": "mbpp_248"
+    },
+    {
+      "id": "mbpp_251",
+      "group": "mbpp_251"
+    },
+    {
+      "id": "mbpp_253",
+      "group": "mbpp_253"
+    },
+    {
+      "id": "mbpp_256",
+      "group": "mbpp_256"
+    },
+    {
+      "id": "mbpp_258",
+      "group": "mbpp_697"
+    },
+    {
+      "id": "mbpp_266",
+      "group": "mbpp_266"
+    },
+    {
+      "id": "mbpp_268",
+      "group": "mbpp_268"
+    },
+    {
+      "id": "mbpp_271",
+      "group": "mbpp_837"
+    },
+    {
+      "id": "mbpp_276",
+      "group": "mbpp_276"
+    },
+    {
+      "id": "mbpp_281",
+      "group": "mbpp_281"
+    },
+    {
+      "id": "mbpp_283",
+      "group": "mbpp_283"
+    },
+    {
+      "id": "mbpp_286",
+      "group": "mbpp_286"
+    },
+    {
+      "id": "mbpp_288",
+      "group": "mbpp_288"
+    },
+    {
+      "id": "mbpp_29",
+      "group": "mbpp_29"
+    },
+    {
+      "id": "mbpp_291",
+      "group": "mbpp_291"
+    },
+    {
+      "id": "mbpp_294",
+      "group": "mbpp_410"
+    },
+    {
+      "id": "mbpp_296",
+      "group": "mbpp_296"
+    },
+    {
+      "id": "mbpp_299",
+      "group": "mbpp_299"
+    },
+    {
+      "id": "mbpp_301",
+      "group": "mbpp_301"
+    },
+    {
+      "id": "mbpp_309",
+      "group": "mbpp_309"
+    },
+    {
+      "id": "mbpp_31",
+      "group": "mbpp_31"
+    },
+    {
+      "id": "mbpp_311",
+      "group": "mbpp_671"
+    },
+    {
+      "id": "mbpp_314",
+      "group": "mbpp_314"
+    },
+    {
+      "id": "mbpp_316",
+      "group": "mbpp_316"
+    },
+    {
+      "id": "mbpp_324",
+      "group": "mbpp_324"
+    },
+    {
+      "id": "mbpp_326",
+      "group": "mbpp_326"
+    },
+    {
+      "id": "mbpp_329",
+      "group": "mbpp_66"
+    },
+    {
+      "id": "mbpp_331",
+      "group": "mbpp_903"
+    },
+    {
+      "id": "mbpp_334",
+      "group": "mbpp_334"
+    },
+    {
+      "id": "mbpp_339",
+      "group": "mbpp_339"
+    },
+    {
+      "id": "mbpp_34",
+      "group": "mbpp_34"
+    },
+    {
+      "id": "mbpp_346",
+      "group": "mbpp_346"
+    },
+    {
+      "id": "mbpp_349",
+      "group": "mbpp_349"
+    },
+    {
+      "id": "mbpp_351",
+      "group": "mbpp_351"
+    },
+    {
+      "id": "mbpp_354",
+      "group": "mbpp_354"
+    },
+    {
+      "id": "mbpp_356",
+      "group": "mbpp_356"
+    },
+    {
+      "id": "mbpp_359",
+      "group": "mbpp_359"
+    },
+    {
+      "id": "mbpp_364",
+      "group": "mbpp_364"
+    },
+    {
+      "id": "mbpp_366",
+      "group": "mbpp_366"
+    },
+    {
+      "id": "mbpp_370",
+      "group": "mbpp_370"
+    },
+    {
+      "id": "mbpp_372",
+      "group": "mbpp_372"
+    },
+    {
+      "id": "mbpp_375",
+      "group": "mbpp_375"
+    },
+    {
+      "id": "mbpp_380",
+      "group": "mbpp_380"
+    },
+    {
+      "id": "mbpp_385",
+      "group": "mbpp_385"
+    },
+    {
+      "id": "mbpp_387",
+      "group": "mbpp_387"
+    },
+    {
+      "id": "mbpp_39",
+      "group": "mbpp_39"
+    },
+    {
+      "id": "mbpp_393",
+      "group": "mbpp_393"
+    },
+    {
+      "id": "mbpp_398",
+      "group": "mbpp_398"
+    },
+    {
+      "id": "mbpp_4",
+      "group": "mbpp_496"
+    },
+    {
+      "id": "mbpp_400",
+      "group": "mbpp_400"
+    },
+    {
+      "id": "mbpp_403",
+      "group": "mbpp_403"
+    },
+    {
+      "id": "mbpp_405",
+      "group": "mbpp_405"
+    },
+    {
+      "id": "mbpp_410",
+      "group": "mbpp_410"
+    },
+    {
+      "id": "mbpp_413",
+      "group": "mbpp_413"
+    },
+    {
+      "id": "mbpp_415",
+      "group": "mbpp_415"
+    },
+    {
+      "id": "mbpp_418",
+      "group": "mbpp_418"
+    },
+    {
+      "id": "mbpp_420",
+      "group": "mbpp_837"
+    },
+    {
+      "id": "mbpp_423",
+      "group": "mbpp_423"
+    },
+    {
+      "id": "mbpp_425",
+      "group": "mbpp_425"
+    },
+    {
+      "id": "mbpp_428",
+      "group": "mbpp_54"
+    },
+    {
+      "id": "mbpp_430",
+      "group": "mbpp_430"
+    },
+    {
+      "id": "mbpp_438",
+      "group": "mbpp_438"
+    },
+    {
+      "id": "mbpp_44",
+      "group": "mbpp_44"
+    },
+    {
+      "id": "mbpp_440",
+      "group": "mbpp_440"
+    },
+    {
+      "id": "mbpp_443",
+      "group": "mbpp_443"
+    },
+    {
+      "id": "mbpp_450",
+      "group": "mbpp_450"
+    },
+    {
+      "id": "mbpp_453",
+      "group": "mbpp_453"
+    },
+    {
+      "id": "mbpp_458",
+      "group": "mbpp_458"
+    },
+    {
+      "id": "mbpp_46",
+      "group": "mbpp_46"
+    },
+    {
+      "id": "mbpp_463",
+      "group": "mbpp_463"
+    },
+    {
+      "id": "mbpp_465",
+      "group": "mbpp_465"
+    },
+    {
+      "id": "mbpp_468",
+      "group": "mbpp_468"
+    },
+    {
+      "id": "mbpp_470",
+      "group": "mbpp_470"
+    },
+    {
+      "id": "mbpp_478",
+      "group": "mbpp_478"
+    },
+    {
+      "id": "mbpp_480",
+      "group": "mbpp_480"
+    },
+    {
+      "id": "mbpp_485",
+      "group": "mbpp_485"
+    },
+    {
+      "id": "mbpp_49",
+      "group": "mbpp_49"
+    },
+    {
+      "id": "mbpp_491",
+      "group": "mbpp_491"
+    },
+    {
+      "id": "mbpp_493",
+      "group": "mbpp_493"
+    },
+    {
+      "id": "mbpp_496",
+      "group": "mbpp_496"
+    },
+    {
+      "id": "mbpp_498",
+      "group": "mbpp_498"
+    },
+    {
+      "id": "mbpp_503",
+      "group": "mbpp_503"
+    },
+    {
+      "id": "mbpp_508",
+      "group": "mbpp_508"
+    },
+    {
+      "id": "mbpp_51",
+      "group": "mbpp_51"
+    },
+    {
+      "id": "mbpp_511",
+      "group": "mbpp_511"
+    },
+    {
+      "id": "mbpp_513",
+      "group": "mbpp_513"
+    },
+    {
+      "id": "mbpp_516",
+      "group": "mbpp_71"
+    },
+    {
+      "id": "mbpp_518",
+      "group": "mbpp_518"
+    },
+    {
+      "id": "mbpp_523",
+      "group": "mbpp_523"
+    },
+    {
+      "id": "mbpp_528",
+      "group": "mbpp_528"
+    },
+    {
+      "id": "mbpp_531",
+      "group": "mbpp_531"
+    },
+    {
+      "id": "mbpp_533",
+      "group": "mbpp_533"
+    },
+    {
+      "id": "mbpp_54",
+      "group": "mbpp_54"
+    },
+    {
+      "id": "mbpp_541",
+      "group": "mbpp_541"
+    },
+    {
+      "id": "mbpp_543",
+      "group": "mbpp_543"
+    },
+    {
+      "id": "mbpp_546",
+      "group": "mbpp_666"
+    },
+    {
+      "id": "mbpp_548",
+      "group": "mbpp_548"
+    },
+    {
+      "id": "mbpp_551",
+      "group": "mbpp_551"
+    },
+    {
+      "id": "mbpp_553",
+      "group": "mbpp_553"
+    },
+    {
+      "id": "mbpp_558",
+      "group": "mbpp_558"
+    },
+    {
+      "id": "mbpp_561",
+      "group": "mbpp_561"
+    },
+    {
+      "id": "mbpp_566",
+      "group": "mbpp_566"
+    },
+    {
+      "id": "mbpp_568",
+      "group": "mbpp_568"
+    },
+    {
+      "id": "mbpp_571",
+      "group": "mbpp_571"
+    },
+    {
+      "id": "mbpp_573",
+      "group": "mbpp_925"
+    },
+    {
+      "id": "mbpp_578",
+      "group": "mbpp_578"
+    },
+    {
+      "id": "mbpp_581",
+      "group": "mbpp_581"
+    },
+    {
+      "id": "mbpp_583",
+      "group": "mbpp_583"
+    },
+    {
+      "id": "mbpp_586",
+      "group": "mbpp_586"
+    },
+    {
+      "id": "mbpp_59",
+      "group": "mbpp_641"
+    },
+    {
+      "id": "mbpp_591",
+      "group": "mbpp_591"
+    },
+    {
+      "id": "mbpp_594",
+      "group": "mbpp_594"
+    },
+    {
+      "id": "mbpp_599",
+      "group": "mbpp_599"
+    },
+    {
+      "id": "mbpp_6",
+      "group": "mbpp_6"
+    },
+    {
+      "id": "mbpp_604",
+      "group": "mbpp_604"
+    },
+    {
+      "id": "mbpp_606",
+      "group": "mbpp_606"
+    },
+    {
+      "id": "mbpp_61",
+      "group": "mbpp_61"
+    },
+    {
+      "id": "mbpp_611",
+      "group": "mbpp_611"
+    },
+    {
+      "id": "mbpp_614",
+      "group": "mbpp_614"
+    },
+    {
+      "id": "mbpp_616",
+      "group": "mbpp_616"
+    },
+    {
+      "id": "mbpp_619",
+      "group": "mbpp_619"
+    },
+    {
+      "id": "mbpp_621",
+      "group": "mbpp_621"
+    },
+    {
+      "id": "mbpp_629",
+      "group": "mbpp_629"
+    },
+    {
+      "id": "mbpp_631",
+      "group": "mbpp_631"
+    },
+    {
+      "id": "mbpp_634",
+      "group": "mbpp_837"
+    },
+    {
+      "id": "mbpp_636",
+      "group": "mbpp_636"
+    },
+    {
+      "id": "mbpp_639",
+      "group": "mbpp_639"
+    },
+    {
+      "id": "mbpp_64",
+      "group": "mbpp_64"
+    },
+    {
+      "id": "mbpp_641",
+      "group": "mbpp_641"
+    },
+    {
+      "id": "mbpp_649",
+      "group": "mbpp_649"
+    },
+    {
+      "id": "mbpp_651",
+      "group": "mbpp_651"
+    },
+    {
+      "id": "mbpp_654",
+      "group": "mbpp_654"
+    },
+    {
+      "id": "mbpp_66",
+      "group": "mbpp_66"
+    },
+    {
+      "id": "mbpp_661",
+      "group": "mbpp_661"
+    },
+    {
+      "id": "mbpp_664",
+      "group": "mbpp_664"
+    },
+    {
+      "id": "mbpp_666",
+      "group": "mbpp_666"
+    },
+    {
+      "id": "mbpp_669",
+      "group": "mbpp_669"
+    },
+    {
+      "id": "mbpp_671",
+      "group": "mbpp_671"
+    },
+    {
+      "id": "mbpp_674",
+      "group": "mbpp_674"
+    },
+    {
+      "id": "mbpp_676",
+      "group": "mbpp_676"
+    },
+    {
+      "id": "mbpp_679",
+      "group": "mbpp_679"
+    },
+    {
+      "id": "mbpp_687",
+      "group": "mbpp_687"
+    },
+    {
+      "id": "mbpp_689",
+      "group": "mbpp_689"
+    },
+    {
+      "id": "mbpp_694",
+      "group": "mbpp_694"
+    },
+    {
+      "id": "mbpp_697",
+      "group": "mbpp_697"
+    },
+    {
+      "id": "mbpp_699",
+      "group": "mbpp_699"
+    },
+    {
+      "id": "mbpp_702",
+      "group": "mbpp_702"
+    },
+    {
+      "id": "mbpp_704",
+      "group": "mbpp_248"
+    },
+    {
+      "id": "mbpp_707",
+      "group": "mbpp_903"
+    },
+    {
+      "id": "mbpp_709",
+      "group": "mbpp_709"
+    },
+    {
+      "id": "mbpp_71",
+      "group": "mbpp_71"
+    },
+    {
+      "id": "mbpp_717",
+      "group": "mbpp_717"
+    },
+    {
+      "id": "mbpp_722",
+      "group": "mbpp_722"
+    },
+    {
+      "id": "mbpp_727",
+      "group": "mbpp_727"
+    },
+    {
+      "id": "mbpp_729",
+      "group": "mbpp_729"
+    },
+    {
+      "id": "mbpp_732",
+      "group": "mbpp_732"
+    },
+    {
+      "id": "mbpp_734",
+      "group": "mbpp_734"
+    },
+    {
+      "id": "mbpp_739",
+      "group": "mbpp_739"
+    },
+    {
+      "id": "mbpp_74",
+      "group": "mbpp_74"
+    },
+    {
+      "id": "mbpp_742",
+      "group": "mbpp_742"
+    },
+    {
+      "id": "mbpp_744",
+      "group": "mbpp_744"
+    },
+    {
+      "id": "mbpp_747",
+      "group": "mbpp_747"
+    },
+    {
+      "id": "mbpp_754",
+      "group": "mbpp_754"
+    },
+    {
+      "id": "mbpp_757",
+      "group": "mbpp_757"
+    },
+    {
+      "id": "mbpp_759",
+      "group": "mbpp_759"
+    },
+    {
+      "id": "mbpp_76",
+      "group": "mbpp_76"
+    },
+    {
+      "id": "mbpp_767",
+      "group": "mbpp_767"
+    },
+    {
+      "id": "mbpp_772",
+      "group": "mbpp_772"
+    },
+    {
+      "id": "mbpp_774",
+      "group": "mbpp_774"
+    },
+    {
+      "id": "mbpp_777",
+      "group": "mbpp_777"
+    },
+    {
+      "id": "mbpp_780",
+      "group": "mbpp_780"
+    },
+    {
+      "id": "mbpp_782",
+      "group": "mbpp_782"
+    },
+    {
+      "id": "mbpp_785",
+      "group": "mbpp_785"
+    },
+    {
+      "id": "mbpp_790",
+      "group": "mbpp_790"
+    },
+    {
+      "id": "mbpp_795",
+      "group": "mbpp_795"
+    },
+    {
+      "id": "mbpp_797",
+      "group": "mbpp_797"
+    },
+    {
+      "id": "mbpp_800",
+      "group": "mbpp_800"
+    },
+    {
+      "id": "mbpp_807",
+      "group": "mbpp_807"
+    },
+    {
+      "id": "mbpp_81",
+      "group": "mbpp_81"
+    },
+    {
+      "id": "mbpp_810",
+      "group": "mbpp_810"
+    },
+    {
+      "id": "mbpp_812",
+      "group": "mbpp_812"
+    },
+    {
+      "id": "mbpp_815",
+      "group": "mbpp_815"
+    },
+    {
+      "id": "mbpp_817",
+      "group": "mbpp_883"
+    },
+    {
+      "id": "mbpp_825",
+      "group": "mbpp_825"
+    },
+    {
+      "id": "mbpp_827",
+      "group": "mbpp_827"
+    },
+    {
+      "id": "mbpp_830",
+      "group": "mbpp_830"
+    },
+    {
+      "id": "mbpp_832",
+      "group": "mbpp_832"
+    },
+    {
+      "id": "mbpp_835",
+      "group": "mbpp_835"
+    },
+    {
+      "id": "mbpp_837",
+      "group": "mbpp_837"
+    },
+    {
+      "id": "mbpp_84",
+      "group": "mbpp_84"
+    },
+    {
+      "id": "mbpp_845",
+      "group": "mbpp_845"
+    },
+    {
+      "id": "mbpp_847",
+      "group": "mbpp_847"
+    },
+    {
+      "id": "mbpp_850",
+      "group": "mbpp_850"
+    },
+    {
+      "id": "mbpp_852",
+      "group": "mbpp_852"
+    },
+    {
+      "id": "mbpp_855",
+      "group": "mbpp_855"
+    },
+    {
+      "id": "mbpp_860",
+      "group": "mbpp_860"
+    },
+    {
+      "id": "mbpp_862",
+      "group": "mbpp_862"
+    },
+    {
+      "id": "mbpp_865",
+      "group": "mbpp_865"
+    },
+    {
+      "id": "mbpp_867",
+      "group": "mbpp_867"
+    },
+    {
+      "id": "mbpp_875",
+      "group": "mbpp_875"
+    },
+    {
+      "id": "mbpp_880",
+      "group": "mbpp_880"
+    },
+    {
+      "id": "mbpp_883",
+      "group": "mbpp_883"
+    },
+    {
+      "id": "mbpp_885",
+      "group": "mbpp_885"
+    },
+    {
+      "id": "mbpp_888",
+      "group": "mbpp_888"
+    },
+    {
+      "id": "mbpp_89",
+      "group": "mbpp_89"
+    },
+    {
+      "id": "mbpp_890",
+      "group": "mbpp_890"
+    },
+    {
+      "id": "mbpp_898",
+      "group": "mbpp_898"
+    },
+    {
+      "id": "mbpp_9",
+      "group": "mbpp_9"
+    },
+    {
+      "id": "mbpp_900",
+      "group": "mbpp_900"
+    },
+    {
+      "id": "mbpp_903",
+      "group": "mbpp_903"
+    },
+    {
+      "id": "mbpp_905",
+      "group": "mbpp_905"
+    },
+    {
+      "id": "mbpp_908",
+      "group": "mbpp_908"
+    },
+    {
+      "id": "mbpp_910",
+      "group": "mbpp_910"
+    },
+    {
+      "id": "mbpp_915",
+      "group": "mbpp_915"
+    },
+    {
+      "id": "mbpp_918",
+      "group": "mbpp_918"
+    },
+    {
+      "id": "mbpp_920",
+      "group": "mbpp_966"
+    },
+    {
+      "id": "mbpp_923",
+      "group": "mbpp_923"
+    },
+    {
+      "id": "mbpp_925",
+      "group": "mbpp_925"
+    },
+    {
+      "id": "mbpp_929",
+      "group": "mbpp_929"
+    },
+    {
+      "id": "mbpp_931",
+      "group": "mbpp_931"
+    },
+    {
+      "id": "mbpp_934",
+      "group": "mbpp_934"
+    },
+    {
+      "id": "mbpp_936",
+      "group": "mbpp_936"
+    },
+    {
+      "id": "mbpp_944",
+      "group": "mbpp_944"
+    },
+    {
+      "id": "mbpp_949",
+      "group": "mbpp_949"
+    },
+    {
+      "id": "mbpp_951",
+      "group": "mbpp_951"
+    },
+    {
+      "id": "mbpp_954",
+      "group": "mbpp_954"
+    },
+    {
+      "id": "mbpp_956",
+      "group": "mbpp_956"
+    },
+    {
+      "id": "mbpp_959",
+      "group": "mbpp_959"
+    },
+    {
+      "id": "mbpp_96",
+      "group": "mbpp_96"
+    },
+    {
+      "id": "mbpp_966",
+      "group": "mbpp_966"
+    },
+    {
+      "id": "mbpp_969",
+      "group": "mbpp_969"
+    },
+    {
+      "id": "mbpp_971",
+      "group": "mbpp_971"
+    },
+    {
+      "id": "mbpp_974",
+      "group": "mbpp_974"
+    },
+    {
+      "id": "humaneval_plus_1",
+      "group": "humaneval_plus_1"
+    },
+    {
+      "id": "humaneval_plus_10",
+      "group": "humaneval_plus_10"
+    },
+    {
+      "id": "humaneval_plus_100",
+      "group": "humaneval_plus_100"
+    },
+    {
+      "id": "humaneval_plus_101",
+      "group": "humaneval_plus_101"
+    },
+    {
+      "id": "humaneval_plus_102",
+      "group": "humaneval_plus_102"
+    },
+    {
+      "id": "humaneval_plus_104",
+      "group": "humaneval_plus_104"
+    },
+    {
+      "id": "humaneval_plus_106",
+      "group": "humaneval_plus_106"
+    },
+    {
+      "id": "humaneval_plus_107",
+      "group": "humaneval_plus_107"
+    },
+    {
+      "id": "humaneval_plus_108",
+      "group": "humaneval_plus_108"
+    },
+    {
+      "id": "humaneval_plus_109",
+      "group": "humaneval_plus_109"
+    },
+    {
+      "id": "humaneval_plus_11",
+      "group": "humaneval_plus_11"
+    },
+    {
+      "id": "humaneval_plus_112",
+      "group": "humaneval_plus_112"
+    },
+    {
+      "id": "humaneval_plus_113",
+      "group": "humaneval_plus_113"
+    },
+    {
+      "id": "humaneval_plus_114",
+      "group": "humaneval_plus_114"
+    },
+    {
+      "id": "humaneval_plus_115",
+      "group": "humaneval_plus_115"
+    },
+    {
+      "id": "humaneval_plus_116",
+      "group": "humaneval_plus_116"
+    },
+    {
+      "id": "humaneval_plus_117",
+      "group": "humaneval_plus_117"
+    },
+    {
+      "id": "humaneval_plus_118",
+      "group": "humaneval_plus_118"
+    },
+    {
+      "id": "humaneval_plus_120",
+      "group": "humaneval_plus_120"
+    },
+    {
+      "id": "humaneval_plus_121",
+      "group": "humaneval_plus_121"
+    },
+    {
+      "id": "humaneval_plus_122",
+      "group": "humaneval_plus_122"
+    },
+    {
+      "id": "humaneval_plus_125",
+      "group": "humaneval_plus_125"
+    },
+    {
+      "id": "humaneval_plus_126",
+      "group": "humaneval_plus_126"
+    },
+    {
+      "id": "humaneval_plus_127",
+      "group": "humaneval_plus_127"
+    },
+    {
+      "id": "humaneval_plus_128",
+      "group": "humaneval_plus_128"
+    },
+    {
+      "id": "humaneval_plus_129",
+      "group": "humaneval_plus_129"
+    },
+    {
+      "id": "humaneval_plus_13",
+      "group": "humaneval_plus_13"
+    },
+    {
+      "id": "humaneval_plus_130",
+      "group": "humaneval_plus_130"
+    },
+    {
+      "id": "humaneval_plus_133",
+      "group": "humaneval_plus_133"
+    },
+    {
+      "id": "humaneval_plus_134",
+      "group": "humaneval_plus_134"
+    },
+    {
+      "id": "humaneval_plus_135",
+      "group": "humaneval_plus_135"
+    },
+    {
+      "id": "humaneval_plus_138",
+      "group": "humaneval_plus_138"
+    },
+    {
+      "id": "humaneval_plus_139",
+      "group": "humaneval_plus_139"
+    },
+    {
+      "id": "humaneval_plus_14",
+      "group": "humaneval_plus_14"
+    },
+    {
+      "id": "humaneval_plus_140",
+      "group": "humaneval_plus_140"
+    },
+    {
+      "id": "humaneval_plus_141",
+      "group": "humaneval_plus_141"
+    },
+    {
+      "id": "humaneval_plus_144",
+      "group": "humaneval_plus_144"
+    },
+    {
+      "id": "humaneval_plus_145",
+      "group": "humaneval_plus_145"
+    },
+    {
+      "id": "humaneval_plus_146",
+      "group": "humaneval_plus_146"
+    },
+    {
+      "id": "humaneval_plus_147",
+      "group": "humaneval_plus_147"
+    },
+    {
+      "id": "humaneval_plus_148",
+      "group": "humaneval_plus_148"
+    },
+    {
+      "id": "humaneval_plus_15",
+      "group": "humaneval_plus_15"
+    },
+    {
+      "id": "humaneval_plus_150",
+      "group": "humaneval_plus_150"
+    },
+    {
+      "id": "humaneval_plus_152",
+      "group": "humaneval_plus_152"
+    },
+    {
+      "id": "humaneval_plus_154",
+      "group": "humaneval_plus_154"
+    },
+    {
+      "id": "humaneval_plus_155",
+      "group": "humaneval_plus_155"
+    },
+    {
+      "id": "humaneval_plus_157",
+      "group": "humaneval_plus_157"
+    },
+    {
+      "id": "humaneval_plus_158",
+      "group": "humaneval_plus_158"
+    },
+    {
+      "id": "humaneval_plus_159",
+      "group": "humaneval_plus_159"
+    },
+    {
+      "id": "humaneval_plus_16",
+      "group": "humaneval_plus_16"
+    },
+    {
+      "id": "humaneval_plus_161",
+      "group": "humaneval_plus_161"
+    },
+    {
+      "id": "humaneval_plus_162",
+      "group": "humaneval_plus_162"
+    },
+    {
+      "id": "humaneval_plus_17",
+      "group": "humaneval_plus_17"
+    },
+    {
+      "id": "humaneval_plus_18",
+      "group": "humaneval_plus_18"
+    },
+    {
+      "id": "humaneval_plus_19",
+      "group": "humaneval_plus_19"
+    },
+    {
+      "id": "humaneval_plus_2",
+      "group": "humaneval_plus_2"
+    },
+    {
+      "id": "humaneval_plus_20",
+      "group": "humaneval_plus_20"
+    },
+    {
+      "id": "humaneval_plus_23",
+      "group": "humaneval_plus_23"
+    },
+    {
+      "id": "humaneval_plus_24",
+      "group": "humaneval_plus_24"
+    },
+    {
+      "id": "humaneval_plus_25",
+      "group": "humaneval_plus_25"
+    },
+    {
+      "id": "humaneval_plus_26",
+      "group": "humaneval_plus_26"
+    },
+    {
+      "id": "humaneval_plus_29",
+      "group": "humaneval_plus_29"
+    },
+    {
+      "id": "humaneval_plus_3",
+      "group": "humaneval_plus_3"
+    },
+    {
+      "id": "humaneval_plus_30",
+      "group": "humaneval_plus_30"
+    },
+    {
+      "id": "humaneval_plus_31",
+      "group": "humaneval_plus_31"
+    },
+    {
+      "id": "humaneval_plus_33",
+      "group": "humaneval_plus_33"
+    },
+    {
+      "id": "humaneval_plus_36",
+      "group": "humaneval_plus_36"
+    },
+    {
+      "id": "humaneval_plus_37",
+      "group": "humaneval_plus_37"
+    },
+    {
+      "id": "humaneval_plus_38",
+      "group": "humaneval_plus_38"
+    },
+    {
+      "id": "humaneval_plus_39",
+      "group": "humaneval_plus_39"
+    },
+    {
+      "id": "humaneval_plus_4",
+      "group": "humaneval_plus_4"
+    },
+    {
+      "id": "humaneval_plus_40",
+      "group": "humaneval_plus_40"
+    },
+    {
+      "id": "humaneval_plus_42",
+      "group": "humaneval_plus_42"
+    },
+    {
+      "id": "humaneval_plus_45",
+      "group": "humaneval_plus_45"
+    },
+    {
+      "id": "humaneval_plus_46",
+      "group": "humaneval_plus_46"
+    },
+    {
+      "id": "humaneval_plus_47",
+      "group": "humaneval_plus_47"
+    },
+    {
+      "id": "humaneval_plus_49",
+      "group": "humaneval_plus_49"
+    },
+    {
+      "id": "humaneval_plus_5",
+      "group": "humaneval_plus_5"
+    },
+    {
+      "id": "humaneval_plus_50",
+      "group": "humaneval_plus_50"
+    },
+    {
+      "id": "humaneval_plus_51",
+      "group": "humaneval_plus_51"
+    },
+    {
+      "id": "humaneval_plus_52",
+      "group": "humaneval_plus_52"
+    },
+    {
+      "id": "humaneval_plus_55",
+      "group": "humaneval_plus_55"
+    },
+    {
+      "id": "humaneval_plus_56",
+      "group": "humaneval_plus_61"
+    },
+    {
+      "id": "humaneval_plus_57",
+      "group": "humaneval_plus_57"
+    },
+    {
+      "id": "humaneval_plus_58",
+      "group": "humaneval_plus_58"
+    },
+    {
+      "id": "humaneval_plus_59",
+      "group": "humaneval_plus_59"
+    },
+    {
+      "id": "humaneval_plus_60",
+      "group": "humaneval_plus_60"
+    },
+    {
+      "id": "humaneval_plus_61",
+      "group": "humaneval_plus_61"
+    },
+    {
+      "id": "humaneval_plus_62",
+      "group": "humaneval_plus_62"
+    },
+    {
+      "id": "humaneval_plus_64",
+      "group": "humaneval_plus_64"
+    },
+    {
+      "id": "humaneval_plus_65",
+      "group": "humaneval_plus_65"
+    },
+    {
+      "id": "humaneval_plus_66",
+      "group": "humaneval_plus_66"
+    },
+    {
+      "id": "humaneval_plus_67",
+      "group": "humaneval_plus_67"
+    },
+    {
+      "id": "humaneval_plus_68",
+      "group": "humaneval_plus_68"
+    },
+    {
+      "id": "humaneval_plus_7",
+      "group": "humaneval_plus_7"
+    },
+    {
+      "id": "humaneval_plus_70",
+      "group": "humaneval_plus_70"
+    },
+    {
+      "id": "humaneval_plus_72",
+      "group": "humaneval_plus_72"
+    },
+    {
+      "id": "humaneval_plus_73",
+      "group": "humaneval_plus_73"
+    },
+    {
+      "id": "humaneval_plus_74",
+      "group": "humaneval_plus_74"
+    },
+    {
+      "id": "humaneval_plus_76",
+      "group": "humaneval_plus_76"
+    },
+    {
+      "id": "humaneval_plus_78",
+      "group": "humaneval_plus_78"
+    },
+    {
+      "id": "humaneval_plus_79",
+      "group": "humaneval_plus_79"
+    },
+    {
+      "id": "humaneval_plus_8",
+      "group": "humaneval_plus_8"
+    },
+    {
+      "id": "humaneval_plus_81",
+      "group": "humaneval_plus_81"
+    },
+    {
+      "id": "humaneval_plus_83",
+      "group": "humaneval_plus_83"
+    },
+    {
+      "id": "humaneval_plus_84",
+      "group": "humaneval_plus_84"
+    },
+    {
+      "id": "humaneval_plus_85",
+      "group": "humaneval_plus_85"
+    },
+    {
+      "id": "humaneval_plus_86",
+      "group": "humaneval_plus_86"
+    },
+    {
+      "id": "humaneval_plus_89",
+      "group": "humaneval_plus_89"
+    },
+    {
+      "id": "humaneval_plus_9",
+      "group": "humaneval_plus_9"
+    },
+    {
+      "id": "humaneval_plus_90",
+      "group": "humaneval_plus_90"
+    },
+    {
+      "id": "humaneval_plus_91",
+      "group": "humaneval_plus_91"
+    },
+    {
+      "id": "humaneval_plus_92",
+      "group": "humaneval_plus_92"
+    },
+    {
+      "id": "humaneval_plus_95",
+      "group": "humaneval_plus_95"
+    },
+    {
+      "id": "humaneval_plus_96",
+      "group": "humaneval_plus_96"
+    },
+    {
+      "id": "humaneval_plus_97",
+      "group": "humaneval_plus_97"
+    },
+    {
+      "id": "humaneval_plus_98",
+      "group": "humaneval_plus_98"
+    },
+    {
+      "id": "humaneval_plus_99",
+      "group": "humaneval_plus_99"
+    },
+    {
+      "id": "apps_0000",
+      "group": "apps_0000"
+    },
+    {
+      "id": "apps_0001",
+      "group": "apps_0001"
+    },
+    {
+      "id": "apps_0002",
+      "group": "apps_0002"
+    },
+    {
+      "id": "apps_0004",
+      "group": "apps_0004"
+    },
+    {
+      "id": "apps_0006",
+      "group": "apps_0006"
+    },
+    {
+      "id": "apps_0008",
+      "group": "apps_0008"
+    },
+    {
+      "id": "apps_0010",
+      "group": "apps_0010"
+    },
+    {
+      "id": "apps_0012",
+      "group": "codecontests_1333_B_Kind_Anton"
+    },
+    {
+      "id": "apps_0013",
+      "group": "apps_0013"
+    },
+    {
+      "id": "apps_0014",
+      "group": "apps_0014"
+    },
+    {
+      "id": "apps_0015",
+      "group": "apps_0015"
+    },
+    {
+      "id": "apps_0016",
+      "group": "apps_0016"
+    },
+    {
+      "id": "apps_0017",
+      "group": "apps_0017"
+    },
+    {
+      "id": "apps_0019",
+      "group": "apps_0019"
+    },
+    {
+      "id": "apps_0020",
+      "group": "apps_0020"
+    },
+    {
+      "id": "apps_0022",
+      "group": "apps_0022"
+    },
+    {
+      "id": "apps_0024",
+      "group": "apps_0024"
+    },
+    {
+      "id": "apps_0026",
+      "group": "apps_0026"
+    },
+    {
+      "id": "apps_0029",
+      "group": "apps_0029"
+    },
+    {
+      "id": "apps_0030",
+      "group": "apps_0030"
+    },
+    {
+      "id": "apps_0031",
+      "group": "apps_0031"
+    },
+    {
+      "id": "apps_0032",
+      "group": "apps_0032"
+    },
+    {
+      "id": "apps_0033",
+      "group": "apps_0033"
+    },
+    {
+      "id": "apps_0035",
+      "group": "apps_0035"
+    },
+    {
+      "id": "apps_0037",
+      "group": "apps_0037"
+    },
+    {
+      "id": "apps_0038",
+      "group": "apps_0038"
+    },
+    {
+      "id": "apps_0039",
+      "group": "apps_0039"
+    },
+    {
+      "id": "apps_0040",
+      "group": "apps_0040"
+    },
+    {
+      "id": "apps_0041",
+      "group": "apps_0041"
+    },
+    {
+      "id": "apps_0045",
+      "group": "apps_0045"
+    },
+    {
+      "id": "apps_0046",
+      "group": "apps_0046"
+    },
+    {
+      "id": "apps_0047",
+      "group": "apps_0047"
+    },
+    {
+      "id": "apps_0049",
+      "group": "apps_0049"
+    },
+    {
+      "id": "apps_0050",
+      "group": "apps_0050"
+    },
+    {
+      "id": "apps_0051",
+      "group": "apps_0051"
+    },
+    {
+      "id": "apps_0052",
+      "group": "apps_0052"
+    },
+    {
+      "id": "apps_0054",
+      "group": "apps_0054"
+    },
+    {
+      "id": "apps_0055",
+      "group": "apps_0055"
+    },
+    {
+      "id": "apps_0056",
+      "group": "apps_0056"
+    },
+    {
+      "id": "apps_0059",
+      "group": "apps_0059"
+    },
+    {
+      "id": "apps_0060",
+      "group": "apps_0060"
+    },
+    {
+      "id": "apps_0061",
+      "group": "apps_0061"
+    },
+    {
+      "id": "apps_0062",
+      "group": "apps_0062"
+    },
+    {
+      "id": "apps_0067",
+      "group": "apps_0067"
+    },
+    {
+      "id": "apps_0068",
+      "group": "apps_0068"
+    },
+    {
+      "id": "apps_0070",
+      "group": "apps_0070"
+    },
+    {
+      "id": "apps_0071",
+      "group": "apps_0071"
+    },
+    {
+      "id": "apps_0072",
+      "group": "apps_0072"
+    },
+    {
+      "id": "apps_0074",
+      "group": "apps_0074"
+    },
+    {
+      "id": "apps_0077",
+      "group": "apps_0077"
+    },
+    {
+      "id": "apps_0079",
+      "group": "apps_0079"
+    },
+    {
+      "id": "apps_0080",
+      "group": "apps_0080"
+    },
+    {
+      "id": "apps_0082",
+      "group": "apps_0082"
+    },
+    {
+      "id": "apps_0083",
+      "group": "apps_0083"
+    },
+    {
+      "id": "apps_0085",
+      "group": "apps_0085"
+    },
+    {
+      "id": "apps_0086",
+      "group": "apps_0086"
+    },
+    {
+      "id": "apps_0087",
+      "group": "apps_0087"
+    },
+    {
+      "id": "apps_0088",
+      "group": "apps_0088"
+    },
+    {
+      "id": "apps_0089",
+      "group": "apps_0089"
+    },
+    {
+      "id": "apps_0090",
+      "group": "apps_0090"
+    },
+    {
+      "id": "apps_0093",
+      "group": "apps_0093"
+    },
+    {
+      "id": "apps_0094",
+      "group": "apps_0094"
+    },
+    {
+      "id": "apps_0095",
+      "group": "apps_0095"
+    },
+    {
+      "id": "apps_0096",
+      "group": "apps_0096"
+    },
+    {
+      "id": "apps_0099",
+      "group": "apps_0099"
+    },
+    {
+      "id": "apps_0100",
+      "group": "apps_0100"
+    },
+    {
+      "id": "apps_0101",
+      "group": "apps_0101"
+    },
+    {
+      "id": "apps_0103",
+      "group": "apps_0103"
+    },
+    {
+      "id": "apps_0104",
+      "group": "apps_0104"
+    },
+    {
+      "id": "apps_0105",
+      "group": "apps_0105"
+    },
+    {
+      "id": "apps_0109",
+      "group": "apps_0109"
+    },
+    {
+      "id": "apps_0110",
+      "group": "apps_0110"
+    },
+    {
+      "id": "apps_0111",
+      "group": "apps_0111"
+    },
+    {
+      "id": "apps_0112",
+      "group": "apps_0112"
+    },
+    {
+      "id": "apps_0115",
+      "group": "apps_0115"
+    },
+    {
+      "id": "apps_0117",
+      "group": "apps_0117"
+    },
+    {
+      "id": "apps_0118",
+      "group": "apps_0118"
+    },
+    {
+      "id": "apps_0119",
+      "group": "apps_0119"
+    },
+    {
+      "id": "apps_0120",
+      "group": "apps_0120"
+    },
+    {
+      "id": "apps_0510",
+      "group": "apps_0510"
+    },
+    {
+      "id": "apps_0511",
+      "group": "codecontests_p02631_AtCoder_Beginner_Contest_171_Red_Scarf"
+    },
+    {
+      "id": "apps_0512",
+      "group": "apps_0512"
+    },
+    {
+      "id": "apps_0513",
+      "group": "apps_0513"
+    },
+    {
+      "id": "apps_1604",
+      "group": "apps_1604"
+    },
+    {
+      "id": "apps_1605",
+      "group": "apps_1605"
+    },
+    {
+      "id": "apps_1607",
+      "group": "apps_1607"
+    },
+    {
+      "id": "apps_2004",
+      "group": "apps_2004"
+    },
+    {
+      "id": "apps_2005",
+      "group": "apps_2005"
+    },
+    {
+      "id": "apps_2006",
+      "group": "apps_2006"
+    },
+    {
+      "id": "apps_2007",
+      "group": "apps_2007"
+    },
+    {
+      "id": "apps_2008",
+      "group": "apps_2008"
+    },
+    {
+      "id": "apps_2011",
+      "group": "apps_2011"
+    },
+    {
+      "id": "apps_2015",
+      "group": "apps_2015"
+    },
+    {
+      "id": "apps_2016",
+      "group": "apps_2016"
+    },
+    {
+      "id": "apps_2017",
+      "group": "apps_2017"
+    },
+    {
+      "id": "apps_2025",
+      "group": "apps_2025"
+    },
+    {
+      "id": "apps_2026",
+      "group": "apps_2026"
+    },
+    {
+      "id": "apps_2027",
+      "group": "apps_2027"
+    },
+    {
+      "id": "apps_2029",
+      "group": "apps_2029"
+    },
+    {
+      "id": "apps_2030",
+      "group": "apps_2030"
+    },
+    {
+      "id": "apps_2032",
+      "group": "apps_2032"
+    },
+    {
+      "id": "apps_2034",
+      "group": "apps_2034"
+    },
+    {
+      "id": "apps_2035",
+      "group": "apps_2035"
+    },
+    {
+      "id": "apps_2037",
+      "group": "apps_2037"
+    },
+    {
+      "id": "apps_2041",
+      "group": "apps_2041"
+    },
+    {
+      "id": "apps_2043",
+      "group": "apps_2043"
+    },
+    {
+      "id": "apps_2045",
+      "group": "apps_2045"
+    },
+    {
+      "id": "apps_2046",
+      "group": "apps_2046"
+    },
+    {
+      "id": "apps_2052",
+      "group": "apps_2052"
+    },
+    {
+      "id": "apps_2053",
+      "group": "apps_2053"
+    },
+    {
+      "id": "apps_2057",
+      "group": "apps_2057"
+    },
+    {
+      "id": "apps_2058",
+      "group": "apps_2058"
+    },
+    {
+      "id": "apps_2059",
+      "group": "apps_2059"
+    },
+    {
+      "id": "apps_2061",
+      "group": "apps_2061"
+    },
+    {
+      "id": "apps_2062",
+      "group": "apps_2062"
+    },
+    {
+      "id": "apps_2063",
+      "group": "apps_2063"
+    },
+    {
+      "id": "apps_2066",
+      "group": "apps_2066"
+    },
+    {
+      "id": "apps_2067",
+      "group": "apps_2067"
+    },
+    {
+      "id": "apps_2068",
+      "group": "codecontests_1084_D_The_Fair_Nut_and_the_Best_Path"
+    },
+    {
+      "id": "apps_2072",
+      "group": "apps_2072"
+    },
+    {
+      "id": "apps_2073",
+      "group": "apps_2073"
+    },
+    {
+      "id": "apps_2075",
+      "group": "apps_2075"
+    },
+    {
+      "id": "apps_2076",
+      "group": "apps_2076"
+    },
+    {
+      "id": "apps_2078",
+      "group": "apps_2078"
+    },
+    {
+      "id": "apps_2080",
+      "group": "apps_2080"
+    },
+    {
+      "id": "apps_2081",
+      "group": "apps_2081"
+    },
+    {
+      "id": "apps_2084",
+      "group": "apps_2084"
+    },
+    {
+      "id": "apps_2085",
+      "group": "apps_2085"
+    },
+    {
+      "id": "apps_2087",
+      "group": "apps_2087"
+    },
+    {
+      "id": "apps_2091",
+      "group": "apps_2091"
+    },
+    {
+      "id": "apps_2093",
+      "group": "apps_2093"
+    },
+    {
+      "id": "apps_2096",
+      "group": "apps_2096"
+    },
+    {
+      "id": "apps_2097",
+      "group": "apps_2097"
+    },
+    {
+      "id": "apps_2103",
+      "group": "apps_2103"
+    },
+    {
+      "id": "apps_2107",
+      "group": "apps_2107"
+    },
+    {
+      "id": "apps_2109",
+      "group": "apps_2109"
+    },
+    {
+      "id": "apps_2111",
+      "group": "apps_2111"
+    },
+    {
+      "id": "apps_2112",
+      "group": "apps_2112"
+    },
+    {
+      "id": "apps_2113",
+      "group": "apps_2113"
+    },
+    {
+      "id": "apps_2115",
+      "group": "apps_2115"
+    },
+    {
+      "id": "apps_2117",
+      "group": "apps_2117"
+    },
+    {
+      "id": "apps_2118",
+      "group": "apps_2118"
+    },
+    {
+      "id": "apps_2121",
+      "group": "apps_2121"
+    },
+    {
+      "id": "apps_2122",
+      "group": "apps_2122"
+    },
+    {
+      "id": "apps_2127",
+      "group": "apps_2127"
+    },
+    {
+      "id": "apps_2129",
+      "group": "apps_2129"
+    },
+    {
+      "id": "apps_2130",
+      "group": "apps_2130"
+    },
+    {
+      "id": "apps_2132",
+      "group": "apps_2132"
+    },
+    {
+      "id": "apps_2134",
+      "group": "apps_2134"
+    },
+    {
+      "id": "apps_2136",
+      "group": "codecontests_1268_B_Domino_for_Young"
+    },
+    {
+      "id": "apps_2138",
+      "group": "apps_2138"
+    },
+    {
+      "id": "apps_2139",
+      "group": "apps_2139"
+    },
+    {
+      "id": "apps_2146",
+      "group": "apps_2146"
+    },
+    {
+      "id": "apps_2148",
+      "group": "apps_2148"
+    },
+    {
+      "id": "apps_2149",
+      "group": "apps_2149"
+    },
+    {
+      "id": "apps_2152",
+      "group": "apps_2152"
+    },
+    {
+      "id": "apps_2158",
+      "group": "apps_2158"
+    },
+    {
+      "id": "apps_2159",
+      "group": "apps_2159"
+    },
+    {
+      "id": "apps_2160",
+      "group": "apps_2160"
+    },
+    {
+      "id": "apps_2161",
+      "group": "apps_2161"
+    },
+    {
+      "id": "apps_2168",
+      "group": "apps_2168"
+    },
+    {
+      "id": "apps_2169",
+      "group": "apps_2169"
+    },
+    {
+      "id": "apps_2170",
+      "group": "apps_2170"
+    },
+    {
+      "id": "apps_2172",
+      "group": "apps_2172"
+    },
+    {
+      "id": "apps_2173",
+      "group": "apps_2173"
+    },
+    {
+      "id": "apps_2175",
+      "group": "apps_2175"
+    },
+    {
+      "id": "apps_2179",
+      "group": "apps_2179"
+    },
+    {
+      "id": "apps_2181",
+      "group": "apps_2181"
+    },
+    {
+      "id": "apps_2190",
+      "group": "apps_2190"
+    },
+    {
+      "id": "apps_2191",
+      "group": "apps_2191"
+    },
+    {
+      "id": "apps_2193",
+      "group": "apps_2193"
+    },
+    {
+      "id": "apps_2195",
+      "group": "apps_2195"
+    },
+    {
+      "id": "apps_2196",
+      "group": "apps_2196"
+    },
+    {
+      "id": "apps_2197",
+      "group": "apps_2197"
+    },
+    {
+      "id": "apps_2198",
+      "group": "apps_2198"
+    },
+    {
+      "id": "apps_2202",
+      "group": "apps_2202"
+    },
+    {
+      "id": "apps_2203",
+      "group": "apps_2203"
+    },
+    {
+      "id": "apps_2204",
+      "group": "apps_2204"
+    },
+    {
+      "id": "apps_2205",
+      "group": "apps_2205"
+    },
+    {
+      "id": "apps_2206",
+      "group": "apps_2206"
+    },
+    {
+      "id": "apps_2209",
+      "group": "apps_2209"
+    },
+    {
+      "id": "apps_2210",
+      "group": "apps_2210"
+    },
+    {
+      "id": "apps_2211",
+      "group": "apps_2211"
+    },
+    {
+      "id": "apps_2213",
+      "group": "apps_2213"
+    },
+    {
+      "id": "apps_2214",
+      "group": "apps_2214"
+    },
+    {
+      "id": "apps_2219",
+      "group": "apps_2219"
+    },
+    {
+      "id": "apps_2220",
+      "group": "apps_2220"
+    },
+    {
+      "id": "apps_2221",
+      "group": "apps_2221"
+    },
+    {
+      "id": "apps_2222",
+      "group": "apps_2222"
+    },
+    {
+      "id": "apps_2224",
+      "group": "apps_2224"
+    },
+    {
+      "id": "apps_2225",
+      "group": "apps_2225"
+    },
+    {
+      "id": "apps_2227",
+      "group": "apps_2227"
+    },
+    {
+      "id": "apps_2229",
+      "group": "apps_2229"
+    },
+    {
+      "id": "apps_2230",
+      "group": "apps_2230"
+    },
+    {
+      "id": "apps_2231",
+      "group": "apps_2231"
+    },
+    {
+      "id": "apps_2232",
+      "group": "apps_2232"
+    },
+    {
+      "id": "apps_2235",
+      "group": "apps_2235"
+    },
+    {
+      "id": "apps_2239",
+      "group": "apps_2239"
+    },
+    {
+      "id": "apps_2240",
+      "group": "apps_2240"
+    },
+    {
+      "id": "apps_2241",
+      "group": "apps_2241"
+    },
+    {
+      "id": "apps_2242",
+      "group": "apps_2242"
+    },
+    {
+      "id": "apps_2243",
+      "group": "apps_2243"
+    },
+    {
+      "id": "apps_2244",
+      "group": "apps_4554"
+    },
+    {
+      "id": "apps_2246",
+      "group": "apps_2246"
+    },
+    {
+      "id": "apps_2249",
+      "group": "apps_2249"
+    },
+    {
+      "id": "apps_2251",
+      "group": "apps_2251"
+    },
+    {
+      "id": "apps_2252",
+      "group": "apps_2252"
+    },
+    {
+      "id": "apps_2254",
+      "group": "apps_2254"
+    },
+    {
+      "id": "apps_2257",
+      "group": "apps_2257"
+    },
+    {
+      "id": "apps_2261",
+      "group": "apps_2261"
+    },
+    {
+      "id": "apps_2263",
+      "group": "apps_2263"
+    },
+    {
+      "id": "apps_2266",
+      "group": "apps_2266"
+    },
+    {
+      "id": "apps_2270",
+      "group": "apps_2270"
+    },
+    {
+      "id": "apps_2271",
+      "group": "apps_2271"
+    },
+    {
+      "id": "apps_2277",
+      "group": "apps_2277"
+    },
+    {
+      "id": "apps_2278",
+      "group": "apps_2278"
+    },
+    {
+      "id": "apps_2280",
+      "group": "apps_2280"
+    },
+    {
+      "id": "apps_2281",
+      "group": "apps_2281"
+    },
+    {
+      "id": "apps_2283",
+      "group": "apps_2283"
+    },
+    {
+      "id": "apps_2287",
+      "group": "apps_2287"
+    },
+    {
+      "id": "apps_2289",
+      "group": "apps_2289"
+    },
+    {
+      "id": "apps_2292",
+      "group": "apps_2292"
+    },
+    {
+      "id": "apps_2293",
+      "group": "apps_2293"
+    },
+    {
+      "id": "apps_2294",
+      "group": "apps_2294"
+    },
+    {
+      "id": "apps_2295",
+      "group": "apps_2295"
+    },
+    {
+      "id": "apps_2297",
+      "group": "apps_2297"
+    },
+    {
+      "id": "apps_2298",
+      "group": "apps_2298"
+    },
+    {
+      "id": "apps_2300",
+      "group": "apps_2300"
+    },
+    {
+      "id": "apps_2302",
+      "group": "apps_2302"
+    },
+    {
+      "id": "apps_2303",
+      "group": "apps_2303"
+    },
+    {
+      "id": "apps_2305",
+      "group": "apps_2305"
+    },
+    {
+      "id": "apps_2307",
+      "group": "apps_2307"
+    },
+    {
+      "id": "apps_2308",
+      "group": "apps_2308"
+    },
+    {
+      "id": "apps_2309",
+      "group": "apps_2309"
+    },
+    {
+      "id": "apps_2311",
+      "group": "apps_2311"
+    },
+    {
+      "id": "apps_2312",
+      "group": "apps_2312"
+    },
+    {
+      "id": "apps_2313",
+      "group": "apps_2313"
+    },
+    {
+      "id": "apps_2314",
+      "group": "apps_2314"
+    },
+    {
+      "id": "apps_2317",
+      "group": "apps_2317"
+    },
+    {
+      "id": "apps_2318",
+      "group": "apps_2318"
+    },
+    {
+      "id": "apps_2319",
+      "group": "apps_2319"
+    },
+    {
+      "id": "apps_2325",
+      "group": "apps_2325"
+    },
+    {
+      "id": "apps_2327",
+      "group": "apps_2327"
+    },
+    {
+      "id": "apps_2331",
+      "group": "apps_2331"
+    },
+    {
+      "id": "apps_2332",
+      "group": "apps_2332"
+    },
+    {
+      "id": "apps_2333",
+      "group": "apps_2333"
+    },
+    {
+      "id": "apps_2336",
+      "group": "apps_2336"
+    },
+    {
+      "id": "apps_2338",
+      "group": "apps_2339"
+    },
+    {
+      "id": "apps_2339",
+      "group": "apps_2339"
+    },
+    {
+      "id": "apps_2340",
+      "group": "apps_2340"
+    },
+    {
+      "id": "apps_2341",
+      "group": "apps_2341"
+    },
+    {
+      "id": "apps_2343",
+      "group": "apps_2343"
+    },
+    {
+      "id": "apps_2346",
+      "group": "apps_2346"
+    },
+    {
+      "id": "apps_2354",
+      "group": "apps_2354"
+    },
+    {
+      "id": "apps_2355",
+      "group": "apps_2355"
+    },
+    {
+      "id": "apps_2356",
+      "group": "apps_2356"
+    },
+    {
+      "id": "apps_2357",
+      "group": "apps_2357"
+    },
+    {
+      "id": "apps_2369",
+      "group": "apps_2390"
+    },
+    {
+      "id": "apps_2370",
+      "group": "apps_2370"
+    },
+    {
+      "id": "apps_2371",
+      "group": "apps_2371"
+    },
+    {
+      "id": "apps_2377",
+      "group": "apps_2384"
+    },
+    {
+      "id": "apps_2378",
+      "group": "apps_2378"
+    },
+    {
+      "id": "apps_2384",
+      "group": "apps_2384"
+    },
+    {
+      "id": "apps_2385",
+      "group": "apps_2385"
+    },
+    {
+      "id": "apps_2390",
+      "group": "apps_2390"
+    },
+    {
+      "id": "apps_2558",
+      "group": "apps_2558"
+    },
+    {
+      "id": "apps_2559",
+      "group": "apps_2559"
+    },
+    {
+      "id": "apps_2562",
+      "group": "apps_2562"
+    },
+    {
+      "id": "apps_2565",
+      "group": "apps_2565"
+    },
+    {
+      "id": "apps_2577",
+      "group": "apps_2577"
+    },
+    {
+      "id": "apps_2587",
+      "group": "apps_2587"
+    },
+    {
+      "id": "apps_2599",
+      "group": "apps_2599"
+    },
+    {
+      "id": "apps_2603",
+      "group": "apps_2603"
+    },
+    {
+      "id": "apps_2609",
+      "group": "apps_2609"
+    },
+    {
+      "id": "apps_2610",
+      "group": "apps_2610"
+    },
+    {
+      "id": "apps_2629",
+      "group": "apps_2629"
+    },
+    {
+      "id": "apps_2633",
+      "group": "apps_2633"
+    },
+    {
+      "id": "apps_2634",
+      "group": "apps_2634"
+    },
+    {
+      "id": "apps_2638",
+      "group": "apps_2638"
+    },
+    {
+      "id": "apps_2645",
+      "group": "apps_2645"
+    },
+    {
+      "id": "apps_2649",
+      "group": "apps_2649"
+    },
+    {
+      "id": "apps_4009",
+      "group": "apps_4009"
+    },
+    {
+      "id": "apps_4012",
+      "group": "apps_4012"
+    },
+    {
+      "id": "apps_4017",
+      "group": "apps_4017"
+    },
+    {
+      "id": "apps_4018",
+      "group": "apps_4018"
+    },
+    {
+      "id": "apps_4021",
+      "group": "apps_4071"
+    },
+    {
+      "id": "apps_4030",
+      "group": "apps_4030"
+    },
+    {
+      "id": "apps_4031",
+      "group": "apps_4031"
+    },
+    {
+      "id": "apps_4033",
+      "group": "apps_4033"
+    },
+    {
+      "id": "apps_4056",
+      "group": "apps_4056"
+    },
+    {
+      "id": "apps_4057",
+      "group": "apps_4057"
+    },
+    {
+      "id": "apps_4060",
+      "group": "apps_4060"
+    },
+    {
+      "id": "apps_4068",
+      "group": "apps_4068"
+    },
+    {
+      "id": "apps_4071",
+      "group": "apps_4071"
+    },
+    {
+      "id": "apps_4074",
+      "group": "apps_4074"
+    },
+    {
+      "id": "apps_4077",
+      "group": "apps_4077"
+    },
+    {
+      "id": "apps_4084",
+      "group": "apps_4084"
+    },
+    {
+      "id": "apps_4087",
+      "group": "apps_4087"
+    },
+    {
+      "id": "apps_4098",
+      "group": "apps_4098"
+    },
+    {
+      "id": "apps_4099",
+      "group": "apps_4099"
+    },
+    {
+      "id": "apps_4108",
+      "group": "apps_4108"
+    },
+    {
+      "id": "apps_4116",
+      "group": "apps_4116"
+    },
+    {
+      "id": "apps_4119",
+      "group": "apps_4119"
+    },
+    {
+      "id": "apps_4123",
+      "group": "apps_4123"
+    },
+    {
+      "id": "apps_4124",
+      "group": "apps_4124"
+    },
+    {
+      "id": "apps_4126",
+      "group": "apps_4126"
+    },
+    {
+      "id": "apps_4128",
+      "group": "apps_4128"
+    },
+    {
+      "id": "apps_4134",
+      "group": "apps_4134"
+    },
+    {
+      "id": "apps_4143",
+      "group": "apps_4143"
+    },
+    {
+      "id": "apps_4150",
+      "group": "apps_4150"
+    },
+    {
+      "id": "apps_4152",
+      "group": "apps_4152"
+    },
+    {
+      "id": "apps_4153",
+      "group": "apps_4153"
+    },
+    {
+      "id": "apps_4156",
+      "group": "apps_4156"
+    },
+    {
+      "id": "apps_4160",
+      "group": "apps_4160"
+    },
+    {
+      "id": "apps_4182",
+      "group": "apps_4182"
+    },
+    {
+      "id": "apps_4190",
+      "group": "apps_4190"
+    },
+    {
+      "id": "apps_4191",
+      "group": "apps_4191"
+    },
+    {
+      "id": "apps_4196",
+      "group": "apps_4196"
+    },
+    {
+      "id": "apps_4197",
+      "group": "apps_4197"
+    },
+    {
+      "id": "apps_4199",
+      "group": "apps_4199"
+    },
+    {
+      "id": "apps_4201",
+      "group": "apps_4201"
+    },
+    {
+      "id": "apps_4204",
+      "group": "apps_4204"
+    },
+    {
+      "id": "apps_4211",
+      "group": "apps_4211"
+    },
+    {
+      "id": "apps_4220",
+      "group": "apps_4220"
+    },
+    {
+      "id": "apps_4222",
+      "group": "apps_4222"
+    },
+    {
+      "id": "apps_4228",
+      "group": "apps_4228"
+    },
+    {
+      "id": "apps_4230",
+      "group": "apps_4230"
+    },
+    {
+      "id": "apps_4249",
+      "group": "apps_4249"
+    },
+    {
+      "id": "apps_4252",
+      "group": "apps_4252"
+    },
+    {
+      "id": "apps_4261",
+      "group": "apps_4261"
+    },
+    {
+      "id": "apps_4265",
+      "group": "apps_4265"
+    },
+    {
+      "id": "apps_4266",
+      "group": "apps_4266"
+    },
+    {
+      "id": "apps_4273",
+      "group": "apps_4273"
+    },
+    {
+      "id": "apps_4276",
+      "group": "apps_4276"
+    },
+    {
+      "id": "apps_4281",
+      "group": "apps_4281"
+    },
+    {
+      "id": "apps_4284",
+      "group": "apps_4284"
+    },
+    {
+      "id": "apps_4290",
+      "group": "apps_4290"
+    },
+    {
+      "id": "apps_4291",
+      "group": "apps_4291"
+    },
+    {
+      "id": "apps_4295",
+      "group": "apps_4295"
+    },
+    {
+      "id": "apps_4296",
+      "group": "apps_4296"
+    },
+    {
+      "id": "apps_4297",
+      "group": "apps_4297"
+    },
+    {
+      "id": "apps_4300",
+      "group": "apps_4300"
+    },
+    {
+      "id": "apps_4303",
+      "group": "apps_4303"
+    },
+    {
+      "id": "apps_4305",
+      "group": "apps_4305"
+    },
+    {
+      "id": "apps_4306",
+      "group": "apps_4306"
+    },
+    {
+      "id": "apps_4314",
+      "group": "apps_4314"
+    },
+    {
+      "id": "apps_4317",
+      "group": "apps_4317"
+    },
+    {
+      "id": "apps_4325",
+      "group": "apps_4325"
+    },
+    {
+      "id": "apps_4329",
+      "group": "apps_4329"
+    },
+    {
+      "id": "apps_4331",
+      "group": "apps_4331"
+    },
+    {
+      "id": "apps_4332",
+      "group": "apps_4332"
+    },
+    {
+      "id": "apps_4339",
+      "group": "apps_4339"
+    },
+    {
+      "id": "apps_4348",
+      "group": "apps_4348"
+    },
+    {
+      "id": "apps_4352",
+      "group": "apps_4352"
+    },
+    {
+      "id": "apps_4353",
+      "group": "apps_4353"
+    },
+    {
+      "id": "apps_4359",
+      "group": "apps_4359"
+    },
+    {
+      "id": "apps_4369",
+      "group": "apps_4369"
+    },
+    {
+      "id": "apps_4383",
+      "group": "apps_4383"
+    },
+    {
+      "id": "apps_4384",
+      "group": "apps_4384"
+    },
+    {
+      "id": "apps_4388",
+      "group": "apps_4388"
+    },
+    {
+      "id": "apps_4395",
+      "group": "apps_4395"
+    },
+    {
+      "id": "apps_4396",
+      "group": "apps_4396"
+    },
+    {
+      "id": "apps_4407",
+      "group": "apps_4407"
+    },
+    {
+      "id": "apps_4413",
+      "group": "apps_4413"
+    },
+    {
+      "id": "apps_4420",
+      "group": "apps_4420"
+    },
+    {
+      "id": "apps_4424",
+      "group": "apps_4424"
+    },
+    {
+      "id": "apps_4427",
+      "group": "apps_4427"
+    },
+    {
+      "id": "apps_4431",
+      "group": "apps_4431"
+    },
+    {
+      "id": "apps_4436",
+      "group": "apps_4436"
+    },
+    {
+      "id": "apps_4445",
+      "group": "apps_4445"
+    },
+    {
+      "id": "apps_4450",
+      "group": "apps_4450"
+    },
+    {
+      "id": "apps_4453",
+      "group": "apps_4453"
+    },
+    {
+      "id": "apps_4456",
+      "group": "apps_4456"
+    },
+    {
+      "id": "apps_4468",
+      "group": "apps_4468"
+    },
+    {
+      "id": "apps_4474",
+      "group": "apps_4629"
+    },
+    {
+      "id": "apps_4478",
+      "group": "apps_4478"
+    },
+    {
+      "id": "apps_4488",
+      "group": "apps_4488"
+    },
+    {
+      "id": "apps_4489",
+      "group": "apps_4489"
+    },
+    {
+      "id": "apps_4492",
+      "group": "apps_4492"
+    },
+    {
+      "id": "apps_4499",
+      "group": "apps_4499"
+    },
+    {
+      "id": "apps_4501",
+      "group": "apps_4501"
+    },
+    {
+      "id": "apps_4503",
+      "group": "apps_4503"
+    },
+    {
+      "id": "apps_4505",
+      "group": "apps_4505"
+    },
+    {
+      "id": "apps_4506",
+      "group": "apps_4506"
+    },
+    {
+      "id": "apps_4512",
+      "group": "apps_4512"
+    },
+    {
+      "id": "apps_4516",
+      "group": "apps_4516"
+    },
+    {
+      "id": "apps_4519",
+      "group": "apps_4519"
+    },
+    {
+      "id": "apps_4524",
+      "group": "apps_4524"
+    },
+    {
+      "id": "apps_4525",
+      "group": "apps_4525"
+    },
+    {
+      "id": "apps_4527",
+      "group": "apps_4527"
+    },
+    {
+      "id": "apps_4529",
+      "group": "apps_4529"
+    },
+    {
+      "id": "apps_4530",
+      "group": "apps_4530"
+    },
+    {
+      "id": "apps_4532",
+      "group": "apps_4532"
+    },
+    {
+      "id": "apps_4554",
+      "group": "apps_4554"
+    },
+    {
+      "id": "apps_4556",
+      "group": "apps_4556"
+    },
+    {
+      "id": "apps_4558",
+      "group": "apps_4558"
+    },
+    {
+      "id": "apps_4559",
+      "group": "apps_4559"
+    },
+    {
+      "id": "apps_4563",
+      "group": "codecontests_p03964_AtCoder_Beginner_Contest_046_AtCoDeer_and_E"
+    },
+    {
+      "id": "apps_4567",
+      "group": "apps_4567"
+    },
+    {
+      "id": "apps_4568",
+      "group": "apps_4568"
+    },
+    {
+      "id": "apps_4573",
+      "group": "apps_4573"
+    },
+    {
+      "id": "apps_4583",
+      "group": "apps_4583"
+    },
+    {
+      "id": "apps_4586",
+      "group": "apps_4586"
+    },
+    {
+      "id": "apps_4590",
+      "group": "apps_4590"
+    },
+    {
+      "id": "apps_4597",
+      "group": "codecontests_p03796_AtCoder_Beginner_Contest_055_Training_Camp"
+    },
+    {
+      "id": "apps_4598",
+      "group": "apps_4598"
+    },
+    {
+      "id": "apps_4618",
+      "group": "apps_4618"
+    },
+    {
+      "id": "apps_4627",
+      "group": "apps_4627"
+    },
+    {
+      "id": "apps_4629",
+      "group": "apps_4629"
+    },
+    {
+      "id": "apps_4632",
+      "group": "apps_4632"
+    },
+    {
+      "id": "apps_4638",
+      "group": "apps_4638"
+    },
+    {
+      "id": "apps_4646",
+      "group": "apps_4646"
+    },
+    {
+      "id": "apps_4647",
+      "group": "apps_4647"
+    },
+    {
+      "id": "apps_4651",
+      "group": "apps_4651"
+    },
+    {
+      "id": "apps_4653",
+      "group": "apps_4653"
+    },
+    {
+      "id": "apps_4655",
+      "group": "apps_4655"
+    },
+    {
+      "id": "apps_4672",
+      "group": "apps_4672"
+    },
+    {
+      "id": "apps_4675",
+      "group": "apps_4675"
+    },
+    {
+      "id": "apps_4679",
+      "group": "apps_4679"
+    },
+    {
+      "id": "apps_4683",
+      "group": "apps_4683"
+    },
+    {
+      "id": "apps_4694",
+      "group": "apps_4694"
+    },
+    {
+      "id": "apps_4695",
+      "group": "apps_4695"
+    },
+    {
+      "id": "apps_4696",
+      "group": "apps_4696"
+    },
+    {
+      "id": "apps_4701",
+      "group": "apps_4701"
+    },
+    {
+      "id": "apps_4702",
+      "group": "apps_4702"
+    },
+    {
+      "id": "apps_4718",
+      "group": "apps_4718"
+    },
+    {
+      "id": "codecontests_1016_D_Vasya_And_The_Matrix",
+      "group": "codecontests_1016_D_Vasya_And_The_Matrix"
+    },
+    {
+      "id": "codecontests_1036_D_Vasya_and_Arrays",
+      "group": "codecontests_1036_D_Vasya_and_Arrays"
+    },
+    {
+      "id": "codecontests_1041_F_Ray_in_the_tube",
+      "group": "codecontests_1041_F_Ray_in_the_tube"
+    },
+    {
+      "id": "codecontests_1059_C_Sequence_Transformation",
+      "group": "codecontests_1059_C_Sequence_Transformation"
+    },
+    {
+      "id": "codecontests_1084_D_The_Fair_Nut_and_the_Best_Path",
+      "group": "codecontests_1084_D_The_Fair_Nut_and_the_Best_Path"
+    },
+    {
+      "id": "codecontests_1110_C_Meaningless_Operations",
+      "group": "codecontests_1110_C_Meaningless_Operations"
+    },
+    {
+      "id": "codecontests_1121_C_System_Testing",
+      "group": "codecontests_1121_C_System_Testing"
+    },
+    {
+      "id": "codecontests_1131_F_Asya_And_Kittens",
+      "group": "codecontests_1131_F_Asya_And_Kittens"
+    },
+    {
+      "id": "codecontests_1148_E_Earth_Wind_and_Fire",
+      "group": "codecontests_1148_E_Earth_Wind_and_Fire"
+    },
+    {
+      "id": "codecontests_1152_B_Neko_Performs_Cat_Furrier_Transform",
+      "group": "codecontests_1152_B_Neko_Performs_Cat_Furrier_Transform"
+    },
+    {
+      "id": "codecontests_1180_C_Valeriy_and_Deque",
+      "group": "codecontests_1180_C_Valeriy_and_Deque"
+    },
+    {
+      "id": "codecontests_1199_C_MP3",
+      "group": "codecontests_1199_C_MP3"
+    },
+    {
+      "id": "codecontests_1207_B_Square_Filling",
+      "group": "codecontests_1207_B_Square_Filling"
+    },
+    {
+      "id": "codecontests_1216_B_Shooting",
+      "group": "codecontests_1216_B_Shooting"
+    },
+    {
+      "id": "codecontests_1225_C_p_binary",
+      "group": "codecontests_1225_C_p_binary"
+    },
+    {
+      "id": "codecontests_1230_B_Ania_and_Minimizing",
+      "group": "codecontests_1230_B_Ania_and_Minimizing"
+    },
+    {
+      "id": "codecontests_1268_B_Domino_for_Young",
+      "group": "codecontests_1268_B_Domino_for_Young"
+    },
+    {
+      "id": "codecontests_1271_D_Portals",
+      "group": "codecontests_1271_D_Portals"
+    },
+    {
+      "id": "codecontests_1294_E_Obtain_a_Permutation",
+      "group": "codecontests_1294_E_Obtain_a_Permutation"
+    },
+    {
+      "id": "codecontests_1333_B_Kind_Anton",
+      "group": "codecontests_1333_B_Kind_Anton"
+    },
+    {
+      "id": "codecontests_1337_A_Ichihime_and_Triangle",
+      "group": "codecontests_1337_A_Ichihime_and_Triangle"
+    },
+    {
+      "id": "codecontests_1343_E_Weights_Distributing",
+      "group": "codecontests_1343_E_Weights_Distributing"
+    },
+    {
+      "id": "codecontests_1353_E_K_periodic_Garland",
+      "group": "codecontests_1353_E_K_periodic_Garland"
+    },
+    {
+      "id": "codecontests_1359_E_Modular_Stability",
+      "group": "codecontests_1359_E_Modular_Stability"
+    },
+    {
+      "id": "codecontests_1373_D_Maximum_Sum_on_Even_Positions",
+      "group": "codecontests_1373_D_Maximum_Sum_on_Even_Positions"
+    },
+    {
+      "id": "codecontests_1385_F_Removing_Leaves",
+      "group": "codecontests_1385_F_Removing_Leaves"
+    },
+    {
+      "id": "codecontests_1396_C_Monster_Invaders",
+      "group": "codecontests_1396_C_Monster_Invaders"
+    },
+    {
+      "id": "codecontests_1438_E_Yurii_Can_Do_Everything",
+      "group": "codecontests_1438_E_Yurii_Can_Do_Everything"
+    },
+    {
+      "id": "codecontests_148_D_Bag_of_mice",
+      "group": "codecontests_148_D_Bag_of_mice"
+    },
+    {
+      "id": "codecontests_14_E_Camels",
+      "group": "codecontests_14_E_Camels"
+    },
+    {
+      "id": "codecontests_1549_A_Gregor_and_Cryptography",
+      "group": "codecontests_1549_A_Gregor_and_Cryptography"
+    },
+    {
+      "id": "codecontests_1549_B_Gregor_and_the_Pawn_Game",
+      "group": "codecontests_1549_B_Gregor_and_the_Pawn_Game"
+    },
+    {
+      "id": "codecontests_1549_C_Web_of_Lies",
+      "group": "codecontests_1549_C_Web_of_Lies"
+    },
+    {
+      "id": "codecontests_1551_A_Polycarp_and_Coins",
+      "group": "codecontests_1551_A_Polycarp_and_Coins"
+    },
+    {
+      "id": "codecontests_1551_B1_Wonderful_Coloring_1",
+      "group": "codecontests_1551_B1_Wonderful_Coloring_1"
+    },
+    {
+      "id": "codecontests_1551_C_Interesting_Story",
+      "group": "codecontests_1551_C_Interesting_Story"
+    },
+    {
+      "id": "codecontests_1551_E_Fixed_Points",
+      "group": "codecontests_1551_E_Fixed_Points"
+    },
+    {
+      "id": "codecontests_1551_F_Equidistant_Vertices",
+      "group": "codecontests_1551_F_Equidistant_Vertices"
+    },
+    {
+      "id": "codecontests_1552_A_Subsequence_Permutation",
+      "group": "codecontests_1552_A_Subsequence_Permutation"
+    },
+    {
+      "id": "codecontests_1552_D_Array_Differentiation",
+      "group": "codecontests_1552_D_Array_Differentiation"
+    },
+    {
+      "id": "codecontests_1552_E_Colors_and_Intervals",
+      "group": "codecontests_1552_E_Colors_and_Intervals"
+    },
+    {
+      "id": "codecontests_1552_F_Telepanting",
+      "group": "codecontests_1552_F_Telepanting"
+    },
+    {
+      "id": "codecontests_1553_A_Digits_Sum",
+      "group": "codecontests_1553_A_Digits_Sum"
+    },
+    {
+      "id": "codecontests_1553_B_Reverse_String",
+      "group": "codecontests_1553_B_Reverse_String"
+    },
+    {
+      "id": "codecontests_1553_G_Common_Divisor_Graph",
+      "group": "codecontests_1553_G_Common_Divisor_Graph"
+    },
+    {
+      "id": "codecontests_1554_A_Cherry",
+      "group": "codecontests_1554_A_Cherry"
+    },
+    {
+      "id": "codecontests_1554_C_Mikasa",
+      "group": "codecontests_1554_C_Mikasa"
+    },
+    {
+      "id": "codecontests_1554_D_Diane",
+      "group": "codecontests_1554_D_Diane"
+    },
+    {
+      "id": "codecontests_1554_E_You",
+      "group": "codecontests_1554_E_You"
+    },
+    {
+      "id": "codecontests_1555_A_PizzaForces",
+      "group": "codecontests_1555_A_PizzaForces"
+    },
+    {
+      "id": "codecontests_1556_A_A_Variety_of_Operations",
+      "group": "codecontests_1556_A_A_Variety_of_Operations"
+    },
+    {
+      "id": "codecontests_1556_B_Take_Your_Places",
+      "group": "codecontests_1556_B_Take_Your_Places"
+    },
+    {
+      "id": "codecontests_1556_C_Compressed_Bracket_Sequence",
+      "group": "codecontests_1556_C_Compressed_Bracket_Sequence"
+    },
+    {
+      "id": "codecontests_1556_E_Equilibrium",
+      "group": "codecontests_1556_E_Equilibrium"
+    },
+    {
+      "id": "codecontests_1557_C_Moamen_and_XOR",
+      "group": "codecontests_1557_C_Moamen_and_XOR"
+    },
+    {
+      "id": "codecontests_1558_C_Bottom_Tier_Reversals",
+      "group": "codecontests_1558_C_Bottom_Tier_Reversals"
+    },
+    {
+      "id": "codecontests_1559_A_Mocha_and_Math",
+      "group": "codecontests_1559_A_Mocha_and_Math"
+    },
+    {
+      "id": "codecontests_1559_B_Mocha_and_Red_and_Blue",
+      "group": "codecontests_1559_B_Mocha_and_Red_and_Blue"
+    },
+    {
+      "id": "codecontests_1559_C_Mocha_and_Hiking",
+      "group": "codecontests_1559_C_Mocha_and_Hiking"
+    },
+    {
+      "id": "codecontests_1559_D1_Mocha_and_Diana_Easy_Version",
+      "group": "codecontests_1559_D1_Mocha_and_Diana_Easy_Version"
+    },
+    {
+      "id": "codecontests_1560_B_Who_s_Opposite",
+      "group": "codecontests_1560_B_Who_s_Opposite"
+    },
+    {
+      "id": "codecontests_1560_C_Infinity_Table",
+      "group": "codecontests_1560_C_Infinity_Table"
+    },
+    {
+      "id": "codecontests_1560_D_Make_a_Power_of_Two",
+      "group": "codecontests_1560_D_Make_a_Power_of_Two"
+    },
+    {
+      "id": "codecontests_1560_E_Polycarp_and_String_Transformation",
+      "group": "codecontests_1560_E_Polycarp_and_String_Transformation"
+    },
+    {
+      "id": "codecontests_1561_B_Charmed_by_the_Game",
+      "group": "codecontests_1561_B_Charmed_by_the_Game"
+    },
+    {
+      "id": "codecontests_1561_C_Deep_Down_Below",
+      "group": "codecontests_1561_C_Deep_Down_Below"
+    },
+    {
+      "id": "codecontests_1561_D1_Up_the_Strip_simplified_version",
+      "group": "codecontests_1561_D2_Up_the_Strip"
+    },
+    {
+      "id": "codecontests_1561_D2_Up_the_Strip",
+      "group": "codecontests_1561_D2_Up_the_Strip"
+    },
+    {
+      "id": "codecontests_1562_A_The_Miracle_and_the_Sleeper",
+      "group": "codecontests_1562_A_The_Miracle_and_the_Sleeper"
+    },
+    {
+      "id": "codecontests_1562_B_Scenes_From_a_Memory",
+      "group": "codecontests_1562_B_Scenes_From_a_Memory"
+    },
+    {
+      "id": "codecontests_1562_E_Rescue_Niwen",
+      "group": "codecontests_1562_E_Rescue_Niwen"
+    },
+    {
+      "id": "codecontests_1566_A_Median_Maximization",
+      "group": "codecontests_1566_A_Median_Maximization"
+    },
+    {
+      "id": "codecontests_1566_B_MIN_MEX_Cut",
+      "group": "codecontests_1566_B_MIN_MEX_Cut"
+    },
+    {
+      "id": "codecontests_1566_C_MAX_MEX_Cut",
+      "group": "codecontests_1566_C_MAX_MEX_Cut"
+    },
+    {
+      "id": "codecontests_1566_D1_Seating_Arrangements_easy_version",
+      "group": "codecontests_1566_D2_Seating_Arrangements_hard_version"
+    },
+    {
+      "id": "codecontests_1566_D2_Seating_Arrangements_hard_version",
+      "group": "codecontests_1566_D2_Seating_Arrangements_hard_version"
+    },
+    {
+      "id": "codecontests_1566_E_Buds_Re_hanging",
+      "group": "codecontests_1566_E_Buds_Re_hanging"
+    },
+    {
+      "id": "codecontests_1567_C_Carrying_Conundrum",
+      "group": "codecontests_1567_C_Carrying_Conundrum"
+    },
+    {
+      "id": "codecontests_1567_D_Expression_Evaluation_Error",
+      "group": "codecontests_1567_D_Expression_Evaluation_Error"
+    },
+    {
+      "id": "codecontests_1569_A_Balanced_Substring",
+      "group": "codecontests_1569_A_Balanced_Substring"
+    },
+    {
+      "id": "codecontests_1569_B_Chess_Tournament",
+      "group": "codecontests_1569_B_Chess_Tournament"
+    },
+    {
+      "id": "codecontests_1569_C_Jury_Meeting",
+      "group": "codecontests_1569_C_Jury_Meeting"
+    },
+    {
+      "id": "codecontests_1572_B_Xor_of_3",
+      "group": "codecontests_1572_B_Xor_of_3"
+    },
+    {
+      "id": "codecontests_1573_A_Countdown",
+      "group": "codecontests_1573_A_Countdown"
+    },
+    {
+      "id": "codecontests_1573_C_Book",
+      "group": "codecontests_1573_C_Book"
+    },
+    {
+      "id": "codecontests_1574_B_Combinatorics_Homework",
+      "group": "codecontests_1574_B_Combinatorics_Homework"
+    },
+    {
+      "id": "codecontests_1574_D_The_Strongest_Build",
+      "group": "codecontests_1574_D_The_Strongest_Build"
+    },
+    {
+      "id": "codecontests_1574_E_Coloring",
+      "group": "codecontests_1574_E_Coloring"
+    },
+    {
+      "id": "codecontests_1575_A_Another_Sorting_Problem",
+      "group": "codecontests_1575_A_Another_Sorting_Problem"
+    },
+    {
+      "id": "codecontests_1575_D_Divisible_by_Twenty_Five",
+      "group": "codecontests_1575_D_Divisible_by_Twenty_Five"
+    },
+    {
+      "id": "codecontests_1575_K_Knitting_Batik",
+      "group": "codecontests_1575_K_Knitting_Batik"
+    },
+    {
+      "id": "codecontests_1575_L_Longest_Array_Deconstruction",
+      "group": "codecontests_1575_L_Longest_Array_Deconstruction"
+    },
+    {
+      "id": "codecontests_1579_A_Casimir_s_String_Solitaire",
+      "group": "codecontests_1579_A_Casimir_s_String_Solitaire"
+    },
+    {
+      "id": "codecontests_1579_C_Ticks",
+      "group": "codecontests_1579_C_Ticks"
+    },
+    {
+      "id": "codecontests_1579_E2_Array_Optimization_by_Deque",
+      "group": "codecontests_1579_E2_Array_Optimization_by_Deque"
+    },
+    {
+      "id": "codecontests_1579_G_Minimal_Coverage",
+      "group": "codecontests_1579_G_Minimal_Coverage"
+    },
+    {
+      "id": "codecontests_1580_A_Portal",
+      "group": "codecontests_1580_A_Portal"
+    },
+    {
+      "id": "codecontests_1581_A_CQXYM_Count_Permutations",
+      "group": "codecontests_1581_A_CQXYM_Count_Permutations"
+    },
+    {
+      "id": "codecontests_1582_A_Luntik_and_Concerts",
+      "group": "codecontests_1582_A_Luntik_and_Concerts"
+    },
+    {
+      "id": "codecontests_1582_B_Luntik_and_Subsequences",
+      "group": "codecontests_1582_B_Luntik_and_Subsequences"
+    },
+    {
+      "id": "codecontests_1582_F1_Korney_Korneevich_and_XOR_easy_version",
+      "group": "codecontests_1582_F1_Korney_Korneevich_and_XOR_easy_version"
+    },
+    {
+      "id": "codecontests_1586_A_Windblume_Ode",
+      "group": "codecontests_1586_A_Windblume_Ode"
+    },
+    {
+      "id": "codecontests_1586_B_Omkar_and_Heavenly_Tree",
+      "group": "codecontests_1586_B_Omkar_and_Heavenly_Tree"
+    },
+    {
+      "id": "codecontests_1586_C_Omkar_and_Determination",
+      "group": "codecontests_1586_C_Omkar_and_Determination"
+    },
+    {
+      "id": "codecontests_1586_I_Omkar_and_Mosaic",
+      "group": "codecontests_1586_I_Omkar_and_Mosaic"
+    },
+    {
+      "id": "codecontests_1591_A_Life_of_a_Flower",
+      "group": "codecontests_1591_A_Life_of_a_Flower"
+    },
+    {
+      "id": "codecontests_1591_B_Array_Eversion",
+      "group": "codecontests_1591_B_Array_Eversion"
+    },
+    {
+      "id": "codecontests_1591_C_Minimize_Distance",
+      "group": "codecontests_1591_C_Minimize_Distance"
+    },
+    {
+      "id": "codecontests_1594_A_Consecutive_Sum_Riddle",
+      "group": "codecontests_1594_A_Consecutive_Sum_Riddle"
+    },
+    {
+      "id": "codecontests_1594_B_Special_Numbers",
+      "group": "codecontests_1594_B_Special_Numbers"
+    },
+    {
+      "id": "codecontests_1594_E1_Rubik_s_Cube_Coloring_easy_version",
+      "group": "codecontests_1594_E2_Rubik_s_Cube_Coloring_hard_version"
+    },
+    {
+      "id": "codecontests_1594_E2_Rubik_s_Cube_Coloring_hard_version",
+      "group": "codecontests_1594_E2_Rubik_s_Cube_Coloring_hard_version"
+    },
+    {
+      "id": "codecontests_1594_F_Ideal_Farm",
+      "group": "codecontests_1594_F_Ideal_Farm"
+    },
+    {
+      "id": "codecontests_1598_A_Computer_Game",
+      "group": "codecontests_1598_A_Computer_Game"
+    },
+    {
+      "id": "codecontests_1598_D_Training_Session",
+      "group": "codecontests_1598_D_Training_Session"
+    },
+    {
+      "id": "codecontests_1598_E_Staircases",
+      "group": "codecontests_1598_E_Staircases"
+    },
+    {
+      "id": "codecontests_1599_C_Bubble_Strike",
+      "group": "codecontests_1599_C_Bubble_Strike"
+    },
+    {
+      "id": "codecontests_1600_E_Array_Game",
+      "group": "codecontests_1600_E_Array_Game"
+    },
+    {
+      "id": "codecontests_1600_F_Party_Organization",
+      "group": "codecontests_1600_F_Party_Organization"
+    },
+    {
+      "id": "codecontests_1604_A_Era",
+      "group": "codecontests_1604_A_Era"
+    },
+    {
+      "id": "codecontests_1604_B_XOR_Specia_LIS_t",
+      "group": "codecontests_1604_B_XOR_Specia_LIS_t"
+    },
+    {
+      "id": "codecontests_1604_C_Di_visible_Confusion",
+      "group": "codecontests_1604_C_Di_visible_Confusion"
+    },
+    {
+      "id": "codecontests_1604_D_Moderate_Modular_Mode",
+      "group": "codecontests_1604_D_Moderate_Modular_Mode"
+    },
+    {
+      "id": "codecontests_1606_B_Update_Files",
+      "group": "codecontests_1606_B_Update_Files"
+    },
+    {
+      "id": "codecontests_1606_C_Banknotes",
+      "group": "codecontests_1606_C_Banknotes"
+    },
+    {
+      "id": "codecontests_1606_D_Red_Blue_Matrix",
+      "group": "codecontests_1606_D_Red_Blue_Matrix"
+    },
+    {
+      "id": "codecontests_1607_B_Odd_Grasshopper",
+      "group": "codecontests_1607_B_Odd_Grasshopper"
+    },
+    {
+      "id": "codecontests_1607_C_Minimum_Extraction",
+      "group": "codecontests_1607_C_Minimum_Extraction"
+    },
+    {
+      "id": "codecontests_1607_D_Blue_Red_Permutation",
+      "group": "codecontests_1607_D_Blue_Red_Permutation"
+    },
+    {
+      "id": "codecontests_1607_H_Banquet_Preparations_2",
+      "group": "codecontests_1607_H_Banquet_Preparations_2"
+    },
+    {
+      "id": "codecontests_1608_A_Find_Array",
+      "group": "codecontests_1608_A_Find_Array"
+    },
+    {
+      "id": "codecontests_1608_C_Game_Master",
+      "group": "codecontests_1608_C_Game_Master"
+    },
+    {
+      "id": "codecontests_1608_D_Dominoes",
+      "group": "codecontests_1608_D_Dominoes"
+    },
+    {
+      "id": "codecontests_1613_A_Long_Comparison",
+      "group": "codecontests_1613_A_Long_Comparison"
+    },
+    {
+      "id": "codecontests_1613_D_MEX_Sequences",
+      "group": "codecontests_1613_D_MEX_Sequences"
+    },
+    {
+      "id": "codecontests_1613_E_Crazy_Robot",
+      "group": "codecontests_1613_E_Crazy_Robot"
+    },
+    {
+      "id": "codecontests_1615_A_Closing_The_Gap",
+      "group": "codecontests_1615_A_Closing_The_Gap"
+    },
+    {
+      "id": "codecontests_1615_B_And_It_s_Non_Zero",
+      "group": "codecontests_1615_B_And_It_s_Non_Zero"
+    },
+    {
+      "id": "codecontests_1615_C_Menorah",
+      "group": "codecontests_1615_C_Menorah"
+    },
+    {
+      "id": "codecontests_1617_A_Forbidden_Subsequence",
+      "group": "codecontests_1617_A_Forbidden_Subsequence"
+    },
+    {
+      "id": "codecontests_1617_C_Paprika_and_Permutation",
+      "group": "codecontests_1617_C_Paprika_and_Permutation"
+    },
+    {
+      "id": "codecontests_1618_A_Polycarp_and_Sums_of_Subsequences",
+      "group": "codecontests_1618_A_Polycarp_and_Sums_of_Subsequences"
+    },
+    {
+      "id": "codecontests_1618_B_Missing_Bigram",
+      "group": "codecontests_1618_B_Missing_Bigram"
+    },
+    {
+      "id": "codecontests_1618_C_Paint_the_Array",
+      "group": "codecontests_1618_C_Paint_the_Array"
+    },
+    {
+      "id": "codecontests_1618_F_Reverse",
+      "group": "codecontests_1618_F_Reverse"
+    },
+    {
+      "id": "codecontests_1618_G_Trader_Problem",
+      "group": "codecontests_1618_G_Trader_Problem"
+    },
+    {
+      "id": "codecontests_1619_A_Square_String",
+      "group": "codecontests_1619_A_Square_String"
+    },
+    {
+      "id": "codecontests_1619_B_Squares_and_Cubes",
+      "group": "codecontests_1619_B_Squares_and_Cubes"
+    },
+    {
+      "id": "codecontests_1619_E_MEX_and_Increments",
+      "group": "codecontests_1619_E_MEX_and_Increments"
+    },
+    {
+      "id": "codecontests_1619_F_Let_s_Play_the_Hat",
+      "group": "codecontests_1619_F_Let_s_Play_the_Hat"
+    },
+    {
+      "id": "codecontests_1619_G_Unusual_Minesweeper",
+      "group": "codecontests_1619_G_Unusual_Minesweeper"
+    },
+    {
+      "id": "codecontests_1619_H_Permutation_and_Queries",
+      "group": "codecontests_1619_H_Permutation_and_Queries"
+    },
+    {
+      "id": "codecontests_1620_A_Equal_or_Not_Equal",
+      "group": "codecontests_1620_A_Equal_or_Not_Equal"
+    },
+    {
+      "id": "codecontests_1620_B_Triangles_on_a_Rectangle",
+      "group": "codecontests_1620_B_Triangles_on_a_Rectangle"
+    },
+    {
+      "id": "codecontests_1620_C_BA_String",
+      "group": "codecontests_1620_C_BA_String"
+    },
+    {
+      "id": "codecontests_1620_D_Exact_Change",
+      "group": "codecontests_1620_D_Exact_Change"
+    },
+    {
+      "id": "codecontests_1622_A_Construct_a_Rectangle",
+      "group": "codecontests_1622_A_Construct_a_Rectangle"
+    },
+    {
+      "id": "codecontests_1622_B_Berland_Music",
+      "group": "codecontests_1622_B_Berland_Music"
+    },
+    {
+      "id": "codecontests_1622_C_Set_or_Decrease",
+      "group": "codecontests_1622_C_Set_or_Decrease"
+    },
+    {
+      "id": "codecontests_1622_F_Quadratic_Set",
+      "group": "codecontests_1622_F_Quadratic_Set"
+    },
+    {
+      "id": "codecontests_1623_A_Robot_Cleaner",
+      "group": "codecontests_1623_D_Robot_Cleaner_Revisit"
+    },
+    {
+      "id": "codecontests_1623_C_Balanced_Stone_Heaps",
+      "group": "codecontests_1623_C_Balanced_Stone_Heaps"
+    },
+    {
+      "id": "codecontests_1623_D_Robot_Cleaner_Revisit",
+      "group": "codecontests_1623_D_Robot_Cleaner_Revisit"
+    },
+    {
+      "id": "codecontests_1623_E_Middle_Duplication",
+      "group": "codecontests_1623_E_Middle_Duplication"
+    },
+    {
+      "id": "codecontests_166_C_Median",
+      "group": "codecontests_166_C_Median"
+    },
+    {
+      "id": "codecontests_171_D_Broken_checker",
+      "group": "codecontests_171_D_Broken_checker"
+    },
+    {
+      "id": "codecontests_191_B_Demonstration",
+      "group": "codecontests_191_B_Demonstration"
+    },
+    {
+      "id": "codecontests_239_B_Easy_Tape_Programming",
+      "group": "codecontests_239_B_Easy_Tape_Programming"
+    },
+    {
+      "id": "codecontests_246_D_Colorful_Graph",
+      "group": "codecontests_246_D_Colorful_Graph"
+    },
+    {
+      "id": "codecontests_282_D_Yet_Another_Number_Game",
+      "group": "codecontests_282_D_Yet_Another_Number_Game"
+    },
+    {
+      "id": "codecontests_305_C_Ivan_and_Powers_of_Two",
+      "group": "codecontests_305_C_Ivan_and_Powers_of_Two"
+    },
+    {
+      "id": "codecontests_335_C_More_Reclamation",
+      "group": "codecontests_335_C_More_Reclamation"
+    },
+    {
+      "id": "codecontests_342_E_Xenia_and_Tree",
+      "group": "codecontests_342_E_Xenia_and_Tree"
+    },
+    {
+      "id": "codecontests_366_B_Dima_and_To_do_List",
+      "group": "codecontests_366_B_Dima_and_To_do_List"
+    },
+    {
+      "id": "codecontests_381_B_Sereja_and_Stairs",
+      "group": "codecontests_381_B_Sereja_and_Stairs"
+    },
+    {
+      "id": "codecontests_409_I_Feed_the_Golorp",
+      "group": "codecontests_409_I_Feed_the_Golorp"
+    },
+    {
+      "id": "codecontests_424_A_Squats",
+      "group": "codecontests_424_A_Squats"
+    },
+    {
+      "id": "codecontests_448_D_Multiplication_Table",
+      "group": "codecontests_448_D_Multiplication_Table"
+    },
+    {
+      "id": "codecontests_474_D_Flowers",
+      "group": "codecontests_474_D_Flowers"
+    },
+    {
+      "id": "codecontests_498_C_Array_and_Operations",
+      "group": "codecontests_498_C_Array_and_Operations"
+    },
+    {
+      "id": "codecontests_549_A_Face_Detection",
+      "group": "codecontests_549_A_Face_Detection"
+    },
+    {
+      "id": "codecontests_556_A_Case_of_the_Zeros_and_Ones",
+      "group": "codecontests_556_A_Case_of_the_Zeros_and_Ones"
+    },
+    {
+      "id": "codecontests_570_B_Simple_Game",
+      "group": "codecontests_570_B_Simple_Game"
+    },
+    {
+      "id": "codecontests_613_C_Necklace",
+      "group": "codecontests_613_C_Necklace"
+    },
+    {
+      "id": "codecontests_633_C_Spy_Syndrome_2",
+      "group": "codecontests_633_C_Spy_Syndrome_2"
+    },
+    {
+      "id": "codecontests_639_A_Bear_and_Displayed_Friends",
+      "group": "codecontests_639_A_Bear_and_Displayed_Friends"
+    },
+    {
+      "id": "codecontests_675_C_Money_Transfers",
+      "group": "codecontests_675_C_Money_Transfers"
+    },
+    {
+      "id": "codecontests_690_A2_Collective_Mindsets_medium",
+      "group": "codecontests_690_A2_Collective_Mindsets_medium"
+    },
+    {
+      "id": "codecontests_733_D_Kostya_the_Sculptor",
+      "group": "codecontests_733_D_Kostya_the_Sculptor"
+    },
+    {
+      "id": "codecontests_741_C_Arpa_s_overnight_party_and_Mehrdad_s_silent_",
+      "group": "codecontests_741_C_Arpa_s_overnight_party_and_Mehrdad_s_silent_"
+    },
+    {
+      "id": "codecontests_774_F_Pens_And_Days_Of_Week",
+      "group": "codecontests_774_F_Pens_And_Days_Of_Week"
+    },
+    {
+      "id": "codecontests_779_B_Weird_Rounding",
+      "group": "codecontests_779_B_Weird_Rounding"
+    },
+    {
+      "id": "codecontests_802_J_Send_the_Fool_Further_easy",
+      "group": "codecontests_802_J_Send_the_Fool_Further_easy"
+    },
+    {
+      "id": "codecontests_80_A_Panoramix_s_Prediction",
+      "group": "codecontests_80_A_Panoramix_s_Prediction"
+    },
+    {
+      "id": "codecontests_825_F_String_Compression",
+      "group": "codecontests_825_F_String_Compression"
+    },
+    {
+      "id": "codecontests_855_B_Marvolo_Gaunt_s_Ring",
+      "group": "codecontests_855_B_Marvolo_Gaunt_s_Ring"
+    },
+    {
+      "id": "codecontests_870_B_Maximum_of_Maximums_of_Minimums",
+      "group": "codecontests_870_B_Maximum_of_Maximums_of_Minimums"
+    },
+    {
+      "id": "codecontests_897_A_Scarborough_Fair",
+      "group": "codecontests_897_A_Scarborough_Fair"
+    },
+    {
+      "id": "codecontests_914_A_Perfect_Squares",
+      "group": "codecontests_914_A_Perfect_Squares"
+    },
+    {
+      "id": "codecontests_918_B_Radio_Station",
+      "group": "codecontests_918_B_Radio_Station"
+    },
+    {
+      "id": "codecontests_940_B_Our_Tanya_is_Crying_Out_Loud",
+      "group": "codecontests_940_B_Our_Tanya_is_Crying_Out_Loud"
+    },
+    {
+      "id": "codecontests_954_D_Fight_Against_Traffic",
+      "group": "codecontests_954_D_Fight_Against_Traffic"
+    },
+    {
+      "id": "codecontests_962_A_Equator",
+      "group": "codecontests_962_A_Equator"
+    },
+    {
+      "id": "codecontests_980_C_Posterized",
+      "group": "codecontests_980_C_Posterized"
+    },
+    {
+      "id": "codecontests_98_B_Help_King",
+      "group": "codecontests_98_B_Help_King"
+    },
+    {
+      "id": "codecontests_p00017_Caesar_Cipher",
+      "group": "codecontests_p00017_Caesar_Cipher"
+    },
+    {
+      "id": "codecontests_p00027_What_day_is_today",
+      "group": "codecontests_p00027_What_day_is_today"
+    },
+    {
+      "id": "codecontests_p00055_Sequence",
+      "group": "codecontests_p00055_Sequence"
+    },
+    {
+      "id": "codecontests_p00098_Maximum_Sum_Sequence_II",
+      "group": "codecontests_p00098_Maximum_Sum_Sequence_II"
+    },
+    {
+      "id": "codecontests_p00149_Eye_Test",
+      "group": "codecontests_p00149_Eye_Test"
+    },
+    {
+      "id": "codecontests_p00186_Aizu_Chicken",
+      "group": "codecontests_p00186_Aizu_Chicken"
+    },
+    {
+      "id": "codecontests_p00301_Symmetric_Ternary_Number",
+      "group": "codecontests_p00301_Symmetric_Ternary_Number"
+    },
+    {
+      "id": "codecontests_p00315_Quality_Management",
+      "group": "codecontests_p00315_Quality_Management"
+    },
+    {
+      "id": "codecontests_p00341_Cuboid_Made_with_Bars",
+      "group": "codecontests_p00341_Cuboid_Made_with_Bars"
+    },
+    {
+      "id": "codecontests_p00392_Common_Prime_Sort",
+      "group": "codecontests_p00392_Common_Prime_Sort"
+    },
+    {
+      "id": "codecontests_p00470_Commute_routes",
+      "group": "codecontests_p00470_Commute_routes"
+    },
+    {
+      "id": "codecontests_p00537_Railroad_Trip",
+      "group": "codecontests_p00537_Railroad_Trip"
+    },
+    {
+      "id": "codecontests_p00671_Live_Schedule",
+      "group": "codecontests_p00671_Live_Schedule"
+    },
+    {
+      "id": "codecontests_p00814_Life_Line",
+      "group": "codecontests_p00814_Life_Line"
+    },
+    {
+      "id": "codecontests_p00884_Membership_Management",
+      "group": "codecontests_p00884_Membership_Management"
+    },
+    {
+      "id": "codecontests_p01339_Alien_s_Counting",
+      "group": "codecontests_p01339_Alien_s_Counting"
+    },
+    {
+      "id": "codecontests_p01557_ReverseSort",
+      "group": "codecontests_p01557_ReverseSort"
+    },
+    {
+      "id": "codecontests_p01821_Identity_Function",
+      "group": "codecontests_p01821_Identity_Function"
+    },
+    {
+      "id": "codecontests_p01830_Delete_Files",
+      "group": "codecontests_p01821_Identity_Function"
+    },
+    {
+      "id": "codecontests_p01992_Shiritori_Compression",
+      "group": "codecontests_p01992_Shiritori_Compression"
+    },
+    {
+      "id": "codecontests_p02039_Othello",
+      "group": "codecontests_p02039_Othello"
+    },
+    {
+      "id": "codecontests_p02112_Hating_Crowd",
+      "group": "codecontests_p02112_Hating_Crowd"
+    },
+    {
+      "id": "codecontests_p02243_Single_Source_Shortest_Path_II",
+      "group": "codecontests_p02243_Single_Source_Shortest_Path_II"
+    },
+    {
+      "id": "codecontests_p02389_Rectangle",
+      "group": "codecontests_p02389_Rectangle"
+    },
+    {
+      "id": "codecontests_p02400_Circle",
+      "group": "codecontests_p02400_Circle"
+    },
+    {
+      "id": "codecontests_p02426_Bit_Mask",
+      "group": "codecontests_p02426_Bit_Mask"
+    },
+    {
+      "id": "codecontests_p02470_Euler_s_Phi_Function",
+      "group": "codecontests_p02470_Euler_s_Phi_Function"
+    },
+    {
+      "id": "codecontests_p02631_AtCoder_Beginner_Contest_171_Red_Scarf",
+      "group": "codecontests_p02631_AtCoder_Beginner_Contest_171_Red_Scarf"
+    },
+    {
+      "id": "codecontests_p02736_AtCoder_Grand_Contest_043_123_Triangle",
+      "group": "codecontests_p02736_AtCoder_Grand_Contest_043_123_Triangle"
+    },
+    {
+      "id": "codecontests_p02941_AtCoder_Grand_Contest_037_Numbers_on_a_Circ",
+      "group": "codecontests_p02941_AtCoder_Grand_Contest_037_Numbers_on_a_Circ"
+    },
+    {
+      "id": "codecontests_p03005_diverta_2019_Programming_Contest_2_Ball_Dis",
+      "group": "codecontests_p03005_diverta_2019_Programming_Contest_2_Ball_Dis"
+    },
+    {
+      "id": "codecontests_p03032_AtCoder_Beginner_Contest_128_equeue",
+      "group": "codecontests_p03032_AtCoder_Beginner_Contest_128_equeue"
+    },
+    {
+      "id": "codecontests_p03145_AtCoder_Beginner_Contest_116_Right_Triangle",
+      "group": "codecontests_p03145_AtCoder_Beginner_Contest_116_Right_Triangle"
+    },
+    {
+      "id": "codecontests_p03221_AtCoder_Beginner_Contest_113_ID",
+      "group": "codecontests_p03221_AtCoder_Beginner_Contest_113_ID"
+    },
+    {
+      "id": "codecontests_p03289_AtCoder_Beginner_Contest_104_AcCepted",
+      "group": "codecontests_p03289_AtCoder_Beginner_Contest_104_AcCepted"
+    },
+    {
+      "id": "codecontests_p03321_AtCoder_Regular_Contest_099_Independence",
+      "group": "codecontests_p03321_AtCoder_Regular_Contest_099_Independence"
+    },
+    {
+      "id": "codecontests_p03369_AtCoder_Beginner_Contest_095_Something_on_I",
+      "group": "codecontests_p03369_AtCoder_Beginner_Contest_095_Something_on_I"
+    },
+    {
+      "id": "codecontests_p03605_AtCoder_Beginner_Contest_073_September_9",
+      "group": "codecontests_p03605_AtCoder_Beginner_Contest_073_September_9"
+    },
+    {
+      "id": "codecontests_p03751_square869120Contest_4_Atcoder_Handles",
+      "group": "codecontests_p03751_square869120Contest_4_Atcoder_Handles"
+    },
+    {
+      "id": "codecontests_p03766_AtCoder_Regular_Contest_071_Infinite_Sequen",
+      "group": "codecontests_p03766_AtCoder_Regular_Contest_071_Infinite_Sequen"
+    },
+    {
+      "id": "codecontests_p03796_AtCoder_Beginner_Contest_055_Training_Camp",
+      "group": "codecontests_p03796_AtCoder_Beginner_Contest_055_Training_Camp"
+    },
+    {
+      "id": "codecontests_p03845_AtCoder_Beginner_Contest_050_Contest_with_D",
+      "group": "codecontests_p03845_AtCoder_Beginner_Contest_050_Contest_with_D"
+    },
+    {
+      "id": "codecontests_p03964_AtCoder_Beginner_Contest_046_AtCoDeer_and_E",
+      "group": "codecontests_p03964_AtCoder_Beginner_Contest_046_AtCoDeer_and_E"
+    }
+  ],
+  "validation": [
+    {
+      "id": "mbpp_109",
+      "group": "mbpp_109"
+    },
+    {
+      "id": "mbpp_11",
+      "group": "mbpp_11"
+    },
+    {
+      "id": "mbpp_129",
+      "group": "mbpp_129"
+    },
+    {
+      "id": "mbpp_142",
+      "group": "mbpp_142"
+    },
+    {
+      "id": "mbpp_167",
+      "group": "mbpp_167"
+    },
+    {
+      "id": "mbpp_188",
+      "group": "mbpp_188"
+    },
+    {
+      "id": "mbpp_216",
+      "group": "mbpp_216"
+    },
+    {
+      "id": "mbpp_231",
+      "group": "mbpp_231"
+    },
+    {
+      "id": "mbpp_24",
+      "group": "mbpp_99"
+    },
+    {
+      "id": "mbpp_243",
+      "group": "mbpp_243"
+    },
+    {
+      "id": "mbpp_26",
+      "group": "mbpp_878"
+    },
+    {
+      "id": "mbpp_261",
+      "group": "mbpp_261"
+    },
+    {
+      "id": "mbpp_278",
+      "group": "mbpp_278"
+    },
+    {
+      "id": "mbpp_306",
+      "group": "mbpp_306"
+    },
+    {
+      "id": "mbpp_321",
+      "group": "mbpp_321"
+    },
+    {
+      "id": "mbpp_344",
+      "group": "mbpp_344"
+    },
+    {
+      "id": "mbpp_361",
+      "group": "mbpp_361"
+    },
+    {
+      "id": "mbpp_377",
+      "group": "mbpp_377"
+    },
+    {
+      "id": "mbpp_390",
+      "group": "mbpp_390"
+    },
+    {
+      "id": "mbpp_41",
+      "group": "mbpp_41"
+    },
+    {
+      "id": "mbpp_435",
+      "group": "mbpp_435"
+    },
+    {
+      "id": "mbpp_448",
+      "group": "mbpp_448"
+    },
+    {
+      "id": "mbpp_475",
+      "group": "mbpp_475"
+    },
+    {
+      "id": "mbpp_488",
+      "group": "mbpp_488"
+    },
+    {
+      "id": "mbpp_506",
+      "group": "mbpp_506"
+    },
+    {
+      "id": "mbpp_526",
+      "group": "mbpp_526"
+    },
+    {
+      "id": "mbpp_538",
+      "group": "mbpp_538"
+    },
+    {
+      "id": "mbpp_56",
+      "group": "mbpp_56"
+    },
+    {
+      "id": "mbpp_563",
+      "group": "mbpp_563"
+    },
+    {
+      "id": "mbpp_596",
+      "group": "mbpp_596"
+    },
+    {
+      "id": "mbpp_601",
+      "group": "mbpp_601"
+    },
+    {
+      "id": "mbpp_626",
+      "group": "mbpp_626"
+    },
+    {
+      "id": "mbpp_646",
+      "group": "mbpp_646"
+    },
+    {
+      "id": "mbpp_659",
+      "group": "mbpp_659"
+    },
+    {
+      "id": "mbpp_684",
+      "group": "mbpp_684"
+    },
+    {
+      "id": "mbpp_692",
+      "group": "mbpp_692"
+    },
+    {
+      "id": "mbpp_714",
+      "group": "mbpp_714"
+    },
+    {
+      "id": "mbpp_724",
+      "group": "mbpp_724"
+    },
+    {
+      "id": "mbpp_752",
+      "group": "mbpp_752"
+    },
+    {
+      "id": "mbpp_769",
+      "group": "mbpp_769"
+    },
+    {
+      "id": "mbpp_792",
+      "group": "mbpp_792"
+    },
+    {
+      "id": "mbpp_802",
+      "group": "mbpp_802"
+    },
+    {
+      "id": "mbpp_822",
+      "group": "mbpp_822"
+    },
+    {
+      "id": "mbpp_842",
+      "group": "mbpp_842"
+    },
+    {
+      "id": "mbpp_86",
+      "group": "mbpp_86"
+    },
+    {
+      "id": "mbpp_872",
+      "group": "mbpp_216"
+    },
+    {
+      "id": "mbpp_878",
+      "group": "mbpp_878"
+    },
+    {
+      "id": "mbpp_895",
+      "group": "mbpp_895"
+    },
+    {
+      "id": "mbpp_913",
+      "group": "mbpp_913"
+    },
+    {
+      "id": "mbpp_94",
+      "group": "mbpp_94"
+    },
+    {
+      "id": "mbpp_946",
+      "group": "mbpp_946"
+    },
+    {
+      "id": "mbpp_961",
+      "group": "mbpp_961"
+    },
+    {
+      "id": "mbpp_99",
+      "group": "mbpp_99"
+    },
+    {
+      "id": "humaneval_plus_105",
+      "group": "humaneval_plus_105"
+    },
+    {
+      "id": "humaneval_plus_111",
+      "group": "humaneval_plus_111"
+    },
+    {
+      "id": "humaneval_plus_119",
+      "group": "humaneval_plus_119"
+    },
+    {
+      "id": "humaneval_plus_124",
+      "group": "humaneval_plus_124"
+    },
+    {
+      "id": "humaneval_plus_132",
+      "group": "humaneval_plus_132"
+    },
+    {
+      "id": "humaneval_plus_137",
+      "group": "humaneval_plus_137"
+    },
+    {
+      "id": "humaneval_plus_142",
+      "group": "humaneval_plus_142"
+    },
+    {
+      "id": "humaneval_plus_151",
+      "group": "humaneval_plus_151"
+    },
+    {
+      "id": "humaneval_plus_153",
+      "group": "humaneval_plus_153"
+    },
+    {
+      "id": "humaneval_plus_163",
+      "group": "humaneval_plus_163"
+    },
+    {
+      "id": "humaneval_plus_21",
+      "group": "humaneval_plus_21"
+    },
+    {
+      "id": "humaneval_plus_28",
+      "group": "humaneval_plus_28"
+    },
+    {
+      "id": "humaneval_plus_35",
+      "group": "humaneval_plus_35"
+    },
+    {
+      "id": "humaneval_plus_41",
+      "group": "humaneval_plus_41"
+    },
+    {
+      "id": "humaneval_plus_48",
+      "group": "humaneval_plus_48"
+    },
+    {
+      "id": "humaneval_plus_54",
+      "group": "humaneval_plus_54"
+    },
+    {
+      "id": "humaneval_plus_6",
+      "group": "humaneval_plus_6"
+    },
+    {
+      "id": "humaneval_plus_69",
+      "group": "humaneval_plus_69"
+    },
+    {
+      "id": "humaneval_plus_77",
+      "group": "humaneval_plus_77"
+    },
+    {
+      "id": "humaneval_plus_82",
+      "group": "humaneval_plus_82"
+    },
+    {
+      "id": "humaneval_plus_87",
+      "group": "humaneval_plus_87"
+    },
+    {
+      "id": "humaneval_plus_94",
+      "group": "humaneval_plus_94"
+    },
+    {
+      "id": "apps_0005",
+      "group": "apps_0005"
+    },
+    {
+      "id": "apps_0007",
+      "group": "apps_0023"
+    },
+    {
+      "id": "apps_0009",
+      "group": "apps_0009"
+    },
+    {
+      "id": "apps_0023",
+      "group": "apps_0023"
+    },
+    {
+      "id": "apps_0028",
+      "group": "apps_0028"
+    },
+    {
+      "id": "apps_0034",
+      "group": "apps_0034"
+    },
+    {
+      "id": "apps_0043",
+      "group": "apps_0043"
+    },
+    {
+      "id": "apps_0048",
+      "group": "apps_0048"
+    },
+    {
+      "id": "apps_0058",
+      "group": "apps_0058"
+    },
+    {
+      "id": "apps_0065",
+      "group": "apps_0065"
+    },
+    {
+      "id": "apps_0069",
+      "group": "codecontests_1443_B_Saving_the_City"
+    },
+    {
+      "id": "apps_0078",
+      "group": "apps_0078"
+    },
+    {
+      "id": "apps_0084",
+      "group": "apps_0084"
+    },
+    {
+      "id": "apps_0092",
+      "group": "apps_0092"
+    },
+    {
+      "id": "apps_0102",
+      "group": "apps_0102"
+    },
+    {
+      "id": "apps_0108",
+      "group": "apps_0108"
+    },
+    {
+      "id": "apps_0114",
+      "group": "apps_0114"
+    },
+    {
+      "id": "apps_0508",
+      "group": "apps_0508"
+    },
+    {
+      "id": "apps_1606",
+      "group": "apps_1606"
+    },
+    {
+      "id": "apps_2014",
+      "group": "apps_2014"
+    },
+    {
+      "id": "apps_2019",
+      "group": "apps_2019"
+    },
+    {
+      "id": "apps_2031",
+      "group": "apps_2031"
+    },
+    {
+      "id": "apps_2038",
+      "group": "apps_2038"
+    },
+    {
+      "id": "apps_2049",
+      "group": "apps_2049"
+    },
+    {
+      "id": "apps_2056",
+      "group": "apps_2056"
+    },
+    {
+      "id": "apps_2065",
+      "group": "apps_2065"
+    },
+    {
+      "id": "apps_2077",
+      "group": "apps_2077"
+    },
+    {
+      "id": "apps_2092",
+      "group": "apps_2092"
+    },
+    {
+      "id": "apps_2108",
+      "group": "apps_2108"
+    },
+    {
+      "id": "apps_2119",
+      "group": "apps_2119"
+    },
+    {
+      "id": "apps_2125",
+      "group": "apps_2125"
+    },
+    {
+      "id": "apps_2141",
+      "group": "apps_2141"
+    },
+    {
+      "id": "apps_2145",
+      "group": "apps_2145"
+    },
+    {
+      "id": "apps_2155",
+      "group": "apps_2155"
+    },
+    {
+      "id": "apps_2163",
+      "group": "apps_2163"
+    },
+    {
+      "id": "apps_2182",
+      "group": "apps_2182"
+    },
+    {
+      "id": "apps_2194",
+      "group": "apps_2194"
+    },
+    {
+      "id": "apps_2200",
+      "group": "apps_2200"
+    },
+    {
+      "id": "apps_2208",
+      "group": "apps_2208"
+    },
+    {
+      "id": "apps_2218",
+      "group": "apps_2218"
+    },
+    {
+      "id": "apps_2226",
+      "group": "apps_2226"
+    },
+    {
+      "id": "apps_2236",
+      "group": "codecontests_1290_C_Prefix_Enlightenment"
+    },
+    {
+      "id": "apps_2237",
+      "group": "apps_2237"
+    },
+    {
+      "id": "apps_2250",
+      "group": "apps_2250"
+    },
+    {
+      "id": "apps_2262",
+      "group": "apps_2262"
+    },
+    {
+      "id": "apps_2276",
+      "group": "apps_2276"
+    },
+    {
+      "id": "apps_2290",
+      "group": "apps_2290"
+    },
+    {
+      "id": "apps_2299",
+      "group": "apps_2299"
+    },
+    {
+      "id": "apps_2304",
+      "group": "apps_2304"
+    },
+    {
+      "id": "apps_2316",
+      "group": "apps_2316"
+    },
+    {
+      "id": "apps_2324",
+      "group": "apps_2324"
+    },
+    {
+      "id": "apps_2337",
+      "group": "apps_2337"
+    },
+    {
+      "id": "apps_2345",
+      "group": "apps_2345"
+    },
+    {
+      "id": "apps_2374",
+      "group": "apps_2374"
+    },
+    {
+      "id": "apps_2555",
+      "group": "apps_2555"
+    },
+    {
+      "id": "apps_2579",
+      "group": "apps_2579"
+    },
+    {
+      "id": "apps_2618",
+      "group": "apps_2618"
+    },
+    {
+      "id": "apps_4004",
+      "group": "apps_4004"
+    },
+    {
+      "id": "apps_4028",
+      "group": "apps_4028"
+    },
+    {
+      "id": "apps_4067",
+      "group": "apps_4067"
+    },
+    {
+      "id": "apps_4073",
+      "group": "apps_4073"
+    },
+    {
+      "id": "apps_4086",
+      "group": "apps_4086"
+    },
+    {
+      "id": "apps_4114",
+      "group": "apps_4114"
+    },
+    {
+      "id": "apps_4138",
+      "group": "apps_4138"
+    },
+    {
+      "id": "apps_4179",
+      "group": "apps_4179"
+    },
+    {
+      "id": "apps_4195",
+      "group": "apps_4195"
+    },
+    {
+      "id": "apps_4212",
+      "group": "apps_4212"
+    },
+    {
+      "id": "apps_4221",
+      "group": "codecontests_p02546_AtCoder_Beginner_Contest_179_Plural_Form"
+    },
+    {
+      "id": "apps_4247",
+      "group": "apps_4247"
+    },
+    {
+      "id": "apps_4275",
+      "group": "apps_4275"
+    },
+    {
+      "id": "apps_4294",
+      "group": "apps_4294"
+    },
+    {
+      "id": "apps_4301",
+      "group": "apps_4301"
+    },
+    {
+      "id": "apps_4324",
+      "group": "apps_4324"
+    },
+    {
+      "id": "apps_4349",
+      "group": "apps_4349"
+    },
+    {
+      "id": "apps_4382",
+      "group": "apps_4382"
+    },
+    {
+      "id": "apps_4402",
+      "group": "apps_4402"
+    },
+    {
+      "id": "apps_4441",
+      "group": "apps_4441"
+    },
+    {
+      "id": "apps_4463",
+      "group": "apps_4463"
+    },
+    {
+      "id": "apps_4504",
+      "group": "apps_4504"
+    },
+    {
+      "id": "apps_4510",
+      "group": "apps_4510"
+    },
+    {
+      "id": "apps_4547",
+      "group": "apps_4547"
+    },
+    {
+      "id": "apps_4551",
+      "group": "apps_4551"
+    },
+    {
+      "id": "apps_4566",
+      "group": "apps_4566"
+    },
+    {
+      "id": "apps_4606",
+      "group": "apps_4606"
+    },
+    {
+      "id": "apps_4622",
+      "group": "apps_4622"
+    },
+    {
+      "id": "apps_4633",
+      "group": "apps_4633"
+    },
+    {
+      "id": "apps_4662",
+      "group": "apps_4667"
+    },
+    {
+      "id": "apps_4667",
+      "group": "apps_4667"
+    },
+    {
+      "id": "apps_4710",
+      "group": "apps_4710"
+    },
+    {
+      "id": "codecontests_1027_C_Minimum_Value_Rectangle",
+      "group": "codecontests_1027_C_Minimum_Value_Rectangle"
+    },
+    {
+      "id": "codecontests_1104_A_Splitting_into_digits",
+      "group": "codecontests_1104_A_Splitting_into_digits"
+    },
+    {
+      "id": "codecontests_1191_D_Tokitsukaze_CSL_and_Stone_Game",
+      "group": "codecontests_1191_D_Tokitsukaze_CSL_and_Stone_Game"
+    },
+    {
+      "id": "codecontests_1257_E_The_Contest",
+      "group": "codecontests_1257_E_The_Contest"
+    },
+    {
+      "id": "codecontests_1290_C_Prefix_Enlightenment",
+      "group": "codecontests_1290_C_Prefix_Enlightenment"
+    },
+    {
+      "id": "codecontests_1443_B_Saving_the_City",
+      "group": "codecontests_1443_B_Saving_the_City"
+    },
+    {
+      "id": "codecontests_1549_D_Integers_Have_Friends",
+      "group": "codecontests_1549_D_Integers_Have_Friends"
+    },
+    {
+      "id": "codecontests_1552_C_Maximize_the_Intersections",
+      "group": "codecontests_1552_C_Maximize_the_Intersections"
+    },
+    {
+      "id": "codecontests_1553_C_Penalty",
+      "group": "codecontests_1553_C_Penalty"
+    },
+    {
+      "id": "codecontests_1555_D_Say_No_to_Palindromes",
+      "group": "codecontests_1555_D_Say_No_to_Palindromes"
+    },
+    {
+      "id": "codecontests_1557_B_Moamen_and_k_subarrays",
+      "group": "codecontests_1557_B_Moamen_and_k_subarrays"
+    },
+    {
+      "id": "codecontests_1559_E_Mocha_and_Stars",
+      "group": "codecontests_1559_E_Mocha_and_Stars"
+    },
+    {
+      "id": "codecontests_1561_A_Simply_Strange_Sort",
+      "group": "codecontests_1561_A_Simply_Strange_Sort"
+    },
+    {
+      "id": "codecontests_1562_C_Rings",
+      "group": "codecontests_1562_C_Rings"
+    },
+    {
+      "id": "codecontests_1567_B_MEXor_Mixup",
+      "group": "codecontests_1567_B_MEXor_Mixup"
+    },
+    {
+      "id": "codecontests_156_D_Clues",
+      "group": "codecontests_156_D_Clues"
+    },
+    {
+      "id": "codecontests_1574_C_Slay_the_Dragon",
+      "group": "codecontests_1574_C_Slay_the_Dragon"
+    },
+    {
+      "id": "codecontests_1579_D_Productive_Meeting",
+      "group": "codecontests_1579_D_Productive_Meeting"
+    },
+    {
+      "id": "codecontests_1581_B_Diameter_of_Graph",
+      "group": "codecontests_1581_B_Diameter_of_Graph"
+    },
+    {
+      "id": "codecontests_1586_F_Defender_of_Childhood_Dreams",
+      "group": "codecontests_1586_F_Defender_of_Childhood_Dreams"
+    },
+    {
+      "id": "codecontests_1591_F_Non_equal_Neighbours",
+      "group": "codecontests_1591_F_Non_equal_Neighbours"
+    },
+    {
+      "id": "codecontests_1598_C_Delete_Two_Elements",
+      "group": "codecontests_1598_C_Delete_Two_Elements"
+    },
+    {
+      "id": "codecontests_1601_A_Array_Elimination",
+      "group": "codecontests_1601_A_Array_Elimination"
+    },
+    {
+      "id": "codecontests_1606_E_Arena",
+      "group": "codecontests_1606_E_Arena"
+    },
+    {
+      "id": "codecontests_1607_E_Robot_on_the_Board_1",
+      "group": "codecontests_1607_F_Robot_on_the_Board_2"
+    },
+    {
+      "id": "codecontests_1607_F_Robot_on_the_Board_2",
+      "group": "codecontests_1607_F_Robot_on_the_Board_2"
+    },
+    {
+      "id": "codecontests_1613_C_Poisoned_Dagger",
+      "group": "codecontests_1613_C_Poisoned_Dagger"
+    },
+    {
+      "id": "codecontests_1615_E_Purple_Crayon",
+      "group": "codecontests_1615_E_Purple_Crayon"
+    },
+    {
+      "id": "codecontests_1618_E_Singers_Tour",
+      "group": "codecontests_1618_E_Singers_Tour"
+    },
+    {
+      "id": "codecontests_1619_D_New_Year_s_Problem",
+      "group": "codecontests_1619_D_New_Year_s_Problem"
+    },
+    {
+      "id": "codecontests_1620_F_Bipartite_Array",
+      "group": "codecontests_1620_F_Bipartite_Array"
+    },
+    {
+      "id": "codecontests_1622_E_Math_Test",
+      "group": "codecontests_1622_E_Math_Test"
+    },
+    {
+      "id": "codecontests_223_A_Bracket_Sequence",
+      "group": "codecontests_223_A_Bracket_Sequence"
+    },
+    {
+      "id": "codecontests_402_A_Nuts",
+      "group": "codecontests_402_A_Nuts"
+    },
+    {
+      "id": "codecontests_506_E_Mr_Kitayuta_s_Gift",
+      "group": "codecontests_506_E_Mr_Kitayuta_s_Gift"
+    },
+    {
+      "id": "codecontests_626_B_Cards",
+      "group": "codecontests_626_B_Cards"
+    },
+    {
+      "id": "codecontests_765_B_Code_obfuscation",
+      "group": "codecontests_765_B_Code_obfuscation"
+    },
+    {
+      "id": "codecontests_81_A_Plug_in",
+      "group": "codecontests_81_A_Plug_in"
+    },
+    {
+      "id": "codecontests_936_C_Lock_Puzzle",
+      "group": "codecontests_936_C_Lock_Puzzle"
+    },
+    {
+      "id": "codecontests_9_C_Hexadecimal_s_Numbers",
+      "group": "codecontests_9_C_Hexadecimal_s_Numbers"
+    },
+    {
+      "id": "codecontests_p00230_Ninja_Climbing",
+      "group": "codecontests_p00230_Ninja_Climbing"
+    },
+    {
+      "id": "codecontests_p00662_The_Great_Summer_Contest",
+      "group": "codecontests_p00662_The_Great_Summer_Contest"
+    },
+    {
+      "id": "codecontests_p01104_Making_Lunch_Boxes",
+      "group": "codecontests_p01104_Making_Lunch_Boxes"
+    },
+    {
+      "id": "codecontests_p01677_Broken_Audio_Signal",
+      "group": "codecontests_p01677_Broken_Audio_Signal"
+    },
+    {
+      "id": "codecontests_p01768_Shopping",
+      "group": "codecontests_p01768_Shopping"
+    },
+    {
+      "id": "codecontests_p01956_Window",
+      "group": "codecontests_p01956_Window"
+    },
+    {
+      "id": "codecontests_p02138_U_and_U",
+      "group": "codecontests_p02138_U_and_U"
+    },
+    {
+      "id": "codecontests_p02546_AtCoder_Beginner_Contest_179_Plural_Form",
+      "group": "codecontests_p02546_AtCoder_Beginner_Contest_179_Plural_Form"
+    },
+    {
+      "id": "codecontests_p03078_AtCoder_Beginner_Contest_123_Cake_123",
+      "group": "codecontests_p03078_AtCoder_Beginner_Contest_123_Cake_123"
+    },
+    {
+      "id": "codecontests_p03475_AtCoder_Beginner_Contest_084_Special_Trains",
+      "group": "codecontests_p03475_AtCoder_Beginner_Contest_084_Special_Trains"
+    }
+  ],
+  "test": [
+    {
+      "id": "mbpp_127",
+      "group": "mbpp_127"
+    },
+    {
+      "id": "mbpp_157",
+      "group": "mbpp_157"
+    },
+    {
+      "id": "mbpp_169",
+      "group": "mbpp_169"
+    },
+    {
+      "id": "mbpp_185",
+      "group": "mbpp_185"
+    },
+    {
+      "id": "mbpp_206",
+      "group": "mbpp_206"
+    },
+    {
+      "id": "mbpp_226",
+      "group": "mbpp_226"
+    },
+    {
+      "id": "mbpp_228",
+      "group": "mbpp_228"
+    },
+    {
+      "id": "mbpp_263",
+      "group": "mbpp_263"
+    },
+    {
+      "id": "mbpp_273",
+      "group": "mbpp_273"
+    },
+    {
+      "id": "mbpp_304",
+      "group": "mbpp_304"
+    },
+    {
+      "id": "mbpp_319",
+      "group": "mbpp_319"
+    },
+    {
+      "id": "mbpp_336",
+      "group": "mbpp_820"
+    },
+    {
+      "id": "mbpp_341",
+      "group": "mbpp_341"
+    },
+    {
+      "id": "mbpp_36",
+      "group": "mbpp_36"
+    },
+    {
+      "id": "mbpp_382",
+      "group": "mbpp_382"
+    },
+    {
+      "id": "mbpp_395",
+      "group": "mbpp_395"
+    },
+    {
+      "id": "mbpp_408",
+      "group": "mbpp_408"
+    },
+    {
+      "id": "mbpp_433",
+      "group": "mbpp_433"
+    },
+    {
+      "id": "mbpp_445",
+      "group": "mbpp_445"
+    },
+    {
+      "id": "mbpp_455",
+      "group": "mbpp_820"
+    },
+    {
+      "id": "mbpp_460",
+      "group": "mbpp_893"
+    },
+    {
+      "id": "mbpp_473",
+      "group": "mbpp_473"
+    },
+    {
+      "id": "mbpp_483",
+      "group": "mbpp_483"
+    },
+    {
+      "id": "mbpp_501",
+      "group": "mbpp_501"
+    },
+    {
+      "id": "mbpp_521",
+      "group": "mbpp_521"
+    },
+    {
+      "id": "mbpp_536",
+      "group": "mbpp_536"
+    },
+    {
+      "id": "mbpp_556",
+      "group": "mbpp_556"
+    },
+    {
+      "id": "mbpp_576",
+      "group": "mbpp_576"
+    },
+    {
+      "id": "mbpp_589",
+      "group": "mbpp_589"
+    },
+    {
+      "id": "mbpp_609",
+      "group": "mbpp_609"
+    },
+    {
+      "id": "mbpp_624",
+      "group": "mbpp_624"
+    },
+    {
+      "id": "mbpp_644",
+      "group": "mbpp_644"
+    },
+    {
+      "id": "mbpp_656",
+      "group": "mbpp_656"
+    },
+    {
+      "id": "mbpp_681",
+      "group": "mbpp_681"
+    },
+    {
+      "id": "mbpp_69",
+      "group": "mbpp_69"
+    },
+    {
+      "id": "mbpp_712",
+      "group": "mbpp_712"
+    },
+    {
+      "id": "mbpp_719",
+      "group": "mbpp_787"
+    },
+    {
+      "id": "mbpp_737",
+      "group": "mbpp_737"
+    },
+    {
+      "id": "mbpp_749",
+      "group": "mbpp_749"
+    },
+    {
+      "id": "mbpp_762",
+      "group": "mbpp_820"
+    },
+    {
+      "id": "mbpp_764",
+      "group": "mbpp_764"
+    },
+    {
+      "id": "mbpp_787",
+      "group": "mbpp_787"
+    },
+    {
+      "id": "mbpp_79",
+      "group": "mbpp_964"
+    },
+    {
+      "id": "mbpp_805",
+      "group": "mbpp_805"
+    },
+    {
+      "id": "mbpp_820",
+      "group": "mbpp_820"
+    },
+    {
+      "id": "mbpp_840",
+      "group": "mbpp_840"
+    },
+    {
+      "id": "mbpp_857",
+      "group": "mbpp_857"
+    },
+    {
+      "id": "mbpp_870",
+      "group": "mbpp_870"
+    },
+    {
+      "id": "mbpp_893",
+      "group": "mbpp_893"
+    },
+    {
+      "id": "mbpp_91",
+      "group": "mbpp_91"
+    },
+    {
+      "id": "mbpp_939",
+      "group": "mbpp_939"
+    },
+    {
+      "id": "mbpp_941",
+      "group": "mbpp_941"
+    },
+    {
+      "id": "mbpp_964",
+      "group": "mbpp_964"
+    },
+    {
+      "id": "humaneval_plus_0",
+      "group": "humaneval_plus_0"
+    },
+    {
+      "id": "humaneval_plus_103",
+      "group": "humaneval_plus_103"
+    },
+    {
+      "id": "humaneval_plus_110",
+      "group": "humaneval_plus_110"
+    },
+    {
+      "id": "humaneval_plus_12",
+      "group": "humaneval_plus_12"
+    },
+    {
+      "id": "humaneval_plus_123",
+      "group": "humaneval_plus_123"
+    },
+    {
+      "id": "humaneval_plus_131",
+      "group": "humaneval_plus_131"
+    },
+    {
+      "id": "humaneval_plus_136",
+      "group": "humaneval_plus_136"
+    },
+    {
+      "id": "humaneval_plus_143",
+      "group": "humaneval_plus_143"
+    },
+    {
+      "id": "humaneval_plus_149",
+      "group": "humaneval_plus_149"
+    },
+    {
+      "id": "humaneval_plus_156",
+      "group": "humaneval_plus_156"
+    },
+    {
+      "id": "humaneval_plus_160",
+      "group": "humaneval_plus_160"
+    },
+    {
+      "id": "humaneval_plus_22",
+      "group": "humaneval_plus_22"
+    },
+    {
+      "id": "humaneval_plus_27",
+      "group": "humaneval_plus_27"
+    },
+    {
+      "id": "humaneval_plus_34",
+      "group": "humaneval_plus_34"
+    },
+    {
+      "id": "humaneval_plus_43",
+      "group": "humaneval_plus_43"
+    },
+    {
+      "id": "humaneval_plus_44",
+      "group": "humaneval_plus_44"
+    },
+    {
+      "id": "humaneval_plus_53",
+      "group": "humaneval_plus_53"
+    },
+    {
+      "id": "humaneval_plus_63",
+      "group": "humaneval_plus_63"
+    },
+    {
+      "id": "humaneval_plus_71",
+      "group": "humaneval_plus_71"
+    },
+    {
+      "id": "humaneval_plus_75",
+      "group": "humaneval_plus_75"
+    },
+    {
+      "id": "humaneval_plus_80",
+      "group": "humaneval_plus_80"
+    },
+    {
+      "id": "humaneval_plus_88",
+      "group": "humaneval_plus_88"
+    },
+    {
+      "id": "humaneval_plus_93",
+      "group": "humaneval_plus_93"
+    },
+    {
+      "id": "apps_0003",
+      "group": "apps_0003"
+    },
+    {
+      "id": "apps_0011",
+      "group": "apps_0011"
+    },
+    {
+      "id": "apps_0021",
+      "group": "apps_0021"
+    },
+    {
+      "id": "apps_0027",
+      "group": "apps_0027"
+    },
+    {
+      "id": "apps_0036",
+      "group": "apps_0036"
+    },
+    {
+      "id": "apps_0042",
+      "group": "apps_0042"
+    },
+    {
+      "id": "apps_0044",
+      "group": "apps_0044"
+    },
+    {
+      "id": "apps_0057",
+      "group": "apps_0057"
+    },
+    {
+      "id": "apps_0063",
+      "group": "apps_0063"
+    },
+    {
+      "id": "apps_0076",
+      "group": "apps_0076"
+    },
+    {
+      "id": "apps_0081",
+      "group": "apps_0081"
+    },
+    {
+      "id": "apps_0091",
+      "group": "apps_0091"
+    },
+    {
+      "id": "apps_0097",
+      "group": "apps_0097"
+    },
+    {
+      "id": "apps_0098",
+      "group": "apps_0098"
+    },
+    {
+      "id": "apps_0107",
+      "group": "apps_0107"
+    },
+    {
+      "id": "apps_0113",
+      "group": "apps_0113"
+    },
+    {
+      "id": "apps_0121",
+      "group": "apps_0121"
+    },
+    {
+      "id": "apps_2000",
+      "group": "apps_2000"
+    },
+    {
+      "id": "apps_2010",
+      "group": "apps_2010"
+    },
+    {
+      "id": "apps_2012",
+      "group": "apps_2012"
+    },
+    {
+      "id": "apps_2033",
+      "group": "apps_2033"
+    },
+    {
+      "id": "apps_2042",
+      "group": "apps_2042"
+    },
+    {
+      "id": "apps_2055",
+      "group": "apps_2055"
+    },
+    {
+      "id": "apps_2071",
+      "group": "apps_2071"
+    },
+    {
+      "id": "apps_2082",
+      "group": "apps_2082"
+    },
+    {
+      "id": "apps_2088",
+      "group": "apps_2088"
+    },
+    {
+      "id": "apps_2098",
+      "group": "apps_2098"
+    },
+    {
+      "id": "apps_2105",
+      "group": "apps_2105"
+    },
+    {
+      "id": "apps_2116",
+      "group": "apps_2116"
+    },
+    {
+      "id": "apps_2123",
+      "group": "apps_2123"
+    },
+    {
+      "id": "apps_2142",
+      "group": "apps_2142"
+    },
+    {
+      "id": "apps_2150",
+      "group": "apps_2150"
+    },
+    {
+      "id": "apps_2166",
+      "group": "apps_2166"
+    },
+    {
+      "id": "apps_2176",
+      "group": "apps_2176"
+    },
+    {
+      "id": "apps_2192",
+      "group": "apps_2192"
+    },
+    {
+      "id": "apps_2199",
+      "group": "apps_2199"
+    },
+    {
+      "id": "apps_2207",
+      "group": "apps_2207"
+    },
+    {
+      "id": "apps_2216",
+      "group": "apps_2216"
+    },
+    {
+      "id": "apps_2228",
+      "group": "apps_2228"
+    },
+    {
+      "id": "apps_2234",
+      "group": "apps_2234"
+    },
+    {
+      "id": "apps_2238",
+      "group": "apps_2238"
+    },
+    {
+      "id": "apps_2248",
+      "group": "apps_2248"
+    },
+    {
+      "id": "apps_2264",
+      "group": "apps_2264"
+    },
+    {
+      "id": "apps_2273",
+      "group": "apps_2273"
+    },
+    {
+      "id": "apps_2288",
+      "group": "apps_2288"
+    },
+    {
+      "id": "apps_2301",
+      "group": "apps_2301"
+    },
+    {
+      "id": "apps_2306",
+      "group": "apps_2306"
+    },
+    {
+      "id": "apps_2310",
+      "group": "apps_2310"
+    },
+    {
+      "id": "apps_2320",
+      "group": "apps_2320"
+    },
+    {
+      "id": "apps_2334",
+      "group": "apps_2334"
+    },
+    {
+      "id": "apps_2347",
+      "group": "apps_2347"
+    },
+    {
+      "id": "apps_2366",
+      "group": "apps_2366"
+    },
+    {
+      "id": "apps_2395",
+      "group": "apps_2395"
+    },
+    {
+      "id": "apps_2569",
+      "group": "apps_2569"
+    },
+    {
+      "id": "apps_2614",
+      "group": "apps_2614"
+    },
+    {
+      "id": "apps_2650",
+      "group": "apps_2650"
+    },
+    {
+      "id": "apps_4029",
+      "group": "apps_4029"
+    },
+    {
+      "id": "apps_4044",
+      "group": "codecontests_1003_B_Binary_String_Constructing"
+    },
+    {
+      "id": "apps_4063",
+      "group": "apps_4063"
+    },
+    {
+      "id": "apps_4085",
+      "group": "apps_4085"
+    },
+    {
+      "id": "apps_4118",
+      "group": "apps_4118"
+    },
+    {
+      "id": "apps_4136",
+      "group": "apps_4136"
+    },
+    {
+      "id": "apps_4169",
+      "group": "apps_4169"
+    },
+    {
+      "id": "apps_4200",
+      "group": "apps_4200"
+    },
+    {
+      "id": "apps_4226",
+      "group": "apps_4226"
+    },
+    {
+      "id": "apps_4233",
+      "group": "apps_4233"
+    },
+    {
+      "id": "apps_4272",
+      "group": "apps_4272"
+    },
+    {
+      "id": "apps_4292",
+      "group": "apps_4292"
+    },
+    {
+      "id": "apps_4302",
+      "group": "apps_4302"
+    },
+    {
+      "id": "apps_4310",
+      "group": "apps_4310"
+    },
+    {
+      "id": "apps_4346",
+      "group": "apps_4346"
+    },
+    {
+      "id": "apps_4375",
+      "group": "apps_4375"
+    },
+    {
+      "id": "apps_4404",
+      "group": "apps_4404"
+    },
+    {
+      "id": "apps_4439",
+      "group": "apps_4439"
+    },
+    {
+      "id": "apps_4451",
+      "group": "apps_4451"
+    },
+    {
+      "id": "apps_4496",
+      "group": "apps_4496"
+    },
+    {
+      "id": "apps_4511",
+      "group": "apps_4511"
+    },
+    {
+      "id": "apps_4541",
+      "group": "apps_4541"
+    },
+    {
+      "id": "apps_4550",
+      "group": "apps_4550"
+    },
+    {
+      "id": "apps_4562",
+      "group": "apps_4562"
+    },
+    {
+      "id": "apps_4584",
+      "group": "apps_4584"
+    },
+    {
+      "id": "apps_4603",
+      "group": "apps_4603"
+    },
+    {
+      "id": "apps_4640",
+      "group": "apps_4640"
+    },
+    {
+      "id": "apps_4654",
+      "group": "apps_4654"
+    },
+    {
+      "id": "apps_4707",
+      "group": "apps_4707"
+    },
+    {
+      "id": "codecontests_1003_B_Binary_String_Constructing",
+      "group": "codecontests_1003_B_Binary_String_Constructing"
+    },
+    {
+      "id": "codecontests_1091_E_New_Year_and_the_Acquaintance_Estimation",
+      "group": "codecontests_1091_E_New_Year_and_the_Acquaintance_Estimation"
+    },
+    {
+      "id": "codecontests_116_B_Little_Pigs_and_Wolves",
+      "group": "codecontests_116_B_Little_Pigs_and_Wolves"
+    },
+    {
+      "id": "codecontests_1239_C_Queue_in_the_Train",
+      "group": "codecontests_1239_C_Queue_in_the_Train"
+    },
+    {
+      "id": "codecontests_1365_F_Swaps_Again",
+      "group": "codecontests_1365_F_Swaps_Again"
+    },
+    {
+      "id": "codecontests_1428_B_Belted_Rooms",
+      "group": "codecontests_1428_B_Belted_Rooms"
+    },
+    {
+      "id": "codecontests_1548_D1_Gregor_and_the_Odd_Cows_Easy",
+      "group": "codecontests_1548_D1_Gregor_and_the_Odd_Cows_Easy"
+    },
+    {
+      "id": "codecontests_1552_B_Running_for_Gold",
+      "group": "codecontests_1552_B_Running_for_Gold"
+    },
+    {
+      "id": "codecontests_1553_D_Backspace",
+      "group": "codecontests_1553_D_Backspace"
+    },
+    {
+      "id": "codecontests_1555_C_Coin_Rows",
+      "group": "codecontests_1555_C_Coin_Rows"
+    },
+    {
+      "id": "codecontests_1557_A_Ezzat_and_Two_Subsequences",
+      "group": "codecontests_1557_A_Ezzat_and_Two_Subsequences"
+    },
+    {
+      "id": "codecontests_1560_A_Dislike_of_Threes",
+      "group": "codecontests_1560_A_Dislike_of_Threes"
+    },
+    {
+      "id": "codecontests_1560_F1_Nearest_Beautiful_Number_easy_version",
+      "group": "codecontests_1560_F2_Nearest_Beautiful_Number_hard_version"
+    },
+    {
+      "id": "codecontests_1560_F2_Nearest_Beautiful_Number_hard_version",
+      "group": "codecontests_1560_F2_Nearest_Beautiful_Number_hard_version"
+    },
+    {
+      "id": "codecontests_1562_D1_Two_Hundred_Twenty_One_easy_version",
+      "group": "codecontests_1562_D1_Two_Hundred_Twenty_One_easy_version"
+    },
+    {
+      "id": "codecontests_1566_F_Points_Movement",
+      "group": "codecontests_1566_F_Points_Movement"
+    },
+    {
+      "id": "codecontests_1569_D_Inconvenient_Pairs",
+      "group": "codecontests_1569_D_Inconvenient_Pairs"
+    },
+    {
+      "id": "codecontests_1575_J_Jeopardy_of_Dropped_Balls",
+      "group": "codecontests_1575_J_Jeopardy_of_Dropped_Balls"
+    },
+    {
+      "id": "codecontests_1579_F_Array_Stabilization_AND_version",
+      "group": "codecontests_1579_F_Array_Stabilization_AND_version"
+    },
+    {
+      "id": "codecontests_1582_C_Grandma_Capa_Knits_a_Scarf",
+      "group": "codecontests_1582_C_Grandma_Capa_Knits_a_Scarf"
+    },
+    {
+      "id": "codecontests_1586_E_Moment_of_Bloom",
+      "group": "codecontests_1586_E_Moment_of_Bloom"
+    },
+    {
+      "id": "codecontests_1594_C_Make_Them_Equal",
+      "group": "codecontests_1594_C_Make_Them_Equal"
+    },
+    {
+      "id": "codecontests_1594_D_The_Number_of_Imposters",
+      "group": "codecontests_1594_D_The_Number_of_Imposters"
+    },
+    {
+      "id": "codecontests_1598_B_Groups",
+      "group": "codecontests_1598_B_Groups"
+    },
+    {
+      "id": "codecontests_1600_J_Robot_Factory",
+      "group": "codecontests_1600_J_Robot_Factory"
+    },
+    {
+      "id": "codecontests_1606_A_AB_Balance",
+      "group": "codecontests_1606_A_AB_Balance"
+    },
+    {
+      "id": "codecontests_1607_A_Linear_Keyboard",
+      "group": "codecontests_1607_A_Linear_Keyboard"
+    },
+    {
+      "id": "codecontests_1613_B_Absent_Remainder",
+      "group": "codecontests_1613_B_Absent_Remainder"
+    },
+    {
+      "id": "codecontests_1615_D_X_or_mas_Tree",
+      "group": "codecontests_1615_D_X_or_mas_Tree"
+    },
+    {
+      "id": "codecontests_1618_D_Array_and_Operations",
+      "group": "codecontests_1618_D_Array_and_Operations"
+    },
+    {
+      "id": "codecontests_1619_C_Wrong_Addition",
+      "group": "codecontests_1619_C_Wrong_Addition"
+    },
+    {
+      "id": "codecontests_1620_E_Replace_the_Numbers",
+      "group": "codecontests_1620_E_Replace_the_Numbers"
+    },
+    {
+      "id": "codecontests_1622_D_Shuffle",
+      "group": "codecontests_1622_D_Shuffle"
+    },
+    {
+      "id": "codecontests_177_G1_Fibonacci_Strings",
+      "group": "codecontests_177_G1_Fibonacci_Strings"
+    },
+    {
+      "id": "codecontests_38_A_Army",
+      "group": "codecontests_38_A_Army"
+    },
+    {
+      "id": "codecontests_493_A_Vasya_and_Football",
+      "group": "codecontests_493_A_Vasya_and_Football"
+    },
+    {
+      "id": "codecontests_597_A_Divisibility",
+      "group": "codecontests_597_A_Divisibility"
+    },
+    {
+      "id": "codecontests_686_A_Free_Ice_Cream",
+      "group": "codecontests_686_A_Free_Ice_Cream"
+    },
+    {
+      "id": "codecontests_845_D_Driving_Test",
+      "group": "codecontests_845_D_Driving_Test"
+    },
+    {
+      "id": "codecontests_848_D_Shake_It",
+      "group": "codecontests_848_D_Shake_It"
+    },
+    {
+      "id": "codecontests_903_B_The_Modcrab",
+      "group": "codecontests_903_B_The_Modcrab"
+    },
+    {
+      "id": "codecontests_993_E_Nikita_and_Order_Statistics",
+      "group": "codecontests_993_E_Nikita_and_Order_Statistics"
+    },
+    {
+      "id": "codecontests_p00158_Collatz_s_Problem",
+      "group": "codecontests_p00158_Collatz_s_Problem"
+    },
+    {
+      "id": "codecontests_p00485_Shopping_in_JOI_Kingdom",
+      "group": "codecontests_p00485_Shopping_in_JOI_Kingdom"
+    },
+    {
+      "id": "codecontests_p01287_Colored_Octahedra",
+      "group": "codecontests_p01287_Colored_Octahedra"
+    },
+    {
+      "id": "codecontests_p01719_Invest_Master",
+      "group": "codecontests_p01719_Invest_Master"
+    },
+    {
+      "id": "codecontests_p02279_Rooted_Trees",
+      "group": "codecontests_p02279_Rooted_Trees"
+    },
+    {
+      "id": "codecontests_p02605_M_SOLUTIONS_Programming_Contest_2020_Air_Sa",
+      "group": "codecontests_p02605_M_SOLUTIONS_Programming_Contest_2020_Air_Sa"
+    },
+    {
+      "id": "codecontests_p02762_AtCoder_Beginner_Contest_157_Friend_Suggest",
+      "group": "codecontests_p02762_AtCoder_Beginner_Contest_157_Friend_Suggest"
+    },
+    {
+      "id": "codecontests_p03173_Educational_DP_Contest_Slimes",
+      "group": "codecontests_p03173_Educational_DP_Contest_Slimes"
+    },
+    {
+      "id": "codecontests_p03445_AtCoder_Petrozavodsk_Contest_001_Simple_APS",
+      "group": "codecontests_p03445_AtCoder_Petrozavodsk_Contest_001_Simple_APS"
+    },
+    {
+      "id": "codecontests_p04012_AtCoder_Beginner_Contest_044_Beautiful_Stri",
+      "group": "codecontests_p04012_AtCoder_Beginner_Contest_044_Beautiful_Stri"
+    }
+  ]
+}

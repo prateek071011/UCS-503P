@@ -1,0 +1,3921 @@
+{
+  "groups": {
+    "all": {
+      "n": 213,
+      "fixed_accuracy": [
+        0.39906103286384975,
+        0.4413145539906103,
+        0.4835680751173709
+      ],
+      "prediction_mean": [
+        0.3076237035386897,
+        0.38718432684285214,
+        0.4340755576420169
+      ],
+      "estimated_tokens": [
+        802.8545784605358,
+        607.1992729319552,
+        762.5377966617368
+      ],
+      "estimated_workload": [
+        2408.563735381607,
+        4250.394910523684,
+        10675.529153264313
+      ],
+      "recorded_tokens": [
+        775.8920187793427,
+        611.2582159624413,
+        756.6901408450705
+      ],
+      "calibration": [
+        {
+          "mean_prediction": 0.3076237035386893,
+          "observed": 0.39906103286384975,
+          "brier": 0.15800106544597745,
+          "auc": 0.8652573529411764,
+          "ece_5": 0.09437196288452375,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 112,
+              "mean_prediction": 0.09066693926150814,
+              "observed": 0.11607142857142858
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 20,
+              "mean_prediction": 0.3067685276254036,
+              "observed": 0.55
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 42,
+              "mean_prediction": 0.5181819071460323,
+              "observed": 0.6904761904761905
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 35,
+              "mean_prediction": 0.6902172151353798,
+              "observed": 0.8285714285714286
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 4,
+              "mean_prediction": 0.8281346185180469,
+              "observed": 0.75
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.3871843268428519,
+          "observed": 0.4413145539906103,
+          "brier": 0.12124896428965173,
+          "auc": 0.9048811013767208,
+          "ece_5": 0.09027309374420023,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 99,
+              "mean_prediction": 0.0994870231567783,
+              "observed": 0.06060606060606061
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 22,
+              "mean_prediction": 0.2570687344696662,
+              "observed": 0.45454545454545453
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 19,
+              "mean_prediction": 0.51002215072632,
+              "observed": 0.7894736842105263
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 38,
+              "mean_prediction": 0.720326804874513,
+              "observed": 0.868421052631579
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 35,
+              "mean_prediction": 0.8543627062183479,
+              "observed": 0.8571428571428571
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.4340755576420176,
+          "observed": 0.4835680751173709,
+          "brier": 0.12165754268485654,
+          "auc": 0.9030008826125331,
+          "ece_5": 0.08706990606076007,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 88,
+              "mean_prediction": 0.12502263504938432,
+              "observed": 0.07954545454545454
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 29,
+              "mean_prediction": 0.2779529679369249,
+              "observed": 0.41379310344827586
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 17,
+              "mean_prediction": 0.5334785457824994,
+              "observed": 0.6470588235294118
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 28,
+              "mean_prediction": 0.7306654011018875,
+              "observed": 1.0
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 51,
+              "mean_prediction": 0.8601509669427012,
+              "observed": 0.8823529411764706
+            }
+          ]
+        }
+      ],
+      "router": {
+        "accuracy": 0.4694835680751174,
+        "tokens": 712.9859154929577,
+        "compute": 3935.582159624413,
+        "recorded_seconds": 7.1038873239436615,
+        "selection_counts": [
+          82.0,
+          77.0,
+          54.0
+        ]
+      }
+    },
+    "format/function": {
+      "n": 76,
+      "fixed_accuracy": [
+        0.75,
+        0.868421052631579,
+        0.8947368421052632
+      ],
+      "prediction_mean": [
+        0.6099610301874993,
+        0.7690832755082395,
+        0.8035141312693969
+      ],
+      "estimated_tokens": [
+        455.29305760356425,
+        357.93857518445196,
+        412.56688099478873
+      ],
+      "estimated_workload": [
+        1365.8791728106926,
+        2505.570026291164,
+        5775.936333927047
+      ],
+      "recorded_tokens": [
+        283.4736842105263,
+        247.32894736842104,
+        255.30263157894737
+      ],
+      "calibration": [
+        {
+          "mean_prediction": 0.6099610301874991,
+          "observed": 0.75,
+          "brier": 0.2094554583790853,
+          "auc": 0.5854108956602032,
+          "ece_5": 0.14826366649861114,
+          "bins": [
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 2,
+              "mean_prediction": 0.36281170667819285,
+              "observed": 1.0
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 35,
+              "mean_prediction": 0.5188935393452304,
+              "observed": 0.6571428571428571
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 35,
+              "mean_prediction": 0.6902172151353798,
+              "observed": 0.8285714285714286
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 4,
+              "mean_prediction": 0.8281346185180469,
+              "observed": 0.75
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.7690832755082395,
+          "observed": 0.868421052631579,
+          "brier": 0.14137020544830864,
+          "auc": 0.4333333333333333,
+          "ece_5": 0.09933777712333942,
+          "bins": [
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 6,
+              "mean_prediction": 0.556647902919927,
+              "observed": 1.0
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 35,
+              "mean_prediction": 0.7202213372418418,
+              "observed": 0.8571428571428571
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 35,
+              "mean_prediction": 0.8543627062183479,
+              "observed": 0.8571428571428571
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.8035141312693969,
+          "observed": 0.8947368421052632,
+          "brier": 0.10948300365183163,
+          "auc": 0.43933823529411764,
+          "ece_5": 0.09122271083586629,
+          "bins": [
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 7,
+              "mean_prediction": 0.5632380402257955,
+              "observed": 0.7142857142857143
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 20,
+              "mean_prediction": 0.7465711185417139,
+              "observed": 1.0
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 49,
+              "mean_prediction": 0.8610813331440677,
+              "observed": 0.8775510204081632
+            }
+          ]
+        }
+      ],
+      "router": {
+        "accuracy": 0.9078947368421053,
+        "tokens": 250.3684210526316,
+        "compute": 2392.3815789473683,
+        "recorded_seconds": 3.269921052631579,
+        "selection_counts": [
+          5.0,
+          42.0,
+          29.0
+        ]
+      }
+    },
+    "format/stdin_stdout": {
+      "n": 137,
+      "fixed_accuracy": [
+        0.20437956204379562,
+        0.20437956204379562,
+        0.25547445255474455
+      ],
+      "prediction_mean": [
+        0.1399037267116123,
+        0.17532797575840328,
+        0.22913153139617212
+      ],
+      "estimated_tokens": [
+        995.6624294468852,
+        745.4752804415187,
+        956.6822462288025
+      ],
+      "estimated_workload": [
+        2986.987288340654,
+        5218.326963090631,
+        13393.551447203236
+      ],
+      "recorded_tokens": [
+        1049.058394160584,
+        813.1459854014598,
+        1034.8321167883212
+      ],
+      "calibration": [
+        {
+          "mean_prediction": 0.13990372671161233,
+          "observed": 0.20437956204379562,
+          "brier": 0.1294570226509687,
+          "auc": 0.830602883355177,
+          "ece_5": 0.06447583533218328,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 112,
+              "mean_prediction": 0.09066693926150814,
+              "observed": 0.11607142857142858
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 18,
+              "mean_prediction": 0.30054150773064925,
+              "observed": 0.5
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 7,
+              "mean_prediction": 0.5146237461500418,
+              "observed": 0.8571428571428571
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.17532797575840334,
+          "observed": 0.20437956204379562,
+          "brier": 0.11008681590966686,
+          "auc": 0.86435124508519,
+          "ece_5": 0.08524451026380182,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 99,
+              "mean_prediction": 0.0994870231567783,
+              "observed": 0.06060606060606061
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 22,
+              "mean_prediction": 0.2570687344696662,
+              "observed": 0.45454545454545453
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 13,
+              "mean_prediction": 0.4885025727908088,
+              "observed": 0.6923076923076923
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 3,
+              "mean_prediction": 0.7215572605890103,
+              "observed": 1.0
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.22913153139617215,
+          "observed": 0.25547445255474455,
+          "brier": 0.1284113015644908,
+          "auc": 0.8501400560224089,
+          "ece_5": 0.08476616034610261,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 88,
+              "mean_prediction": 0.12502263504938432,
+              "observed": 0.07954545454545454
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 29,
+              "mean_prediction": 0.2779529679369249,
+              "observed": 0.41379310344827586
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 10,
+              "mean_prediction": 0.5126468996721919,
+              "observed": 0.6
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 8,
+              "mean_prediction": 0.6909011075023217,
+              "observed": 1.0
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 2,
+              "mean_prediction": 0.8373569950092236,
+              "observed": 1.0
+            }
+          ]
+        }
+      ],
+      "router": {
+        "accuracy": 0.22627737226277372,
+        "tokens": 969.6204379562043,
+        "compute": 4791.664233576642,
+        "recorded_seconds": 9.23075912408759,
+        "selection_counts": [
+          77.0,
+          35.0,
+          25.0
+        ]
+      }
+    },
+    "difficulty/easy": {
+      "n": 48,
+      "fixed_accuracy": [
+        0.3333333333333333,
+        0.375,
+        0.4583333333333333
+      ],
+      "prediction_mean": [
+        0.21314956509301308,
+        0.2686684872844772,
+        0.33765950616999785
+      ],
+      "estimated_tokens": [
+        923.9374296480551,
+        693.7028136538505,
+        879.3706611457313
+      ],
+      "estimated_workload": [
+        2771.8122889441656,
+        4855.919695576954,
+        12311.189256040236
+      ],
+      "recorded_tokens": [
+        814.5,
+        597.6666666666666,
+        769.0625
+      ],
+      "calibration": [
+        {
+          "mean_prediction": 0.2131495650930131,
+          "observed": 0.3333333333333333,
+          "brier": 0.17378485990571427,
+          "auc": 0.8671875,
+          "ece_5": 0.12018376824032019,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 27,
+              "mean_prediction": 0.08866266085854584,
+              "observed": 0.14814814814814814
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 15,
+              "mean_prediction": 0.3154735167656499,
+              "observed": 0.4666666666666667
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 6,
+              "mean_prediction": 0.5175307549665241,
+              "observed": 0.8333333333333334
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.2686684872844772,
+          "observed": 0.375,
+          "brier": 0.1522197081963053,
+          "auc": 0.9166666666666666,
+          "ece_5": 0.16080769486015828,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 23,
+              "mean_prediction": 0.10032297267266309,
+              "observed": 0.043478260869565216
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 10,
+              "mean_prediction": 0.26377335969593885,
+              "observed": 0.6
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 12,
+              "mean_prediction": 0.4821878032881028,
+              "observed": 0.6666666666666666
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 3,
+              "mean_prediction": 0.7215572605890103,
+              "observed": 1.0
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.33765950616999785,
+          "observed": 0.4583333333333333,
+          "brier": 0.15607621715994588,
+          "auc": 0.9108391608391608,
+          "ece_5": 0.19206237030706666,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 22,
+              "mean_prediction": 0.12333295615679765,
+              "observed": 0.045454545454545456
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 8,
+              "mean_prediction": 0.28813526112474513,
+              "observed": 0.75
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 9,
+              "mean_prediction": 0.5233244354720046,
+              "observed": 0.6666666666666666
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 7,
+              "mean_prediction": 0.6863736089208425,
+              "observed": 1.0
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 2,
+              "mean_prediction": 0.8373569950092236,
+              "observed": 1.0
+            }
+          ]
+        }
+      ],
+      "router": {
+        "accuracy": 0.4166666666666667,
+        "tokens": 696.7708333333334,
+        "compute": 4449.479166666667,
+        "recorded_seconds": 8.470333333333334,
+        "selection_counts": [
+          17.0,
+          14.0,
+          17.0
+        ]
+      }
+    },
+    "codecontests/easy": {
+      "n": 14,
+      "fixed_accuracy": [
+        0.21428571428571427,
+        0.14285714285714285,
+        0.21428571428571427
+      ],
+      "prediction_mean": [
+        0.08540625229889563,
+        0.11850188592096668,
+        0.15821291894326986
+      ],
+      "estimated_tokens": [
+        1036.1655269860696,
+        779.3109515717617,
+        995.3805123744226
+      ],
+      "estimated_workload": [
+        3108.4965809582077,
+        5455.176661002333,
+        13935.327173241918
+      ],
+      "recorded_tokens": [
+        912.8571428571429,
+        780.2142857142857,
+        1063.142857142857
+      ],
+      "calibration": [
+        {
+          "mean_prediction": 0.08540625229889565,
+          "observed": 0.21428571428571427,
+          "brier": 0.16329336158473223,
+          "auc": 1.0,
+          "ece_5": 0.12887946198681863,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 14,
+              "mean_prediction": 0.08540625229889565,
+              "observed": 0.21428571428571427
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.11850188592096668,
+          "observed": 0.14285714285714285,
+          "brier": 0.10747206679504973,
+          "auc": 0.8333333333333334,
+          "ece_5": 0.02781330395163219,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 11,
+              "mean_prediction": 0.09310966628256291,
+              "observed": 0.09090909090909091
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 3,
+              "mean_prediction": 0.21160669126178042,
+              "observed": 0.3333333333333333
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.15821291894326986,
+          "observed": 0.21428571428571427,
+          "brier": 0.14297577478095894,
+          "auc": 0.9393939393939393,
+          "ece_5": 0.23803883669283854,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 10,
+              "mean_prediction": 0.12737622894527587,
+              "observed": 0.0
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 4,
+              "mean_prediction": 0.2353046439382548,
+              "observed": 0.75
+            }
+          ]
+        }
+      ],
+      "router": {
+        "accuracy": 0.14285714285714285,
+        "tokens": 875.3571428571429,
+        "compute": 3580.3571428571427,
+        "recorded_seconds": 4.384785714285714,
+        "selection_counts": [
+          9.0,
+          5.0,
+          0.0
+        ]
+      }
+    },
+    "difficulty/hard": {
+      "n": 19,
+      "fixed_accuracy": [
+        0.10526315789473684,
+        0.0,
+        0.0
+      ],
+      "prediction_mean": [
+        0.07970351101517398,
+        0.10023155208282834,
+        0.13238942501589399
+      ],
+      "estimated_tokens": [
+        1066.882044652547,
+        797.6203256881242,
+        1028.3241833799093
+      ],
+      "estimated_workload": [
+        3200.6461339576404,
+        5583.342279816871,
+        14396.538567318728
+      ],
+      "recorded_tokens": [
+        1443.578947368421,
+        1018.578947368421,
+        1409.6842105263158
+      ],
+      "calibration": [
+        {
+          "mean_prediction": 0.07970351101517396,
+          "observed": 0.10526315789473684,
+          "brier": 0.09652190389380737,
+          "auc": 0.5882352941176471,
+          "ece_5": 0.04755800062203646,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 18,
+              "mean_prediction": 0.07252124159637813,
+              "observed": 0.1111111111111111
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 1,
+              "mean_prediction": 0.20898436055349912,
+              "observed": 0.0
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.10023155208282834,
+          "observed": 0.0,
+          "brier": 0.012624798129615939,
+          "auc": null,
+          "ece_5": 0.10023155208282834,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 18,
+              "mean_prediction": 0.0921851272068427,
+              "observed": 0.0
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 1,
+              "mean_prediction": 0.24506719985056977,
+              "observed": 0.0
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.13238942501589396,
+          "observed": 0.0,
+          "brier": 0.019657191308734223,
+          "auc": null,
+          "ece_5": 0.13238942501589399,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 18,
+              "mean_prediction": 0.12476607518612812,
+              "observed": 0.0
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 1,
+              "mean_prediction": 0.26960972195167915,
+              "observed": 0.0
+            }
+          ]
+        }
+      ],
+      "router": {
+        "accuracy": 0.0,
+        "tokens": 1364.7894736842106,
+        "compute": 5024.894736842105,
+        "recorded_seconds": 10.324631578947367,
+        "selection_counts": [
+          13.0,
+          6.0,
+          0.0
+        ]
+      }
+    },
+    "codecontests/hard": {
+      "n": 19,
+      "fixed_accuracy": [
+        0.10526315789473684,
+        0.0,
+        0.0
+      ],
+      "prediction_mean": [
+        0.07970351101517398,
+        0.10023155208282834,
+        0.13238942501589399
+      ],
+      "estimated_tokens": [
+        1066.882044652547,
+        797.6203256881242,
+        1028.3241833799093
+      ],
+      "estimated_workload": [
+        3200.6461339576404,
+        5583.342279816871,
+        14396.538567318728
+      ],
+      "recorded_tokens": [
+        1443.578947368421,
+        1018.578947368421,
+        1409.6842105263158
+      ],
+      "calibration": [
+        {
+          "mean_prediction": 0.07970351101517396,
+          "observed": 0.10526315789473684,
+          "brier": 0.09652190389380737,
+          "auc": 0.5882352941176471,
+          "ece_5": 0.04755800062203646,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 18,
+              "mean_prediction": 0.07252124159637813,
+              "observed": 0.1111111111111111
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 1,
+              "mean_prediction": 0.20898436055349912,
+              "observed": 0.0
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.10023155208282834,
+          "observed": 0.0,
+          "brier": 0.012624798129615939,
+          "auc": null,
+          "ece_5": 0.10023155208282834,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 18,
+              "mean_prediction": 0.0921851272068427,
+              "observed": 0.0
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 1,
+              "mean_prediction": 0.24506719985056977,
+              "observed": 0.0
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.13238942501589396,
+          "observed": 0.0,
+          "brier": 0.019657191308734223,
+          "auc": null,
+          "ece_5": 0.13238942501589399,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 18,
+              "mean_prediction": 0.12476607518612812,
+              "observed": 0.0
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 1,
+              "mean_prediction": 0.26960972195167915,
+              "observed": 0.0
+            }
+          ]
+        }
+      ],
+      "router": {
+        "accuracy": 0.0,
+        "tokens": 1364.7894736842106,
+        "compute": 5024.894736842105,
+        "recorded_seconds": 10.324631578947367,
+        "selection_counts": [
+          13.0,
+          6.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "training_labels": {
+    "all": {
+      "n": 1073,
+      "passes": [
+        349,
+        432,
+        482
+      ]
+    },
+    "function": {
+      "n": 399,
+      "passes": [
+        262,
+        321,
+        335
+      ]
+    },
+    "stdin_stdout": {
+      "n": 674,
+      "passes": [
+        87,
+        111,
+        147
+      ]
+    }
+  },
+  "difficulty_sources": {
+    "difficulty/easy": {
+      "apps": 34,
+      "codecontests": 14
+    },
+    "difficulty/hard": {
+      "codecontests": 19
+    }
+  },
+  "existing_candidates": {
+    "TF-IDF": {
+      "architecture": "TF-IDF",
+      "policy": [
+        "penalty",
+        0.075
+      ],
+      "accuracy": 0.40654205607476634,
+      "tokens": 774.126168224299,
+      "compute": 4146.845794392523,
+      "recorded_seconds": 8.655355140186915,
+      "selection_counts": [
+        93.0,
+        56.0,
+        65.0
+      ]
+    },
+    "MiniLM": {
+      "architecture": "MiniLM",
+      "policy": [
+        "penalty",
+        0.075
+      ],
+      "accuracy": 0.40654205607476634,
+      "tokens": 743.4766355140187,
+      "compute": 4684.845794392523,
+      "recorded_seconds": 9.509121495327102,
+      "selection_counts": [
+        77.0,
+        68.0,
+        69.0
+      ]
+    },
+    "Hybrid": {
+      "architecture": "Hybrid",
+      "policy": [
+        "penalty",
+        0.075
+      ],
+      "accuracy": 0.40654205607476634,
+      "tokens": 777.2476635514018,
+      "compute": 4287.345794392523,
+      "recorded_seconds": 9.000542056074766,
+      "selection_counts": [
+        91.0,
+        50.0,
+        73.0
+      ]
+    }
+  },
+  "penalty_sweep": {
+    "0": {
+      "validation": {
+        "accuracy": 0.42990654205607476,
+        "tokens": 756.696261682243,
+        "compute": 10010.191588785046,
+        "recorded_seconds": 27.808014018691583,
+        "selection_counts": [
+          4.0,
+          19.0,
+          191.0
+        ]
+      },
+      "all": {
+        "accuracy": 0.49295774647887325,
+        "tokens": 738.0892018779343,
+        "compute": 9661.201877934272,
+        "recorded_seconds": 26.64380751173709,
+        "selection_counts": [
+          1.0,
+          39.0,
+          173.0
+        ]
+      },
+      "format/function": {
+        "accuracy": 0.9078947368421053,
+        "tokens": 253.96052631578948,
+        "compute": 3009.2236842105262,
+        "recorded_seconds": 4.919473684210526,
+        "selection_counts": [
+          1.0,
+          22.0,
+          53.0
+        ]
+      },
+      "format/stdin_stdout": {
+        "accuracy": 0.26277372262773724,
+        "tokens": 1006.6569343065694,
+        "compute": 13351.350364963504,
+        "recorded_seconds": 38.69526277372263,
+        "selection_counts": [
+          0.0,
+          17.0,
+          120.0
+        ]
+      },
+      "difficulty/easy": {
+        "accuracy": 0.4583333333333333,
+        "tokens": 742.3541666666666,
+        "compute": 9738.75,
+        "recorded_seconds": 27.168604166666668,
+        "selection_counts": [
+          0.0,
+          6.0,
+          42.0
+        ]
+      },
+      "codecontests/easy": {
+        "accuracy": 0.21428571428571427,
+        "tokens": 998.7857142857143,
+        "compute": 13153.5,
+        "recorded_seconds": 38.58792857142857,
+        "selection_counts": [
+          0.0,
+          2.0,
+          12.0
+        ]
+      },
+      "difficulty/hard": {
+        "accuracy": 0.0,
+        "tokens": 1364.8947368421052,
+        "compute": 18663.842105263157,
+        "recorded_seconds": 62.12842105263158,
+        "selection_counts": [
+          0.0,
+          2.0,
+          17.0
+        ]
+      },
+      "codecontests/hard": {
+        "accuracy": 0.0,
+        "tokens": 1364.8947368421052,
+        "compute": 18663.842105263157,
+        "recorded_seconds": 62.12842105263158,
+        "selection_counts": [
+          0.0,
+          2.0,
+          17.0
+        ]
+      }
+    },
+    "0.025": {
+      "validation": {
+        "accuracy": 0.42990654205607476,
+        "tokens": 738.7009345794393,
+        "compute": 6609.27570093458,
+        "recorded_seconds": 14.920088785046726,
+        "selection_counts": [
+          33.0,
+          57.0,
+          124.0
+        ]
+      },
+      "all": {
+        "accuracy": 0.4788732394366197,
+        "tokens": 694.5915492957746,
+        "compute": 6384.150234741784,
+        "recorded_seconds": 14.217159624413146,
+        "selection_counts": [
+          35.0,
+          62.0,
+          116.0
+        ]
+      },
+      "format/function": {
+        "accuracy": 0.8947368421052632,
+        "tokens": 254.42105263157896,
+        "compute": 2934.8815789473683,
+        "recorded_seconds": 4.801092105263159,
+        "selection_counts": [
+          2.0,
+          24.0,
+          50.0
+        ]
+      },
+      "format/stdin_stdout": {
+        "accuracy": 0.24817518248175183,
+        "tokens": 938.7737226277372,
+        "compute": 8297.61313868613,
+        "recorded_seconds": 19.440671532846718,
+        "selection_counts": [
+          33.0,
+          38.0,
+          66.0
+        ]
+      },
+      "difficulty/easy": {
+        "accuracy": 0.4166666666666667,
+        "tokens": 692.4791666666666,
+        "compute": 6290.083333333333,
+        "recorded_seconds": 13.044562499999998,
+        "selection_counts": [
+          7.0,
+          15.0,
+          26.0
+        ]
+      },
+      "codecontests/easy": {
+        "accuracy": 0.14285714285714285,
+        "tokens": 891.9285714285714,
+        "compute": 8595.142857142857,
+        "recorded_seconds": 17.583357142857142,
+        "selection_counts": [
+          1.0,
+          7.0,
+          6.0
+        ]
+      },
+      "difficulty/hard": {
+        "accuracy": 0.0,
+        "tokens": 1104.157894736842,
+        "compute": 7867.789473684211,
+        "recorded_seconds": 15.239789473684212,
+        "selection_counts": [
+          6.0,
+          9.0,
+          4.0
+        ]
+      },
+      "codecontests/hard": {
+        "accuracy": 0.0,
+        "tokens": 1104.157894736842,
+        "compute": 7867.789473684211,
+        "recorded_seconds": 15.239789473684212,
+        "selection_counts": [
+          6.0,
+          9.0,
+          4.0
+        ]
+      }
+    },
+    "0.05": {
+      "validation": {
+        "accuracy": 0.4205607476635514,
+        "tokens": 746.4859813084112,
+        "compute": 4778.355140186916,
+        "recorded_seconds": 9.389542056074765,
+        "selection_counts": [
+          68.0,
+          62.0,
+          84.0
+        ]
+      },
+      "all": {
+        "accuracy": 0.460093896713615,
+        "tokens": 702.9859154929577,
+        "compute": 4702.014084507042,
+        "recorded_seconds": 9.128117370892019,
+        "selection_counts": [
+          65.0,
+          72.0,
+          76.0
+        ]
+      },
+      "format/function": {
+        "accuracy": 0.8947368421052632,
+        "tokens": 253.3421052631579,
+        "compute": 2648.7105263157896,
+        "recorded_seconds": 4.049723684210527,
+        "selection_counts": [
+          5.0,
+          32.0,
+          39.0
+        ]
+      },
+      "format/stdin_stdout": {
+        "accuracy": 0.21897810218978103,
+        "tokens": 952.4233576642335,
+        "compute": 5841.07299270073,
+        "recorded_seconds": 11.945328467153285,
+        "selection_counts": [
+          60.0,
+          40.0,
+          37.0
+        ]
+      },
+      "difficulty/easy": {
+        "accuracy": 0.4166666666666667,
+        "tokens": 695.7708333333334,
+        "compute": 5008.4375,
+        "recorded_seconds": 9.775083333333333,
+        "selection_counts": [
+          14.0,
+          13.0,
+          21.0
+        ]
+      },
+      "codecontests/easy": {
+        "accuracy": 0.14285714285714285,
+        "tokens": 895.8571428571429,
+        "compute": 5198.5,
+        "recorded_seconds": 8.636,
+        "selection_counts": [
+          7.0,
+          4.0,
+          3.0
+        ]
+      },
+      "difficulty/hard": {
+        "accuracy": 0.0,
+        "tokens": 1297.3684210526317,
+        "compute": 5217.1578947368425,
+        "recorded_seconds": 9.377526315789474,
+        "selection_counts": [
+          11.0,
+          8.0,
+          0.0
+        ]
+      },
+      "codecontests/hard": {
+        "accuracy": 0.0,
+        "tokens": 1297.3684210526317,
+        "compute": 5217.1578947368425,
+        "recorded_seconds": 9.377526315789474,
+        "selection_counts": [
+          11.0,
+          8.0,
+          0.0
+        ]
+      }
+    },
+    "0.075": {
+      "validation": {
+        "accuracy": 0.40654205607476634,
+        "tokens": 774.126168224299,
+        "compute": 4146.845794392523,
+        "recorded_seconds": 8.655355140186915,
+        "selection_counts": [
+          93.0,
+          56.0,
+          65.0
+        ]
+      },
+      "all": {
+        "accuracy": 0.4694835680751174,
+        "tokens": 712.9859154929577,
+        "compute": 3935.582159624413,
+        "recorded_seconds": 7.1038873239436615,
+        "selection_counts": [
+          82.0,
+          77.0,
+          54.0
+        ]
+      },
+      "format/function": {
+        "accuracy": 0.9078947368421053,
+        "tokens": 250.3684210526316,
+        "compute": 2392.3815789473683,
+        "recorded_seconds": 3.269921052631579,
+        "selection_counts": [
+          5.0,
+          42.0,
+          29.0
+        ]
+      },
+      "format/stdin_stdout": {
+        "accuracy": 0.22627737226277372,
+        "tokens": 969.6204379562043,
+        "compute": 4791.664233576642,
+        "recorded_seconds": 9.23075912408759,
+        "selection_counts": [
+          77.0,
+          35.0,
+          25.0
+        ]
+      },
+      "difficulty/easy": {
+        "accuracy": 0.4166666666666667,
+        "tokens": 696.7708333333334,
+        "compute": 4449.479166666667,
+        "recorded_seconds": 8.470333333333334,
+        "selection_counts": [
+          17.0,
+          14.0,
+          17.0
+        ]
+      },
+      "codecontests/easy": {
+        "accuracy": 0.14285714285714285,
+        "tokens": 875.3571428571429,
+        "compute": 3580.3571428571427,
+        "recorded_seconds": 4.384785714285714,
+        "selection_counts": [
+          9.0,
+          5.0,
+          0.0
+        ]
+      },
+      "difficulty/hard": {
+        "accuracy": 0.0,
+        "tokens": 1364.7894736842106,
+        "compute": 5024.894736842105,
+        "recorded_seconds": 10.324631578947367,
+        "selection_counts": [
+          13.0,
+          6.0,
+          0.0
+        ]
+      },
+      "codecontests/hard": {
+        "accuracy": 0.0,
+        "tokens": 1364.7894736842106,
+        "compute": 5024.894736842105,
+        "recorded_seconds": 10.324631578947367,
+        "selection_counts": [
+          13.0,
+          6.0,
+          0.0
+        ]
+      }
+    },
+    "0.1": {
+      "validation": {
+        "accuracy": 0.38317757009345793,
+        "tokens": 781.3457943925233,
+        "compute": 3697.4158878504672,
+        "recorded_seconds": 7.457383177570094,
+        "selection_counts": [
+          104.0,
+          59.0,
+          51.0
+        ]
+      },
+      "all": {
+        "accuracy": 0.460093896713615,
+        "tokens": 739.6948356807512,
+        "compute": 3481.389671361502,
+        "recorded_seconds": 5.985474178403756,
+        "selection_counts": [
+          96.0,
+          77.0,
+          40.0
+        ]
+      },
+      "format/function": {
+        "accuracy": 0.9078947368421053,
+        "tokens": 250.19736842105263,
+        "compute": 2311.4210526315787,
+        "recorded_seconds": 2.956736842105263,
+        "selection_counts": [
+          5.0,
+          45.0,
+          26.0
+        ]
+      },
+      "format/stdin_stdout": {
+        "accuracy": 0.2116788321167883,
+        "tokens": 1011.2408759124088,
+        "compute": 4130.423357664234,
+        "recorded_seconds": 7.665649635036496,
+        "selection_counts": [
+          91.0,
+          32.0,
+          14.0
+        ]
+      },
+      "difficulty/easy": {
+        "accuracy": 0.3958333333333333,
+        "tokens": 789.9583333333334,
+        "compute": 3835.7916666666665,
+        "recorded_seconds": 7.2580833333333326,
+        "selection_counts": [
+          25.0,
+          11.0,
+          12.0
+        ]
+      },
+      "codecontests/easy": {
+        "accuracy": 0.14285714285714285,
+        "tokens": 875.3571428571429,
+        "compute": 3580.3571428571427,
+        "recorded_seconds": 4.384785714285714,
+        "selection_counts": [
+          9.0,
+          5.0,
+          0.0
+        ]
+      },
+      "difficulty/hard": {
+        "accuracy": 0.0,
+        "tokens": 1384.2105263157894,
+        "compute": 4901.894736842105,
+        "recorded_seconds": 10.56921052631579,
+        "selection_counts": [
+          14.0,
+          5.0,
+          0.0
+        ]
+      },
+      "codecontests/hard": {
+        "accuracy": 0.0,
+        "tokens": 1384.2105263157894,
+        "compute": 4901.894736842105,
+        "recorded_seconds": 10.56921052631579,
+        "selection_counts": [
+          14.0,
+          5.0,
+          0.0
+        ]
+      }
+    },
+    "0.15": {
+      "validation": {
+        "accuracy": 0.3644859813084112,
+        "tokens": 787.5934579439253,
+        "compute": 3261.4345794392525,
+        "recorded_seconds": 6.576322429906542,
+        "selection_counts": [
+          120.0,
+          63.0,
+          31.0
+        ]
+      },
+      "all": {
+        "accuracy": 0.43661971830985913,
+        "tokens": 753.3615023474179,
+        "compute": 3123.49765258216,
+        "recorded_seconds": 5.601037558685446,
+        "selection_counts": [
+          110.0,
+          80.0,
+          23.0
+        ]
+      },
+      "format/function": {
+        "accuracy": 0.868421052631579,
+        "tokens": 249.93421052631578,
+        "compute": 2019.8157894736842,
+        "recorded_seconds": 2.411302631578947,
+        "selection_counts": [
+          5.0,
+          56.0,
+          15.0
+        ]
+      },
+      "format/stdin_stdout": {
+        "accuracy": 0.19708029197080293,
+        "tokens": 1032.6350364963503,
+        "compute": 3735.7591240875913,
+        "recorded_seconds": 7.370525547445255,
+        "selection_counts": [
+          105.0,
+          24.0,
+          8.0
+        ]
+      },
+      "difficulty/easy": {
+        "accuracy": 0.3541666666666667,
+        "tokens": 799.75,
+        "compute": 3378.6666666666665,
+        "recorded_seconds": 6.424645833333333,
+        "selection_counts": [
+          29.0,
+          12.0,
+          7.0
+        ]
+      },
+      "codecontests/easy": {
+        "accuracy": 0.14285714285714285,
+        "tokens": 908.1428571428571,
+        "compute": 3154.1428571428573,
+        "recorded_seconds": 4.764785714285714,
+        "selection_counts": [
+          12.0,
+          2.0,
+          0.0
+        ]
+      },
+      "difficulty/hard": {
+        "accuracy": 0.0,
+        "tokens": 1419.4736842105262,
+        "compute": 4656.105263157895,
+        "recorded_seconds": 10.944999999999999,
+        "selection_counts": [
+          16.0,
+          3.0,
+          0.0
+        ]
+      },
+      "codecontests/hard": {
+        "accuracy": 0.0,
+        "tokens": 1419.4736842105262,
+        "compute": 4656.105263157895,
+        "recorded_seconds": 10.944999999999999,
+        "selection_counts": [
+          16.0,
+          3.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "frozen_policy": [
+    "penalty",
+    0.075
+  ],
+  "frozen_scale": 5655.754271512892,
+  "suppressed_14b": {
+    "all": {
+      "n": 119,
+      "14b_only_wins_pairwise": 8,
+      "selected_only_wins_pairwise": 4
+    },
+    "format/function": {
+      "n": 24,
+      "14b_only_wins_pairwise": 2,
+      "selected_only_wins_pairwise": 2
+    },
+    "format/stdin_stdout": {
+      "n": 95,
+      "14b_only_wins_pairwise": 6,
+      "selected_only_wins_pairwise": 2
+    },
+    "difficulty/easy": {
+      "n": 25,
+      "14b_only_wins_pairwise": 3,
+      "selected_only_wins_pairwise": 1
+    },
+    "codecontests/easy": {
+      "n": 12,
+      "14b_only_wins_pairwise": 2,
+      "selected_only_wins_pairwise": 1
+    },
+    "difficulty/hard": {
+      "n": 17,
+      "14b_only_wins_pairwise": 0,
+      "selected_only_wins_pairwise": 0
+    },
+    "codecontests/hard": {
+      "n": 17,
+      "14b_only_wins_pairwise": 0,
+      "selected_only_wins_pairwise": 0
+    }
+  },
+  "probes": {
+    "even_sum/stdin_large": {
+      "prompt": "Given an array of n signed integers, find the sum of all even elements.\n\nConstraints: 1 <= n <= 200000.\n\nInput:\nThe input gives n and the operation data if applicable.\nOutput:\nPrint the requested result(s).",
+      "probabilities": [
+        0.40112223391226404,
+        0.506955873806791,
+        0.5779472554473104
+      ],
+      "estimated_tokens": [
+        722.4347160602198,
+        538.4931354787591,
+        702.579450006558
+      ],
+      "estimated_workload": [
+        2167.3041481806595,
+        3769.4519483513136,
+        9836.112300091812
+      ],
+      "selected_model_billions": 7,
+      "unpenalized_model_billions": 14,
+      "scores": [
+        0.37238198048006027,
+        0.45696980960483174,
+        0.447512235272795
+      ]
+    },
+    "even_sum/stdin_small": {
+      "prompt": "Given an array of n signed integers, find the sum of all even elements.\n\nConstraints: 1 <= n <= 50.\n\nInput:\nThe input gives n and the operation data if applicable.\nOutput:\nPrint the requested result(s).",
+      "probabilities": [
+        0.41928136867213356,
+        0.5191613402374585,
+        0.5896781290913558
+      ],
+      "estimated_tokens": [
+        719.3940034110858,
+        538.194220936115,
+        699.5159328719895
+      ],
+      "estimated_workload": [
+        2158.1820102332576,
+        3767.359546552805,
+        9793.223060207854
+      ],
+      "selected_model_billions": 7,
+      "unpenalized_model_billions": 14,
+      "scores": [
+        0.3906620823670734,
+        0.4692030230215518,
+        0.45981185586673856
+      ]
+    },
+    "even_sum/function_large": {
+      "prompt": "Given an array of n signed integers, find the sum of all even elements.\n\nConstraints: 1 <= n <= 200000.\n\nImplement solve(arr, operations) and return the requested result(s) without reading stdin.",
+      "probabilities": [
+        0.6413647355449659,
+        0.7403636216409466,
+        0.7470146116402158
+      ],
+      "estimated_tokens": [
+        611.4906760924987,
+        478.3118872143268,
+        593.1748568680973
+      ],
+      "estimated_workload": [
+        1834.472028277496,
+        3348.1832105002877,
+        8304.447996153362
+      ],
+      "selected_model_billions": 7,
+      "unpenalized_model_billions": 14,
+      "scores": [
+        0.6170381125136565,
+        0.6959639308601182,
+        0.6368907325232228
+      ]
+    },
+    "range_add_min/stdin_large": {
+      "prompt": "Maintain an array of n signed integers under q interleaved operations. Each update adds a signed integer to every element in an inclusive range [l, r]. Each query asks for the minimum element in an inclusive range [l, r] after all prior updates.\n\nConstraints: 1 <= n <= 200000 and 1 <= q <= 200000.\n\nInput:\nThe input gives n and the operation data if applicable.\nOutput:\nPrint the requested result(s).",
+      "probabilities": [
+        0.19359399232836305,
+        0.33270252790068405,
+        0.4531928188128774
+      ],
+      "estimated_tokens": [
+        803.6272169835624,
+        599.7721445397298,
+        770.4533644894296
+      ],
+      "estimated_workload": [
+        2410.8816509506873,
+        4198.405011778108,
+        10786.347102852014
+      ],
+      "selected_model_billions": 14,
+      "unpenalized_model_billions": 14,
+      "scores": [
+        0.16162369886422817,
+        0.27702818973692067,
+        0.3101568957727657
+      ]
+    },
+    "range_add_min/stdin_small": {
+      "prompt": "Maintain an array of n signed integers under q interleaved operations. Each update adds a signed integer to every element in an inclusive range [l, r]. Each query asks for the minimum element in an inclusive range [l, r] after all prior updates.\n\nConstraints: 1 <= n <= 50 and 1 <= q <= 50.\n\nInput:\nThe input gives n and the operation data if applicable.\nOutput:\nPrint the requested result(s).",
+      "probabilities": [
+        0.21033052694956914,
+        0.34692391074934126,
+        0.47187838115109493
+      ],
+      "estimated_tokens": [
+        797.2123587368903,
+        598.0928037224008,
+        765.222127633365
+      ],
+      "estimated_workload": [
+        2391.637076210671,
+        4186.649626056806,
+        10713.10978686711
+      ],
+      "selected_model_billions": 14,
+      "unpenalized_model_billions": 14,
+      "scores": [
+        0.1786154325333793,
+        0.29140545876570034,
+        0.32981364576079575
+      ]
+    },
+    "range_add_min/function_large": {
+      "prompt": "Maintain an array of n signed integers under q interleaved operations. Each update adds a signed integer to every element in an inclusive range [l, r]. Each query asks for the minimum element in an inclusive range [l, r] after all prior updates.\n\nConstraints: 1 <= n <= 200000 and 1 <= q <= 200000.\n\nImplement solve(arr, operations) and return the requested result(s) without reading stdin.",
+      "probabilities": [
+        0.33857881158988246,
+        0.5166371750466451,
+        0.5968953783812604
+      ],
+      "estimated_tokens": [
+        721.0270274970094,
+        553.6988348027544,
+        690.082310133041
+      ],
+      "estimated_workload": [
+        2163.081082491028,
+        3875.8918436192807,
+        9661.152341862575
+      ],
+      "selected_model_billions": 14,
+      "unpenalized_model_billions": 14,
+      "scores": [
+        0.30989455951691697,
+        0.46523962941146546,
+        0.46878047259595845
+      ]
+    }
+  },
+  "tfidf_top_coefficients": [
+    {
+      "negative": [
+        "each",
+        "number your",
+        "test",
+        "contains",
+        "tuples",
+        "14",
+        "input output",
+        "the first",
+        "10",
+        "there",
+        "if there",
+        "order"
+      ],
+      "positive": [
+        "def",
+        "list",
+        "return",
+        "string",
+        "str",
+        "given",
+        "function",
+        "list of",
+        "returns",
+        "format output",
+        "true",
+        "odd"
+      ]
+    },
+    {
+      "negative": [
+        "can",
+        "with",
+        "each",
+        "first",
+        "single",
+        "the first",
+        "output input",
+        "on the",
+        "that",
+        "on",
+        "all",
+        "contains"
+      ],
+      "positive": [
+        "def",
+        "list",
+        "return",
+        "true",
+        "prime",
+        "function",
+        "format output",
+        "string",
+        "given",
+        "false",
+        "22",
+        "returns"
+      ]
+    },
+    {
+      "negative": [
+        "such",
+        "that",
+        "that the",
+        "one",
+        "there",
+        "the first",
+        "line",
+        "can",
+        "14 assert",
+        "contains",
+        "the second",
+        "be"
+      ],
+      "positive": [
+        "def",
+        "list",
+        "string",
+        "return",
+        "function",
+        "return the",
+        "format output",
+        "list of",
+        "str",
+        "assert",
+        "element",
+        "22"
+      ]
+    }
+  ],
+  "probe_candidates": {
+    "MiniLM": {
+      "even_sum/stdin_large": {
+        "probabilities": [
+          0.5264994937404034,
+          0.4728615405064658,
+          0.3609309289101239
+        ],
+        "estimated_tokens": [
+          687.3132934570312,
+          522.0380249023438,
+          711.6827392578125
+        ],
+        "selected_model_billions": 3
+      },
+      "even_sum/stdin_small": {
+        "probabilities": [
+          0.4966130053035118,
+          0.35573689193682145,
+          0.3795255965307034
+        ],
+        "estimated_tokens": [
+          694.662353515625,
+          534.2171630859375,
+          717.7945556640625
+        ],
+        "selected_model_billions": 3
+      },
+      "even_sum/function_large": {
+        "probabilities": [
+          0.6685713456281803,
+          0.52043863132188,
+          0.4487795689309115
+        ],
+        "estimated_tokens": [
+          610.9533081054688,
+          478.7619323730469,
+          651.675048828125
+        ],
+        "selected_model_billions": 3
+      },
+      "range_add_min/stdin_large": {
+        "probabilities": [
+          0.11040172351437169,
+          0.18374311709223728,
+          0.216113886824714
+        ],
+        "estimated_tokens": [
+          952.2225341796875,
+          724.7730102539062,
+          946.8990478515625
+        ],
+        "selected_model_billions": 7
+      },
+      "range_add_min/stdin_small": {
+        "probabilities": [
+          0.11997617579842301,
+          0.1659150855803219,
+          0.24886508443500427
+        ],
+        "estimated_tokens": [
+          954.091064453125,
+          731.6343994140625,
+          949.9712524414062
+        ],
+        "selected_model_billions": 7
+      },
+      "range_add_min/function_large": {
+        "probabilities": [
+          0.26231928778264624,
+          0.3105642361021614,
+          0.3087723563416603
+        ],
+        "estimated_tokens": [
+          840.8740844726562,
+          635.2686767578125,
+          847.3662109375
+        ],
+        "selected_model_billions": 7
+      }
+    },
+    "Hybrid": {
+      "even_sum/stdin_large": {
+        "probabilities": [
+          0.8413604216315864,
+          0.8652428945340309,
+          0.7670496717915605
+        ],
+        "estimated_tokens": [
+          1.0,
+          1.0,
+          82.1134046130345
+        ],
+        "selected_model_billions": 7
+      },
+      "even_sum/stdin_small": {
+        "probabilities": [
+          0.8357987026403605,
+          0.8103147758473369,
+          0.7740098071266585
+        ],
+        "estimated_tokens": [
+          1.0,
+          1.0,
+          82.53845083737713
+        ],
+        "selected_model_billions": 3
+      },
+      "even_sum/function_large": {
+        "probabilities": [
+          0.9380497212195842,
+          0.9311204889703498,
+          0.8515190049289476
+        ],
+        "estimated_tokens": [
+          1.0,
+          1.0,
+          22.266221603498366
+        ],
+        "selected_model_billions": 3
+      },
+      "range_add_min/stdin_large": {
+        "probabilities": [
+          0.29381982030885373,
+          0.6038620423774753,
+          0.5709759194349838
+        ],
+        "estimated_tokens": [
+          300.0532412679072,
+          199.59521127240464,
+          318.2298074316052
+        ],
+        "selected_model_billions": 7
+      },
+      "range_add_min/stdin_small": {
+        "probabilities": [
+          0.3243746424683167,
+          0.5744028800899782,
+          0.6153615459154073
+        ],
+        "estimated_tokens": [
+          303.48877407277064,
+          210.74715055089723,
+          324.1138603831598
+        ],
+        "selected_model_billions": 14
+      },
+      "range_add_min/function_large": {
+        "probabilities": [
+          0.6069411622981727,
+          0.8067182270415613,
+          0.6913346730696553
+        ],
+        "estimated_tokens": [
+          240.86658797733708,
+          172.70889716410676,
+          254.2872590908139
+        ],
+        "selected_model_billions": 7
+      }
+    },
+    "statement_tfidf": {
+      "even_sum/stdin_large": {
+        "probabilities": [
+          0.5138624898087322,
+          0.581081410248698,
+          0.6013495734075187
+        ],
+        "estimated_tokens": [
+          625.3968812463924,
+          486.0100545629404,
+          622.337228474204
+        ],
+        "selected_model_billions": 7
+      },
+      "even_sum/stdin_small": {
+        "probabilities": [
+          0.5389839990654023,
+          0.5887520317847582,
+          0.5929740064792742
+        ],
+        "estimated_tokens": [
+          619.2302357970646,
+          484.58405073383705,
+          618.4959200448666
+        ],
+        "selected_model_billions": 7
+      },
+      "even_sum/function_large": {
+        "probabilities": [
+          0.6243693030691742,
+          0.7015837622026291,
+          0.7395896085179036
+        ],
+        "estimated_tokens": [
+          591.1944398575324,
+          465.26462173648383,
+          575.4931107643486
+        ],
+        "selected_model_billions": 7
+      },
+      "range_add_min/stdin_large": {
+        "probabilities": [
+          0.18502503780183077,
+          0.29584153971633376,
+          0.4013683423612951
+        ],
+        "estimated_tokens": [
+          787.9009681492328,
+          604.5061944278217,
+          766.6204757282995
+        ],
+        "selected_model_billions": 14
+      },
+      "range_add_min/stdin_small": {
+        "probabilities": [
+          0.1939788685565378,
+          0.2964546912672061,
+          0.38959496329724724
+        ],
+        "estimated_tokens": [
+          785.8787556158038,
+          605.8150940159782,
+          766.2449517389824
+        ],
+        "selected_model_billions": 14
+      },
+      "range_add_min/function_large": {
+        "probabilities": [
+          0.2933515876100255,
+          0.4291085515427628,
+          0.5486152594363284
+        ],
+        "estimated_tokens": [
+          732.3860755042148,
+          567.1714567348633,
+          708.1537241287475
+        ],
+        "selected_model_billions": 14
+      }
+    },
+    "semantic_plus_complexity": {
+      "even_sum/stdin_large": {
+        "probabilities": [
+          0.4831582885583586,
+          0.4410374288298737,
+          0.35067484898670204
+        ],
+        "estimated_tokens": [
+          690.5114621193654,
+          511.4060611167904,
+          695.744962085447
+        ],
+        "selected_model_billions": 3
+      },
+      "even_sum/stdin_small": {
+        "probabilities": [
+          0.5604321056136233,
+          0.39557097072102454,
+          0.42006394618501713
+        ],
+        "estimated_tokens": [
+          653.4291950473884,
+          519.6289544211955,
+          685.3773551222196
+        ],
+        "selected_model_billions": 3
+      },
+      "even_sum/function_large": {
+        "probabilities": [
+          0.4648059626433425,
+          0.38212493543399517,
+          0.3224503511969133
+        ],
+        "estimated_tokens": [
+          747.923010715779,
+          554.1621526512766,
+          765.5519986321125
+        ],
+        "selected_model_billions": 3
+      },
+      "range_add_min/stdin_large": {
+        "probabilities": [
+          0.0006669925638693868,
+          0.009928722006868495,
+          0.00967537904411383
+        ],
+        "estimated_tokens": [
+          1218.3517320037806,
+          1048.3933230201694,
+          1512.1521439412613
+        ],
+        "selected_model_billions": 3
+      },
+      "range_add_min/stdin_small": {
+        "probabilities": [
+          0.001243222102140536,
+          0.008922034241293198,
+          0.011769328537523065
+        ],
+        "estimated_tokens": [
+          1153.1984334290983,
+          1064.2569893343953,
+          1495.5557678519717
+        ],
+        "selected_model_billions": 3
+      },
+      "range_add_min/function_large": {
+        "probabilities": [
+          0.0016489877071359056,
+          0.016703155677554336,
+          0.012979319545040327
+        ],
+        "estimated_tokens": [
+          1129.6382402024976,
+          972.8859751043747,
+          1435.388446505284
+        ],
+        "selected_model_billions": 3
+      }
+    },
+    "statement_hybrid": {
+      "even_sum/stdin_large": {
+        "probabilities": [
+          0.557901266406252,
+          0.5269543237164787,
+          0.44754716878160655
+        ],
+        "estimated_tokens": [
+          617.577940412961,
+          469.69579563330325,
+          650.1815763141185
+        ],
+        "selected_model_billions": 3
+      },
+      "even_sum/stdin_small": {
+        "probabilities": [
+          0.5482603387109327,
+          0.43028250537554186,
+          0.44424353354957874
+        ],
+        "estimated_tokens": [
+          621.2448189775569,
+          483.0035440933166,
+          655.0854990820517
+        ],
+        "selected_model_billions": 3
+      },
+      "even_sum/function_large": {
+        "probabilities": [
+          0.7139658879174313,
+          0.6333464212538085,
+          0.6041898993656993
+        ],
+        "estimated_tokens": [
+          531.1599706131403,
+          425.25236022044993,
+          572.8652183064751
+        ],
+        "selected_model_billions": 3
+      },
+      "range_add_min/stdin_large": {
+        "probabilities": [
+          0.08240084792305298,
+          0.15341013023115443,
+          0.2253043806376929
+        ],
+        "estimated_tokens": [
+          890.2011212368426,
+          679.8999025133651,
+          881.9146137004491
+        ],
+        "selected_model_billions": 14
+      },
+      "range_add_min/stdin_small": {
+        "probabilities": [
+          0.09209951285795803,
+          0.1406114316430166,
+          0.24242728180785822
+        ],
+        "estimated_tokens": [
+          892.3659910753897,
+          689.8011271180769,
+          887.1299628476951
+        ],
+        "selected_model_billions": 14
+      },
+      "range_add_min/function_large": {
+        "probabilities": [
+          0.22216799513551902,
+          0.3054608527394559,
+          0.3730214722272437
+        ],
+        "estimated_tokens": [
+          769.2388302396064,
+          588.6239724350074,
+          771.5510590155346
+        ],
+        "selected_model_billions": 14
+      }
+    },
+    "statement_hybrid_plus_complexity": {
+      "even_sum/stdin_large": {
+        "probabilities": [
+          0.5130468733909145,
+          0.48600232438502633,
+          0.41363935190419693
+        ],
+        "estimated_tokens": [
+          638.657323772098,
+          470.93271255823913,
+          650.1889983327392
+        ],
+        "selected_model_billions": 3
+      },
+      "even_sum/stdin_small": {
+        "probabilities": [
+          0.6128311867274135,
+          0.46704628488920846,
+          0.4642058765653352
+        ],
+        "estimated_tokens": [
+          597.4928603528562,
+          479.11497800945506,
+          639.1418797499474
+        ],
+        "selected_model_billions": 3
+      },
+      "even_sum/function_large": {
+        "probabilities": [
+          0.5394498552836287,
+          0.49903031546649584,
+          0.458864545817644
+        ],
+        "estimated_tokens": [
+          664.9224709574165,
+          494.72773548667027,
+          680.6977155425454
+        ],
+        "selected_model_billions": 3
+      },
+      "range_add_min/stdin_large": {
+        "probabilities": [
+          0.0007238700897435051,
+          0.011316142854740379,
+          0.014131688781698468
+        ],
+        "estimated_tokens": [
+          1097.8550549010383,
+          968.5676783236249,
+          1378.0286264439837
+        ],
+        "selected_model_billions": 3
+      },
+      "range_add_min/stdin_small": {
+        "probabilities": [
+          0.0013531663504381805,
+          0.010740821904180653,
+          0.016410362977807944
+        ],
+        "estimated_tokens": [
+          1031.526597055405,
+          984.2017298920043,
+          1362.8383883154975
+        ],
+        "selected_model_billions": 3
+      },
+      "range_add_min/function_large": {
+        "probabilities": [
+          0.0019806584214368005,
+          0.022666101849122166,
+          0.024443561720519483
+        ],
+        "estimated_tokens": [
+          997.0449105463267,
+          889.437542577471,
+          1288.0540723077247
+        ],
+        "selected_model_billions": 3
+      }
+    }
+  },
+  "validation_feature_ablation": {
+    "format_only_control": [
+      {
+        "mean_prediction": 0.3139731626134028,
+        "observed": 0.3411214953271028,
+        "brier": 0.16846958858261757,
+        "auc": 0.7538132711551541,
+        "ece_5": 0.027148332713700006,
+        "bins": [
+          {
+            "interval": [
+              0.0,
+              0.2
+            ],
+            "n": 139,
+            "mean_prediction": 0.129080118694362,
+            "observed": 0.16546762589928057
+          },
+          {
+            "interval": [
+              0.6,
+              0.8
+            ],
+            "n": 75,
+            "mean_prediction": 0.656641604010025,
+            "observed": 0.6666666666666666
+          }
+        ]
+      },
+      {
+        "mean_prediction": 0.3889254077538337,
+        "observed": 0.37383177570093457,
+        "brier": 0.16627203010891595,
+        "auc": 0.7691231343283582,
+        "ece_5": 0.03479745079440613,
+        "bins": [
+          {
+            "interval": [
+              0.0,
+              0.2
+            ],
+            "n": 139,
+            "mean_prediction": 0.16468842729970326,
+            "observed": 0.17985611510791366
+          },
+          {
+            "interval": [
+              0.8,
+              1.0
+            ],
+            "n": 75,
+            "mean_prediction": 0.8045112781954888,
+            "observed": 0.7333333333333333
+          }
+        ]
+      },
+      {
+        "mean_prediction": 0.43591564743412375,
+        "observed": 0.43457943925233644,
+        "brier": 0.15122857101961257,
+        "auc": 0.7986314760508308,
+        "ece_5": 0.010963079097394017,
+        "bins": [
+          {
+            "interval": [
+              0.2,
+              0.4
+            ],
+            "n": 139,
+            "mean_prediction": 0.21810089020771511,
+            "observed": 0.20863309352517986
+          },
+          {
+            "interval": [
+              0.8,
+              1.0
+            ],
+            "n": 75,
+            "mean_prediction": 0.8395989974937345,
+            "observed": 0.8533333333333334
+          }
+        ]
+      }
+    ],
+    "frozen_tfidf": {
+      "selected": {
+        "policy": [
+          "penalty",
+          0.075
+        ],
+        "accuracy": 0.40654205607476634,
+        "tokens": 774.126168224299,
+        "compute": 4146.845794392523,
+        "recorded_seconds": 8.655355140186915,
+        "selection_counts": [
+          93.0,
+          56.0,
+          65.0
+        ]
+      },
+      "qualified": true,
+      "calibration": [
+        {
+          "mean_prediction": 0.3167540568438131,
+          "observed": 0.3411214953271028,
+          "brier": 0.1403132661568482,
+          "auc": 0.8646653065189935,
+          "ece_5": 0.07572800333381538,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 105,
+              "mean_prediction": 0.09001118726445563,
+              "observed": 0.0380952380952381
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 25,
+              "mean_prediction": 0.30118454597035765,
+              "observed": 0.44
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 39,
+              "mean_prediction": 0.5008587586818493,
+              "observed": 0.6666666666666666
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 39,
+              "mean_prediction": 0.6724790381466331,
+              "observed": 0.6923076923076923
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 6,
+              "mean_prediction": 0.8407342960397344,
+              "observed": 0.8333333333333334
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.3869157434169521,
+          "observed": 0.37383177570093457,
+          "brier": 0.13775709943099682,
+          "auc": 0.8583955223880597,
+          "ece_5": 0.06081658502726766,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 99,
+              "mean_prediction": 0.09859747072248651,
+              "observed": 0.06060606060606061
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 24,
+              "mean_prediction": 0.2890141295550575,
+              "observed": 0.25
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 15,
+              "mean_prediction": 0.4933612880706262,
+              "observed": 0.7333333333333333
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 44,
+              "mean_prediction": 0.7157316051508373,
+              "observed": 0.75
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 32,
+              "mean_prediction": 0.8503084510213741,
+              "observed": 0.75
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.44294481460047413,
+          "observed": 0.43457943925233644,
+          "brier": 0.11576274926064334,
+          "auc": 0.8993157380254155,
+          "ece_5": 0.052484803014735425,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 86,
+              "mean_prediction": 0.11832668441615042,
+              "observed": 0.05813953488372093
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 28,
+              "mean_prediction": 0.29767407946566043,
+              "observed": 0.25
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 14,
+              "mean_prediction": 0.4859524708225044,
+              "observed": 0.5
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 36,
+              "mean_prediction": 0.7247821109039926,
+              "observed": 0.8333333333333334
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 50,
+              "mean_prediction": 0.8676746131123051,
+              "observed": 0.88
+            }
+          ]
+        }
+      ]
+    },
+    "MiniLM": {
+      "selected": {
+        "policy": [
+          "penalty",
+          0.075
+        ],
+        "accuracy": 0.40654205607476634,
+        "tokens": 743.4766355140187,
+        "compute": 4684.845794392523,
+        "recorded_seconds": 9.509121495327102,
+        "selection_counts": [
+          77.0,
+          68.0,
+          69.0
+        ]
+      },
+      "qualified": true,
+      "calibration": [
+        {
+          "mean_prediction": 0.3330199145156071,
+          "observed": 0.3411214953271028,
+          "brier": 0.14816863322783083,
+          "auc": 0.8520353638395025,
+          "ece_5": 0.04574936906148304,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 101,
+              "mean_prediction": 0.08394012676402246,
+              "observed": 0.0594059405940594
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 28,
+              "mean_prediction": 0.2892364420500092,
+              "observed": 0.39285714285714285
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 37,
+              "mean_prediction": 0.4903329214290631,
+              "observed": 0.5675675675675675
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 34,
+              "mean_prediction": 0.7220694276347758,
+              "observed": 0.6764705882352942
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 14,
+              "mean_prediction": 0.8569292780939771,
+              "observed": 0.8571428571428571
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.4025023517215195,
+          "observed": 0.37383177570093457,
+          "brier": 0.13233664010001586,
+          "auc": 0.8807369402985075,
+          "ece_5": 0.0634150503872425,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 95,
+              "mean_prediction": 0.08749961135941253,
+              "observed": 0.05263157894736842
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 23,
+              "mean_prediction": 0.2771743594635892,
+              "observed": 0.21739130434782608
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 23,
+              "mean_prediction": 0.490536575772506,
+              "observed": 0.6521739130434783
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 25,
+              "mean_prediction": 0.7255755738807508,
+              "observed": 0.64
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 48,
+              "mean_prediction": 0.8755479027460837,
+              "observed": 0.8125
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.45803749318386194,
+          "observed": 0.43457943925233644,
+          "brier": 0.12651654578171234,
+          "auc": 0.8902959210877099,
+          "ece_5": 0.032636047088735416,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 72,
+              "mean_prediction": 0.10417056335550196,
+              "observed": 0.09722222222222222
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 38,
+              "mean_prediction": 0.2885456758906053,
+              "observed": 0.15789473684210525
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 19,
+              "mean_prediction": 0.48597163120777265,
+              "observed": 0.47368421052631576
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 30,
+              "mean_prediction": 0.7101197190260365,
+              "observed": 0.7
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 55,
+              "mean_prediction": 0.8912355405850644,
+              "observed": 0.9090909090909091
+            }
+          ]
+        }
+      ]
+    },
+    "Hybrid": {
+      "selected": {
+        "policy": [
+          "penalty",
+          0.075
+        ],
+        "accuracy": 0.40654205607476634,
+        "tokens": 777.2476635514018,
+        "compute": 4287.345794392523,
+        "recorded_seconds": 9.000542056074766,
+        "selection_counts": [
+          91.0,
+          50.0,
+          73.0
+        ]
+      },
+      "qualified": true,
+      "calibration": [
+        {
+          "mean_prediction": 0.3210072665810628,
+          "observed": 0.3411214953271028,
+          "brier": 0.12971555910290797,
+          "auc": 0.8811813854075585,
+          "ece_5": 0.05712627600013396,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 109,
+              "mean_prediction": 0.06338312837379367,
+              "observed": 0.045871559633027525
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 26,
+              "mean_prediction": 0.3031368349243787,
+              "observed": 0.38461538461538464
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 25,
+              "mean_prediction": 0.5141483313650216,
+              "observed": 0.76
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 37,
+              "mean_prediction": 0.7068977534648552,
+              "observed": 0.7027027027027027
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 17,
+              "mean_prediction": 0.876253599132053,
+              "observed": 0.7647058823529411
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.38889922379005587,
+          "observed": 0.37383177570093457,
+          "brier": 0.12928281376284548,
+          "auc": 0.8749067164179104,
+          "ece_5": 0.04959700506574349,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 108,
+              "mean_prediction": 0.06483816990942838,
+              "observed": 0.06481481481481481
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 14,
+              "mean_prediction": 0.2801155997995697,
+              "observed": 0.35714285714285715
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 11,
+              "mean_prediction": 0.5112159690558147,
+              "observed": 0.5454545454545454
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 29,
+              "mean_prediction": 0.715873908506672,
+              "observed": 0.7931034482758621
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 52,
+              "mean_prediction": 0.8830110411029282,
+              "observed": 0.75
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.4457641221836237,
+          "observed": 0.43457943925233644,
+          "brier": 0.10851202598985728,
+          "auc": 0.9137118990491424,
+          "ece_5": 0.04339278925665078,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 94,
+              "mean_prediction": 0.09566587277397343,
+              "observed": 0.09574468085106383
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 20,
+              "mean_prediction": 0.29587852791001884,
+              "observed": 0.05
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 11,
+              "mean_prediction": 0.49788899965851385,
+              "observed": 0.6363636363636364
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 27,
+              "mean_prediction": 0.7068282068958868,
+              "observed": 0.7777777777777778
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 62,
+              "mean_prediction": 0.9019712736436933,
+              "observed": 0.8870967741935484
+            }
+          ]
+        }
+      ]
+    },
+    "statement_tfidf": {
+      "selected": {
+        "policy": [
+          "penalty",
+          0.05
+        ],
+        "accuracy": 0.4205607476635514,
+        "tokens": 712.4205607476636,
+        "compute": 4925.378504672897,
+        "recorded_seconds": 9.599855140186914,
+        "selection_counts": [
+          59.0,
+          71.0,
+          84.0
+        ]
+      },
+      "qualified": true,
+      "calibration": [
+        {
+          "mean_prediction": 0.3113341036312688,
+          "observed": 0.3411214953271028,
+          "brier": 0.1462128847462678,
+          "auc": 0.8590304090158359,
+          "ece_5": 0.10762606431775845,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 105,
+              "mean_prediction": 0.096478588909512,
+              "observed": 0.0380952380952381
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 35,
+              "mean_prediction": 0.3096902485867826,
+              "observed": 0.4857142857142857
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 39,
+              "mean_prediction": 0.5245538847694413,
+              "observed": 0.7435897435897436
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 28,
+              "mean_prediction": 0.688867836365743,
+              "observed": 0.6428571428571429
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 7,
+              "mean_prediction": 0.8443123881151927,
+              "observed": 0.7142857142857143
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.37900325717985406,
+          "observed": 0.37383177570093457,
+          "brier": 0.14096374838088702,
+          "auc": 0.8660914179104476,
+          "ece_5": 0.08616039429478926,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 103,
+              "mean_prediction": 0.11102761634639352,
+              "observed": 0.05825242718446602
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 24,
+              "mean_prediction": 0.30152026816303606,
+              "observed": 0.375
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 19,
+              "mean_prediction": 0.5099161266547454,
+              "observed": 0.7894736842105263
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 42,
+              "mean_prediction": 0.7240307972940214,
+              "observed": 0.7619047619047619
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 26,
+              "mean_prediction": 0.8591025470810885,
+              "observed": 0.6923076923076923
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.43618285821916314,
+          "observed": 0.43457943925233644,
+          "brier": 0.12065306332370881,
+          "auc": 0.8954501021949702,
+          "ece_5": 0.07202893094757462,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 80,
+              "mean_prediction": 0.12702014621322447,
+              "observed": 0.0875
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 36,
+              "mean_prediction": 0.27734736087056444,
+              "observed": 0.16666666666666666
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 17,
+              "mean_prediction": 0.4982025796098744,
+              "observed": 0.6470588235294118
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 35,
+              "mean_prediction": 0.7141436104197745,
+              "observed": 0.8571428571428571
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 46,
+              "mean_prediction": 0.8637509728791883,
+              "observed": 0.8478260869565217
+            }
+          ]
+        }
+      ]
+    },
+    "semantic_plus_complexity": {
+      "selected": {
+        "policy": [
+          "penalty",
+          0.1
+        ],
+        "accuracy": 0.40654205607476634,
+        "tokens": 775.9579439252336,
+        "compute": 4075.7102803738317,
+        "recorded_seconds": 8.315387850467289,
+        "selection_counts": [
+          95.0,
+          63.0,
+          56.0
+        ]
+      },
+      "qualified": true,
+      "calibration": [
+        {
+          "mean_prediction": 0.33296219340341476,
+          "observed": 0.3411214953271028,
+          "brier": 0.14056300961948276,
+          "auc": 0.8673856018653454,
+          "ece_5": 0.04152685493683234,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 104,
+              "mean_prediction": 0.07832141943750547,
+              "observed": 0.057692307692307696
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 25,
+              "mean_prediction": 0.3062893153925194,
+              "observed": 0.44
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 35,
+              "mean_prediction": 0.5044916633240615,
+              "observed": 0.5428571428571428
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 33,
+              "mean_prediction": 0.7098454712395718,
+              "observed": 0.6666666666666666
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 17,
+              "mean_prediction": 0.8452435361628928,
+              "observed": 0.8823529411764706
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.4029191452302726,
+          "observed": 0.37383177570093457,
+          "brier": 0.12731379570542892,
+          "auc": 0.8840951492537313,
+          "ece_5": 0.05383708297187321,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 94,
+              "mean_prediction": 0.06933341715951336,
+              "observed": 0.0425531914893617
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 25,
+              "mean_prediction": 0.28513094841412145,
+              "observed": 0.2
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 15,
+              "mean_prediction": 0.5051848099301268,
+              "observed": 0.6666666666666666
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 32,
+              "mean_prediction": 0.7116877660217765,
+              "observed": 0.71875
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 48,
+              "mean_prediction": 0.8797354477975484,
+              "observed": 0.7916666666666666
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.45775614640253587,
+          "observed": 0.43457943925233644,
+          "brier": 0.11881993054762355,
+          "auc": 0.9070025770905537,
+          "ece_5": 0.052043256811077694,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 76,
+              "mean_prediction": 0.09779566490250657,
+              "observed": 0.07894736842105263
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 36,
+              "mean_prediction": 0.2894208415225229,
+              "observed": 0.16666666666666666
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 12,
+              "mean_prediction": 0.4862708378662121,
+              "observed": 0.5833333333333334
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 30,
+              "mean_prediction": 0.7065638438818443,
+              "observed": 0.6333333333333333
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 60,
+              "mean_prediction": 0.8846004855315247,
+              "observed": 0.9166666666666666
+            }
+          ]
+        }
+      ]
+    },
+    "statement_hybrid": {
+      "selected": {
+        "policy": [
+          "penalty",
+          0.05
+        ],
+        "accuracy": 0.40654205607476634,
+        "tokens": 752.8504672897196,
+        "compute": 5044.490654205608,
+        "recorded_seconds": 11.163037383177572,
+        "selection_counts": [
+          74.0,
+          59.0,
+          81.0
+        ]
+      },
+      "qualified": true,
+      "calibration": [
+        {
+          "mean_prediction": 0.3237468952953114,
+          "observed": 0.3411214953271028,
+          "brier": 0.1423775384645129,
+          "auc": 0.8645681531137666,
+          "ece_5": 0.07050245676881936,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 104,
+              "mean_prediction": 0.07156919080571301,
+              "observed": 0.04807692307692308
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 33,
+              "mean_prediction": 0.28945460511787124,
+              "observed": 0.45454545454545453
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 27,
+              "mean_prediction": 0.5146406098556553,
+              "observed": 0.6296296296296297
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 29,
+              "mean_prediction": 0.6948226374945591,
+              "observed": 0.7241379310344828
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 21,
+              "mean_prediction": 0.8686421346222785,
+              "observed": 0.7142857142857143
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.3901492582801318,
+          "observed": 0.37383177570093457,
+          "brier": 0.12985850243073227,
+          "auc": 0.8813899253731344,
+          "ece_5": 0.07183811111718198,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 106,
+              "mean_prediction": 0.08221314048938096,
+              "observed": 0.05660377358490566
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 16,
+              "mean_prediction": 0.27152913064123707,
+              "observed": 0.3125
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 16,
+              "mean_prediction": 0.5018603569152931,
+              "observed": 0.625
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 24,
+              "mean_prediction": 0.6952108727304648,
+              "observed": 0.8333333333333334
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 52,
+              "mean_prediction": 0.8791933775699654,
+              "observed": 0.75
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.4482654797622047,
+          "observed": 0.43457943925233644,
+          "brier": 0.11331793108783515,
+          "auc": 0.9060250599840042,
+          "ece_5": 0.042932946193595535,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 82,
+              "mean_prediction": 0.09742937048420286,
+              "observed": 0.0975609756097561
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 32,
+              "mean_prediction": 0.27781784498624096,
+              "observed": 0.09375
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 15,
+              "mean_prediction": 0.49725536379240987,
+              "observed": 0.6666666666666666
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 27,
+              "mean_prediction": 0.719353416861126,
+              "observed": 0.7407407407407407
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 58,
+              "mean_prediction": 0.8994493196157055,
+              "observed": 0.896551724137931
+            }
+          ]
+        }
+      ]
+    },
+    "statement_hybrid_plus_complexity": {
+      "selected": {
+        "policy": [
+          "penalty",
+          0.05
+        ],
+        "accuracy": 0.40654205607476634,
+        "tokens": 772.3785046728972,
+        "compute": 4861.294392523365,
+        "recorded_seconds": 10.742308411214955,
+        "selection_counts": [
+          77.0,
+          59.0,
+          78.0
+        ]
+      },
+      "qualified": true,
+      "calibration": [
+        {
+          "mean_prediction": 0.32744155597682,
+          "observed": 0.3411214953271028,
+          "brier": 0.13682739296103943,
+          "auc": 0.8726318857475954,
+          "ece_5": 0.06285966273042748,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 107,
+              "mean_prediction": 0.06863938462942386,
+              "observed": 0.037383177570093455
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 26,
+              "mean_prediction": 0.3071634456696391,
+              "observed": 0.5
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 29,
+              "mean_prediction": 0.5182595008588725,
+              "observed": 0.6206896551724138
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 30,
+              "mean_prediction": 0.6931495821682024,
+              "observed": 0.7
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 22,
+              "mean_prediction": 0.8599007384694146,
+              "observed": 0.7727272727272727
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.3942046752932937,
+          "observed": 0.37383177570093457,
+          "brier": 0.12640219961392582,
+          "auc": 0.8829757462686567,
+          "ece_5": 0.06805941184351012,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 105,
+              "mean_prediction": 0.06892593890466779,
+              "observed": 0.05714285714285714
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 15,
+              "mean_prediction": 0.2908506342916703,
+              "observed": 0.2
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 12,
+              "mean_prediction": 0.5072886319848818,
+              "observed": 0.75
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 30,
+              "mean_prediction": 0.693669320176942,
+              "observed": 0.7666666666666667
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 52,
+              "mean_prediction": 0.8819668120052468,
+              "observed": 0.75
+            }
+          ]
+        },
+        {
+          "mean_prediction": 0.45126399718801263,
+          "observed": 0.43457943925233644,
+          "brier": 0.11014990351224989,
+          "auc": 0.9145561183684351,
+          "ece_5": 0.02290504877064759,
+          "bins": [
+            {
+              "interval": [
+                0.0,
+                0.2
+              ],
+              "n": 87,
+              "mean_prediction": 0.09380207908803757,
+              "observed": 0.06896551724137931
+            },
+            {
+              "interval": [
+                0.2,
+                0.4
+              ],
+              "n": 25,
+              "mean_prediction": 0.28004567469047864,
+              "observed": 0.2
+            },
+            {
+              "interval": [
+                0.4,
+                0.6
+              ],
+              "n": 14,
+              "mean_prediction": 0.5050118042349825,
+              "observed": 0.5
+            },
+            {
+              "interval": [
+                0.6,
+                0.8
+              ],
+              "n": 25,
+              "mean_prediction": 0.7201599964146257,
+              "observed": 0.72
+            },
+            {
+              "interval": [
+                0.8,
+                1.0
+              ],
+              "n": 63,
+              "mean_prediction": 0.8941969441374293,
+              "observed": 0.9047619047619048
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "complexity_probe_features": {
+    "even_sum/stdin_large": [
+      5.301029995663981,
+      0.6931471805599453,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "even_sum/stdin_small": [
+      1.6989700043360187,
+      0.6931471805599453,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "even_sum/function_large": [
+      5.301029995663981,
+      0.6931471805599453,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "range_add_min/stdin_large": [
+      5.301029995663981,
+      1.0986122886681098,
+      2.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "range_add_min/stdin_small": [
+      1.6989700043360187,
+      1.0986122886681098,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "range_add_min/function_large": [
+      5.301029995663981,
+      1.0986122886681098,
+      2.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "complexity_feature_names": [
+    "largest_log10_upper_bound",
+    "log_bound_count",
+    "large_bounds",
+    "update",
+    "query_or_operation",
+    "range",
+    "extremum",
+    "dynamic",
+    "graph_or_tree",
+    "complexity_expression",
+    "update_query_range"
+  ]
+}

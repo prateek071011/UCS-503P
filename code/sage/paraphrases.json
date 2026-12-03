@@ -1,0 +1,8 @@
+[
+  ["Write a Python function that returns whether a string reads the same forward and backward.", "Given a string, return true if reversing it produces the original string.", "Implement a palindrome check for an input string."],
+  ["Given an unsorted list of integers and a target, return the indices of two entries that add up to the target.", "Find two distinct positions in an unsorted integer array whose values sum to a given number.", "Implement Two Sum for an unsorted array, returning the pair of indices."],
+  ["Given a weighted directed graph with nonnegative edges, compute shortest distances from the source to every vertex.", "Implement single-source shortest paths on a directed graph with nonnegative weights.", "Return the minimum path cost from a start vertex to all nodes in a directed nonnegative-weight graph."],
+  ["Compute the minimum number of edits to turn one string into another using insertions, deletions and substitutions.", "Return the Levenshtein distance between two strings, with unit costs for insert, delete and replace.", "Find the smallest count of character insertions, removals and replacements needed to transform one string into another."],
+  ["Return whether a string of round, square and curly brackets is properly balanced and nested.", "Check that each opening parenthesis, bracket or brace closes in the correct nesting order.", "Validate matching delimiters in a string containing only parentheses, square brackets and braces."]
+]
+

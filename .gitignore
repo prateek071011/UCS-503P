@@ -1,0 +1,48 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# Local editor, OS and run state
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+.coverage
+htmlcov/
+build/
+dist/
+
+# Verified byte-identical snapshot of the tracked benchmark files
+/coding-benchmark.zip
+
+
+# Local documentation and LaTeX build products
+/site/
+/.cache/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.synctex.gz
+*.toc
+*.xdv
+/project-report-prototype-stage/sage_refs.bib
