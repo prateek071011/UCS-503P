@@ -1,6 +1,5 @@
 # Week 6: Preparing and Evaluating Prompt Robustness Probes
 
-
 ## Objectives
 
 - Measure how consistently the router selects the same option when the same coding task is presented with different wording or formatting.
