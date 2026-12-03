@@ -1,7 +1,5 @@
 # Week 8: Integrating and Testing the Windows Demo
 
-> **Team confirmation:** This is a proposed individual assignment based on the completed team artifacts. Confirm the student's specific share of the work and the week before submission.
-
 ## Work Completed
 
 The launcher and backend were tested together after repository organization. An artifact error on port 8766 came from an older server process that still looked for the homepage in its previous location. The fix was to replace the stale process, use source-relative artifact paths, check the required files at startup, and bind the Windows port exclusively.

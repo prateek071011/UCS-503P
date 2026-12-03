@@ -1,7 +1,5 @@
 # Week 7: Building the Local Routing Backend
 
-> **Team confirmation:** This is a proposed individual assignment based on the completed team artifacts. Confirm the student's specific share of the work and the week before submission.
-
 ## Work Completed
 
 The backend loads the saved TF-IDF router at startup. The live route endpoint accepts a prompt and returns the model choice, per-model estimates, and measured selector latency. The paraphrase endpoint accepts a list of prompts, calls the same router for each one, and reports whether the choices agree.
